@@ -1,9 +1,116 @@
 {
  "source": "https://emboparts.com",
- "generated": "2026-11-02",
- "tables": 80,
- "rows": 568,
+ "generated": "2026-12-21",
+ "tables": 234,
+ "rows": 2091,
  "data": [
+  {
+   "page": "/brands/crabnova/",
+   "section": "Selection tables",
+   "table": "Crabnova (Juxiedrive) — RBV3 performance series",
+   "columns": [
+    "Model",
+    "Ratio",
+    "Rated (N·m)",
+    "Peak (N·m)",
+    "Output rpm",
+    "Mass",
+    "Sensor (N·m)",
+    "Typical axis"
+   ],
+   "rows": [
+    [
+     "CE-RBV3-R48-101",
+     "101:1",
+     "6.5",
+     "16",
+     "30",
+     "0.276 kg",
+     "16",
+     "Neck, wrist"
+    ],
+    [
+     "CE-RBV3-R58-101",
+     "101:1",
+     "20",
+     "45",
+     "30",
+     "0.495 kg",
+     "45",
+     "Wrist, forearm"
+    ],
+    [
+     "CE-RBV3-R68-101",
+     "101:1",
+     "33",
+     "82",
+     "30",
+     "0.775 kg",
+     "82",
+     "Shoulder, elbow"
+    ],
+    [
+     "CE-RBV3-R83-101",
+     "101:1",
+     "48",
+     "96",
+     "20",
+     "1.32 kg",
+     "200",
+     "Shoulder, elbow, waist"
+    ],
+    [
+     "CE-RBV3-R83-161",
+     "161:1",
+     "77",
+     "167",
+     "12",
+     "1.50 kg",
+     "200",
+     "Shoulder, waist"
+    ],
+    [
+     "CE-RBV3-R102-101",
+     "101:1",
+     "85",
+     "195",
+     "30",
+     "1.95 kg",
+     "350",
+     "Shoulder, elbow, waist"
+    ],
+    [
+     "CE-RBV3-R120-101",
+     "101:1",
+     "145",
+     "350",
+     "20",
+     "3.85 kg",
+     "400",
+     "Shoulder, elbow"
+    ],
+    [
+     "CE-RBV3-R120-161",
+     "161:1",
+     "180",
+     "450",
+     "11",
+     "3.92 kg",
+     "500",
+     "Shoulder, waist"
+    ],
+    [
+     "CE-RBV3-R120-MAX-161",
+     "161:1",
+     "300",
+     "550",
+     "11",
+     "4.5 kg",
+     "600",
+     "Shoulder, waist"
+    ]
+   ]
+  },
   {
    "page": "/brands/crabnova/",
    "section": "Selection tables",
@@ -162,63 +269,6 @@
      "Φ120 × 125.0",
      "Φ23",
      "Waist"
-    ]
-   ]
-  },
-  {
-   "page": "/brands/crabnova/",
-   "section": "Selection tables",
-   "table": "Crabnova (Juxiedrive) — RBV3 performance series",
-   "columns": [
-    "Model",
-    "Ratio",
-    "Rated (N·m)",
-    "Peak (N·m)",
-    "Weight",
-    "Size (OD × L)",
-    "Through-bore",
-    "Typical axis"
-   ],
-   "rows": [
-    [
-     "CE-RBV3-R68-101",
-     "101:1",
-     "33",
-     "82",
-     "1.15 kg",
-     "Φ68 × 82.6",
-     "—",
-     "Shoulder, elbow"
-    ],
-    [
-     "CE-RBV3-R83-101",
-     "101:1",
-     "53",
-     "120",
-     "1.60 kg",
-     "Φ83 × 79.3",
-     "—",
-     "Shoulder, waist"
-    ],
-    [
-     "CE-RBV3-R102-161",
-     "161:1",
-     "147",
-     "350",
-     "2.60 kg",
-     "Φ102 × 89.6",
-     "—",
-     "Waist, knee"
-    ],
-    [
-     "CE-RBV3-R120-161",
-     "161:1",
-     "180",
-     "450",
-     "4.10 kg",
-     "Φ120 × 116.3",
-     "—",
-     "Waist, knee"
     ]
    ]
   },
@@ -1409,6 +1459,257 @@
    ]
   },
   {
+   "page": "/brands/motorevo/",
+   "section": "Selection tables",
+   "table": "Motorevo — PA planetary integrated joints",
+   "columns": [
+    "Model",
+    "OD",
+    "Ratio",
+    "Rated (N·m)",
+    "Rated speed (rpm)",
+    "Peak start/stop (N·m)",
+    "Peak speed (rpm)",
+    "Weight",
+    "Axial / radial load (kN)"
+   ],
+   "rows": [
+    [
+     "PA35-10-8",
+     "Φ35",
+     "8:1",
+     "—",
+     "—",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "PA43-10-25",
+     "Φ43",
+     "25:1",
+     "6",
+     "100",
+     "18",
+     "140",
+     "263 g",
+     "3.2 / 1.4"
+    ],
+    [
+     "PA43-10-40",
+     "Φ43",
+     "40:1",
+     "10",
+     "31",
+     "30",
+     "88",
+     "356 g",
+     "4.8 / 2.1"
+    ],
+    [
+     "PA43-15-36",
+     "Φ43",
+     "36:1",
+     "20",
+     "80",
+     "70",
+     "117",
+     "530 g",
+     "4.8 / 2.1"
+    ],
+    [
+     "PA60-10-16-ZHK",
+     "Φ60",
+     "16:1",
+     "10",
+     "130",
+     "25",
+     "174",
+     "660 g",
+     "10.6 / 5.8"
+    ],
+    [
+     "PA60-10-39",
+     "Φ60",
+     "39:1",
+     "25",
+     "80",
+     "76",
+     "100",
+     "640 g",
+     "6.2 / 2.7"
+    ],
+    [
+     "PA60-13-36",
+     "Φ60",
+     "36:1",
+     "16",
+     "50",
+     "50",
+     "67",
+     "610 g",
+     "4.8 / 2.1"
+    ],
+    [
+     "PA72-10-36",
+     "Φ72",
+     "36:1",
+     "27",
+     "30",
+     "82",
+     "64",
+     "630 g",
+     "4.8 / 2.1"
+    ],
+    [
+     "PA76-15-25-ZHK",
+     "Φ76",
+     "25:1",
+     "30",
+     "50",
+     "90",
+     "88",
+     "1000 g",
+     "7.9 / 3.5"
+    ],
+    [
+     "PA81-12-18.33",
+     "Φ81",
+     "18.33:1",
+     "30",
+     "150",
+     "90",
+     "190",
+     "900 g",
+     "10.6 / 4.7"
+    ],
+    [
+     "PA85-17-18",
+     "Φ85",
+     "18:1",
+     "33",
+     "100",
+     "110",
+     "160",
+     "1100 g",
+     "7.9 / 3.5"
+    ],
+    [
+     "PA100-20-10",
+     "Φ100",
+     "10:1",
+     "40",
+     "120",
+     "170",
+     "192",
+     "1350 g",
+     "9.2 / 4.1"
+    ],
+    [
+     "PA100-20-18",
+     "Φ100",
+     "18:1",
+     "60",
+     "60",
+     "300",
+     "106",
+     "1675 g",
+     "5.9 / 2.6"
+    ],
+    [
+     "PA105-27-18",
+     "Φ105",
+     "18:1",
+     "80",
+     "50",
+     "400",
+     "80",
+     "2220 g",
+     "5.9 / 2.6"
+    ]
+   ]
+  },
+  {
+   "page": "/brands/synertech/",
+   "section": "Selection tables",
+   "table": "Synertech — TK-P planetary joint modules (brake option)",
+   "columns": [
+    "Model",
+    "OD",
+    "Ratio",
+    "Rated (N·m)",
+    "Peak (N·m)",
+    "Rated speed (rpm)",
+    "Bore",
+    "Encoder",
+    "Weight",
+    "Allow. bending (N·m)"
+   ],
+   "rows": [
+    [
+     "TK-P6573-16.5",
+     "Φ65",
+     "16.5:1",
+     "11.5",
+     "51.5",
+     "277",
+     "solid",
+     "14-bit",
+     "630 g",
+     "61.2"
+    ],
+    [
+     "TK-P6573-19",
+     "Φ65",
+     "19:1",
+     "13.5",
+     "61",
+     "240.5",
+     "solid",
+     "14-bit",
+     "630 g",
+     "61.2"
+    ],
+    [
+     "TK-P10261-4",
+     "Φ102",
+     "4:1",
+     "11",
+     "47",
+     "602.5",
+     "8 mm",
+     "19/20-bit",
+     "1.06 kg",
+     "174.8"
+    ],
+    [
+     "TK-P10285-18",
+     "Φ102",
+     "18:1",
+     "48",
+     "206",
+     "133.5",
+     "8 mm",
+     "19/20-bit",
+     "1.56 kg",
+     "174.8"
+    ],
+    [
+     "TK-P13072-20",
+     "Φ130",
+     "20:1",
+     "68.5",
+     "288",
+     "112",
+     "solid",
+     "19/20-bit",
+     "2.45 kg",
+     "230"
+    ]
+   ]
+  },
+  {
    "page": "/brands/ti5/",
    "section": "Selection tables",
    "table": "Ti5 Robotics — PRO and PRO-S rotary actuators",
@@ -1611,6 +1912,53 @@
    ]
   },
   {
+   "page": "/data-collection/linker-ta/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "DOF",
+     "14"
+    ],
+    [
+     "Span",
+     "658 mm per arm"
+    ],
+    [
+     "Mounting",
+     "Chest-mounted harness"
+    ],
+    [
+     "Weight",
+     "1.4 kg"
+    ],
+    [
+     "Encoder",
+     "Absolute, 12-bit"
+    ],
+    [
+     "Comms",
+     "CAN · 1 Mbps"
+    ],
+    [
+     "Sampling rate",
+     "200 Hz"
+    ],
+    [
+     "Supply",
+     "24 V DC · 0.075 A rated"
+    ],
+    [
+     "Role",
+     "Leader arm for teleoperation and demonstration capture"
+    ]
+   ]
+  },
+  {
    "page": "/dexterous-hands/",
    "section": "Linkerbot (Linker Hand)",
    "table": "",
@@ -1746,6 +2094,565 @@
      "Linker TA (LTA1)",
      "Chest-mounted teleoperation arm",
      "14 DOF, 658 mm span, 1.4 kg, CAN 1 Mbps, 200 Hz sampling"
+    ]
+   ]
+  },
+  {
+   "page": "/dexterous-hands/linker-hand-l20-lite/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Active / passive DOF",
+     "10 active + 10 passive joints"
+    ],
+    [
+     "Drive",
+     "Hybrid — worm-gear and linkage"
+    ],
+    [
+     "Weight",
+     "800 g"
+    ],
+    [
+     "Load",
+     "25 kg"
+    ],
+    [
+     "Five-finger grip force",
+     "80 N"
+    ],
+    [
+     "Thumb / four-finger fingertip force",
+     "15 N / 15 N"
+    ],
+    [
+     "Repeatability",
+     "<±0.2 mm"
+    ],
+    [
+     "Open / close time",
+     "1.2 s"
+    ],
+    [
+     "Thumb rotation range",
+     "43° · four-finger bend 78°"
+    ],
+    [
+     "Supply",
+     "DC 24 V ±10% · 0.2 A static, 3 A max"
+    ],
+    [
+     "Control",
+     "CAN / RS-485"
+    ]
+   ]
+  },
+  {
+   "page": "/dexterous-hands/linker-hand-l20/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Active / passive DOF",
+     "16 active + 5 passive joints"
+    ],
+    [
+     "Drive",
+     "Linkage, driven by self-developed joint modules"
+    ],
+    [
+     "Weight",
+     "about 1.2 kg"
+    ],
+    [
+     "Load",
+     "20 kg"
+    ],
+    [
+     "Five-finger grip force",
+     "100 N"
+    ],
+    [
+     "Thumb / four-finger fingertip force",
+     "15 N / 20 N"
+    ],
+    [
+     "Repeatability",
+     "±0.20 mm"
+    ],
+    [
+     "Four-finger bend range",
+     "69.9° · bend speed 200.5°/s"
+    ],
+    [
+     "Thumb rotation",
+     "75.8°"
+    ],
+    [
+     "Supply",
+     "DC 24–48 V · 0.3 A static, 1.8 A max"
+    ],
+    [
+     "Control",
+     "CAN / RS-485"
+    ]
+   ]
+  },
+  {
+   "page": "/dexterous-hands/linker-hand-l30-pro/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Active / passive DOF",
+     "17 active + 4 passive · 22 joints in total"
+    ],
+    [
+     "Drive",
+     "Biomimetic tendon — tendons run from actuators in the palm to the fingers"
+    ],
+    [
+     "Weight",
+     "about 1.2 kg"
+    ],
+    [
+     "Load",
+     "15 kg"
+    ],
+    [
+     "Five-finger grip force",
+     "39 N"
+    ],
+    [
+     "Thumb / four-finger fingertip force",
+     "6.5 N / 9 N"
+    ],
+    [
+     "Open / close time",
+     "0.2 s"
+    ],
+    [
+     "Fingertip speed",
+     "above 400°/s · thumb bend 450°/s"
+    ],
+    [
+     "Repeatability",
+     "±0.2 mm"
+    ],
+    [
+     "Sensing",
+     "Fingertip tactile array"
+    ],
+    [
+     "Control",
+     "CAN FD · 900 Hz communication"
+    ],
+    [
+     "Supply",
+     "DC 24 V ±10% · 0.16 A static, 2.7 A max"
+    ]
+   ]
+  },
+  {
+   "page": "/dexterous-hands/linker-hand-l6/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Active / passive DOF",
+     "6 active + 5 passive joints"
+    ],
+    [
+     "Drive",
+     "Linkage with a ball-screw electric cylinder, ~90% efficient, 200 N rod thrust"
+    ],
+    [
+     "Weight",
+     "607 g"
+    ],
+    [
+     "Load",
+     "28 kg"
+    ],
+    [
+     "Five-finger grip force",
+     "50 N"
+    ],
+    [
+     "Thumb / four-finger fingertip force",
+     "12 N / 15 N"
+    ],
+    [
+     "Repeatability",
+     "<±0.2 mm"
+    ],
+    [
+     "Four-finger bend speed",
+     "201°/s · thumb 131°/s"
+    ],
+    [
+     "Supply",
+     "DC 24 V ±10% · 0.2 A static, 5.6 A max"
+    ],
+    [
+     "Control",
+     "CAN / RS-485"
+    ],
+    [
+     "Life",
+     "tested beyond 1 million cycles"
+    ]
+   ]
+  },
+  {
+   "page": "/dexterous-hands/linker-hand-o20/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Active DOF",
+     "16 — every joint driven, no passive joints"
+    ],
+    [
+     "Drive",
+     "Direct drive per joint, with an internal screw reduction"
+    ],
+    [
+     "Weight",
+     "888 g"
+    ],
+    [
+     "Load",
+     "20 kg rated · 36 kg peak"
+    ],
+    [
+     "Five-finger grip force",
+     "44 N"
+    ],
+    [
+     "Thumb / four-finger fingertip force",
+     "6.5 N / 10 N"
+    ],
+    [
+     "Repeatability",
+     "±0.20 mm"
+    ],
+    [
+     "Open / close time",
+     "0.88 s"
+    ],
+    [
+     "Four-finger bend range",
+     "92.3°"
+    ],
+    [
+     "Control",
+     "CAN FD"
+    ],
+    [
+     "Supply",
+     "24 V DC ±10% · 2 A max"
+    ],
+    [
+     "Hold",
+     "Self-locking — holds position with power off"
+    ]
+   ]
+  },
+  {
+   "page": "/dexterous-hands/linker-hand-o30/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Active DOF",
+     "20"
+    ],
+    [
+     "Drive",
+     "Direct drive in the fingers — no tendon path, no cable wear"
+    ],
+    [
+     "Weight",
+     "730 g"
+    ],
+    [
+     "Grip payload",
+     "30 kg"
+    ],
+    [
+     "Five-finger grip force",
+     "70 N"
+    ],
+    [
+     "Thumb / four-finger fingertip force",
+     "24 N / 30 N"
+    ],
+    [
+     "Repeatability",
+     "±0.20 mm"
+    ],
+    [
+     "Open / close time",
+     "0.8 s"
+    ],
+    [
+     "Palm envelope",
+     "200 × 92 × 47 mm"
+    ],
+    [
+     "Sensing",
+     "Tactile sensing options across the hand — specify the option with the order"
+    ],
+    [
+     "Control",
+     "CAN / CAN FD · 500 Hz communication"
+    ],
+    [
+     "Supply",
+     "24–48 V DC · max power 150 W"
+    ],
+    [
+     "SDK",
+     "Open SDK, ROS topics and URDF for Isaac Gym / PyBullet / MuJoCo"
+    ],
+    [
+     "Best for",
+     "Humanoid platforms, research, contact-rich manipulation"
+    ]
+   ]
+  },
+  {
+   "page": "/dexterous-hands/linker-hand-o6/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Active / passive DOF",
+     "6 active + 5 passive joints"
+    ],
+    [
+     "Drive",
+     "Linkage (connecting-rod) transmission — not tendon"
+    ],
+    [
+     "Weight",
+     "360 g"
+    ],
+    [
+     "Grip payload",
+     "up to 50 kg with a five-finger wrap"
+    ],
+    [
+     "Five-finger grip force",
+     "70 N"
+    ],
+    [
+     "Thumb / four-finger fingertip force",
+     "20 N / 25 N"
+    ],
+    [
+     "Four-finger bend range",
+     "92.6° · bend speed 74.8°/s"
+    ],
+    [
+     "Repeatability",
+     "<±0.20 mm"
+    ],
+    [
+     "Material",
+     "Aerospace-grade aluminium"
+    ],
+    [
+     "Tactile sensor",
+     "Optional"
+    ],
+    [
+     "Per-finger control",
+     "Yes — individual finger commands, not only preset gestures"
+    ],
+    [
+     "Control",
+     "CAN / CAN FD / RS-485 / EtherCAT · USB-to-CAN adapter included"
+    ],
+    [
+     "Supply",
+     "24–48 V DC"
+    ],
+    [
+     "SDK",
+     "Open SDK, ROS topics and URDF for Isaac Gym / PyBullet / MuJoCo"
+    ],
+    [
+     "Power adapter",
+     "Supplied with a GB (type I) plug — US buyers need a GB→US adapter, we can ship one"
+    ]
+   ]
+  },
+  {
+   "page": "/docs/lerobot-damiao-motor-types/",
+   "section": "Supported motor types",
+   "table": "",
+   "columns": [
+    "motor_type_str",
+    "PMAX (rad)",
+    "VMAX (rad/s)",
+    "TMAX (N·m)"
+   ],
+   "rows": [
+    [
+     "dm3507",
+     "12.5",
+     "30",
+     "10"
+    ],
+    [
+     "dm4310",
+     "12.5",
+     "30",
+     "10"
+    ],
+    [
+     "dm4310_48v",
+     "12.5",
+     "50",
+     "10"
+    ],
+    [
+     "dm4340",
+     "12.5",
+     "8",
+     "28"
+    ],
+    [
+     "dm4340_48v",
+     "12.5",
+     "10",
+     "28"
+    ],
+    [
+     "dm6006",
+     "12.5",
+     "45",
+     "20"
+    ],
+    [
+     "dm8006",
+     "12.5",
+     "45",
+     "40"
+    ],
+    [
+     "dm8009",
+     "12.5",
+     "45",
+     "54"
+    ],
+    [
+     "dm10010l",
+     "12.5",
+     "25",
+     "200"
+    ],
+    [
+     "dm10010",
+     "12.5",
+     "20",
+     "200"
+    ],
+    [
+     "dmh3510",
+     "12.5",
+     "280",
+     "1"
+    ],
+    [
+     "dmh6215",
+     "12.5",
+     "45",
+     "10"
+    ],
+    [
+     "dmg6220",
+     "12.5",
+     "45",
+     "10"
+    ]
+   ]
+  },
+  {
+   "page": "/glossary/planetary-joint-module/",
+   "section": "Planetary against harmonic, at a glance",
+   "table": "",
+   "columns": [
+    "",
+    "Planetary",
+    "Harmonic"
+   ],
+   "rows": [
+    [
+     "Backlash",
+     "6–12 arcmin on the frames we quote",
+     "under 1 arcmin, typically 30–60 arcsec"
+    ],
+    [
+     "Ratio per stage",
+     "3–10:1, stacked for more",
+     "50–160:1 in one stage"
+    ],
+    [
+     "Efficiency",
+     "90–96%",
+     "70–85%"
+    ],
+    [
+     "Shock and impact",
+     "load shared across several planets",
+     "flexspline is the compliant element and ages under impact"
+    ],
+    [
+     "Length at high ratio",
+     "grows with each stage",
+     "short along the axis"
+    ],
+    [
+     "Cost at equal torque",
+     "lower",
+     "higher"
+    ],
+    [
+     "Normally used on",
+     "knee, ankle, hip, waist, base drive, grippers",
+     "shoulder, elbow, wrist, hand, precision waist"
     ]
    ]
   },
@@ -2008,6 +2915,107 @@
    ]
   },
   {
+   "page": "/insights/harmonic-drive-actuators-guide/",
+   "section": "Where harmonic actuators break",
+   "table": "",
+   "columns": [
+    "Failure mode",
+    "What is physically happening",
+    "Early signal you can measure"
+   ],
+   "rows": [
+    [
+     "Flexspline fatigue",
+     "The thin-walled cup is deformed twice per input revolution; cyclic stress accumulates at the tooth root and the fillet.",
+     "Rising no-load current, a new audible tone at a specific input speed, eventually a crack or ratcheting under load"
+    ],
+    [
+     "Ratcheting / tooth jump",
+     "A shock or an overload deflects the flexspline far enough that teeth skip instead of rolling into engagement.",
+     "A one-off position jump the encoder cannot reconcile; often followed by a permanent backlash increase"
+    ],
+    [
+     "Backlash growth",
+     "Wear at the tooth flanks and at the wave-generator bearing increases lost motion from new-condition figures.",
+     "Reversal error creeps from arc-seconds toward arc-minutes; repeatability degrades before accuracy does"
+    ],
+    [
+     "Lubrication and thermal drift",
+     "Grease migrates or degrades under continuous duty; the housing runs hot, the grease thins, and the wear rate rises.",
+     "Housing temperature climbing at a fixed duty cycle; torque constant drift; backlash that changes with temperature"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/harmonic-drive-actuators-guide/",
+   "section": "Service life is a duty-cycle number",
+   "table": "",
+   "columns": [
+    "Input",
+    "Why it dominates life",
+    "What to ask the factory for"
+   ],
+   "rows": [
+    [
+     "Output torque as a fraction of rated",
+     "Fatigue life falls steeply as mean load rises; running continuously at rated is a different machine from intermittent use at 30%.",
+     "Rated life at your mean torque and speed, not a catalogue maximum"
+    ],
+    [
+     "Reversals per hour",
+     "Every reversal unloads and reloads the tooth flanks; a walking knee and a camera pan axis are not comparable.",
+     "Start-stop cycle rating and the test duty cycle behind it"
+    ],
+    [
+     "Shock and peak events",
+     "Ratcheting is a step change, not wear; one bad landing can reset the backlash permanently.",
+     "Allowable instantaneous peak, and whether a brake is integrated to avoid back-driving on power loss"
+    ],
+    [
+     "Thermal environment",
+     "Housing temperature sets grease life, which sets wear rate.",
+     "Continuous duty class and the ambient / heatsinking the rating assumes"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/harmonic-drive-actuators-guide/",
+   "section": "What to check on the sample, before the production order",
+   "table": "",
+   "columns": [
+    "Check",
+    "How",
+    "Reject if"
+   ],
+   "rows": [
+    [
+     "Baseline backlash and repeatability",
+     "Measure unloaded reversal error at several output angles, log it with the unit cold and hot.",
+     "The new-condition figure already differs from the datasheet, or shifts significantly with temperature"
+    ],
+    [
+     "No-load current vs speed",
+     "Sweep the input speed range and record current; look for a narrow peak that indicates a resonance or a bearing defect.",
+     "A sharp current spike that was not present on other units of the same frame"
+    ],
+    [
+     "Thermal soak at your real duty cycle",
+     "Run the actual motion profile for a full shift with the housing in its real enclosure.",
+     "Housing temperature keeps climbing instead of stabilising, or torque constant drifts measurably"
+    ],
+    [
+     "Reversal endurance",
+     "Run a shortened high-reversal cycle, then re-measure backlash and repeatability.",
+     "Measurable backlash growth after a modest cycle count"
+    ],
+    [
+     "Brake and sensor function",
+     "Cycle the holding brake power-off; verify the torque sensor is on the output side if you specified it.",
+     "Back-driving on power loss, or a motor-side sensor presented as output-side"
+    ]
+   ]
+  },
+  {
    "page": "/insights/harmonic-vs-planetary-joint-modules/",
    "section": "Side by side",
    "table": "",
@@ -2046,6 +3054,135 @@
      "Typical use",
      "Arm / leg / waist axes",
      "Lifting, wheels, grippers"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/how-to-build-a-robot-arm/",
+   "section": "2. Give each of the seven axes a job",
+   "table": "",
+   "columns": [
+    "Axis",
+    "Role",
+    "What actually decides it",
+    "Common beginner mistake"
+   ],
+   "rows": [
+    [
+     "J1–J2",
+     "Shoulder pitch / roll",
+     "Full distal mass at full horizontal reach; base stability",
+     "Copying the elbow frame up the chain"
+    ],
+    [
+     "J3",
+     "Upper-arm yaw (redundancy)",
+     "Interface, stiffness, harness routing",
+     "Sizing it for gravity it barely sees"
+    ],
+    [
+     "J4",
+     "Elbow pitch",
+     "Forearm plus tool mass; acceleration",
+     "Ignoring that a heavier elbow frame is paid for again at the shoulder"
+    ],
+    [
+     "J5–J7",
+     "Wrist roll / pitch / yaw",
+     "Tool orientation, stiffness, connector space",
+     "Over-sizing for safety and adding distal mass"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/how-to-build-a-robot-arm/",
+   "section": "3. Work through the configuration decisions in order",
+   "table": "",
+   "columns": [
+    "Decision",
+    "Options",
+    "How to choose",
+    "What breaks if you get it wrong"
+   ],
+   "rows": [
+    [
+     "Gearbox by axis",
+     "Harmonic / planetary",
+     "Precision and torque density near the wrist and upper body; shock tolerance and cost per axis for high-impact, high-duty axes",
+     "Backlash growth or a fatigue problem found only after months of running"
+    ],
+    [
+     "Fieldbus",
+     "CAN FD / EtherCAT / CANopen",
+     "Low axis counts and prototypes tolerate CAN FD in MIT mode; synchronised seven-axis motion wants a deterministic EtherCAT cycle",
+     "Controller bring-up stalls; custom firmware variants push lead times out"
+    ],
+    [
+     "Holding brake",
+     "Integrated / none",
+     "Any axis that must not drop the arm or payload when power is cut, especially vertical pitch axes and anything on a mobile base",
+     "Arm falls on power loss; brake mass and cabling were never in the load case"
+    ],
+    [
+     "Sensing",
+     "Motor encoder / output encoder / torque sensor",
+     "Output-side encoder where backlash must be visible to the controller; torque sensing only where contact is unexpected and expensive",
+     "Paying for sensors on all seven axes, or discovering the controller cannot see the reducer's lost motion"
+    ],
+    [
+     "Power and harness",
+     "24 V / 48 V, through-hole, cable exit",
+     "Check the drive power budget with the arms fully extended, and confirm connector and cable exit before the frame is chosen",
+     "Brown-out at the worst pose; a harness that cannot pass through the joint"
+    ],
+    [
+     "Tool flange",
+     "Gripper / dexterous hand / custom",
+     "Mass and moment of the tool are part of every upstream torque calculation",
+     "Changing the gripper later silently eats the wrist margin"
+    ],
+    [
+     "Mounting interface",
+     "Flange pattern, STEP, adapter",
+     "Confirm the exact drawing and tolerances for the unit you will receive",
+     "Brackets that fit the PDF but not the part in the box"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/how-to-build-a-robot-arm/",
+   "section": "6. Validate the whole configuration before you commit",
+   "table": "",
+   "columns": [
+    "Send",
+    "Why it matters",
+    "Example for a first arm"
+   ],
+   "rows": [
+    [
+     "Design target and axis count",
+     "Sets the kinematic structure and which axes are redundancy",
+     "7-DOF research arm on a fixed bench"
+    ],
+    [
+     "Payload, reach, tool mass",
+     "Drives every gravity term upstream",
+     "Gripper plus workpiece at full horizontal reach"
+    ],
+    [
+     "Key poses / duty cycle",
+     "Finds the hard case, not the average",
+     "Hold horizontal for 30 s, then a 90° shoulder move"
+    ],
+    [
+     "Fixed constraints",
+     "Narrows the shortlist without rework",
+     "48 V, EtherCAT, existing controller, frame limit"
+    ],
+    [
+     "Where you are stuck",
+     "Lets us check one marginal axis instead of re-solving everything",
+     "Elbow frame looks marginal; is a bigger wrist worth it?"
     ]
    ]
   },
@@ -2292,6 +3429,217 @@
    ]
   },
   {
+   "page": "/insights/how-to-size-7dof-arm-actuators/",
+   "section": "Freeze the envelope before opening a catalogue",
+   "table": "",
+   "columns": [
+    "Input",
+    "Worked value",
+    "Why it matters"
+   ],
+   "rows": [
+    [
+     "Upper arm, shoulder → elbow",
+     "0.30 m, 3.0 kg, CoM 0.15 m from shoulder",
+     "Sets the first lever arm"
+    ],
+    [
+     "Forearm, elbow → wrist",
+     "0.33 m, 2.0 kg, CoM 0.12 m past elbow",
+     "Paid again at the shoulder"
+    ],
+    [
+     "Gripper + payload",
+     "4.8 kg (0.8 + 4.0 kg) at the tool flange",
+     "Dominant term on every pitch axis"
+    ],
+    [
+     "Total reach",
+     "0.63 m",
+     "Enters gravity linearly and inertia as a square"
+    ],
+    [
+     "Target move",
+     "Shoulder 90° in about 1.2 s",
+     "Fixes angular acceleration later"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/how-to-size-7dof-arm-actuators/",
+   "section": "The two terms that set joint torque",
+   "table": "",
+   "columns": [
+    "Joint role",
+    "Typical α (rad/s2)",
+    "Note"
+   ],
+   "rows": [
+    [
+     "Shoulder / waist",
+     "3–5",
+     "Base tipping and cycle time usually bind first"
+    ],
+    [
+     "Elbow",
+     "5–8",
+     "Fastest effective motion with moderate inertia"
+    ],
+    [
+     "Wrist",
+     "8–15",
+     "Small inertia, short travel, high acceleration"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/how-to-size-7dof-arm-actuators/",
+   "section": "The frame shortlist, not a recommendation list",
+   "table": "",
+   "columns": [
+    "Frame",
+    "Ratio",
+    "Continuous / peak (N·m)",
+    "Rated speed",
+    "Reference mass"
+   ],
+   "rows": [
+    [
+     "Φ48",
+     "101:1",
+     "6.5 / 16",
+     "30 rpm",
+     "0.27 kg"
+    ],
+    [
+     "Φ58",
+     "101:1",
+     "20 / 45",
+     "30 rpm",
+     "0.55 kg"
+    ],
+    [
+     "Φ68",
+     "101:1",
+     "33 / 82",
+     "30 rpm",
+     "0.83 kg"
+    ],
+    [
+     "Φ83",
+     "101:1",
+     "53 / 120",
+     "30 rpm",
+     "1.26 kg"
+    ],
+    [
+     "Φ102",
+     "161:1",
+     "124 / 280",
+     "12 rpm",
+     "2.00 kg"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/how-to-size-7dof-arm-actuators/",
+   "section": "The other six joints",
+   "table": "",
+   "columns": [
+    "Joint",
+    "Role",
+    "Working torque",
+    "Frame",
+    "Margin"
+   ],
+   "rows": [
+    [
+     "J1",
+     "Shoulder pitch",
+     "51.6 N·m",
+     "Φ102",
+     "2.4×"
+    ],
+    [
+     "J2",
+     "Shoulder roll",
+     "51.6 N·m",
+     "Φ102",
+     "2.4×"
+    ],
+    [
+     "J3",
+     "Upper-arm yaw",
+     "Near zero",
+     "Φ68",
+     "Structural"
+    ],
+    [
+     "J4",
+     "Elbow pitch",
+     "21.2 N·m",
+     "Φ68",
+     "1.6×"
+    ],
+    [
+     "J5",
+     "Wrist roll",
+     "< 0.5 N·m",
+     "Φ48",
+     "Structural"
+    ],
+    [
+     "J6",
+     "Wrist pitch",
+     "6.2 N·m",
+     "Φ58",
+     "3.2×"
+    ],
+    [
+     "J7",
+     "Wrist yaw",
+     "< 0.5 N·m",
+     "Φ48",
+     "Structural"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/how-to-size-7dof-arm-actuators/",
+   "section": "What the datasheet will not tell you",
+   "table": "",
+   "columns": [
+    "Stated as",
+    "Ask instead"
+   ],
+   "rows": [
+    [
+     "Peak torque",
+     "For how many seconds, at what bus voltage and winding temperature?"
+    ],
+    [
+     "Rated torque",
+     "Which duty class, at what ambient, with what heatsinking?"
+    ],
+    [
+     "Weight",
+     "With brake? With connector and cable? This exact unit?"
+    ],
+    [
+     "Backlash",
+     "Gear only or assembled module, and at what load?"
+    ],
+    [
+     "EtherCAT",
+     "What cycle time and clock jitter, and is CiA 402 exposed?"
+    ],
+    [
+     "Torque sensor",
+     "Output side or motor side, and available on this frame?"
+    ]
+   ]
+  },
+  {
    "page": "/insights/how-to-size-joint-modules/",
    "section": "Torque by joint position",
    "table": "",
@@ -2367,7 +3715,7 @@
    "table": "",
    "columns": [
     "Condition",
-    "Derating"
+    "Derating (est.)"
    ],
    "rows": [
     [
@@ -2385,6 +3733,147 @@
     [
      "Combined real-world",
      "≈ ×0.57"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/humanoid-robot-joint-modules/",
+   "section": "1. Start from the axis, not the catalogue",
+   "table": "",
+   "columns": [
+    "Axis group",
+    "Rated / peak (N·m)",
+    "Reducer & useful ratio band",
+    "Frames we publish (catalogue ranges)",
+    "Option that cannot be omitted"
+   ],
+   "rows": [
+    [
+     "Hip pitch / roll / yaw",
+     "80–200 / 240–600",
+     "Planetary or RV, 50:1–80:1",
+     "Motorevo PA Φ35–Φ105 (6–80 N·m rated, 18–400 N·m peak start-stop), Synertech TK-P Φ65–Φ130 (11.5–68.5 N·m rated), EYOU RHU Φ52–Φ130 (3.7–363 N·m rated)",
+     "Holding brake; shock derating by fatigue events, not torque alone"
+    ],
+    [
+     "Knee pitch",
+     "60–150 / 180–450",
+     "Planetary, 50:1–80:1",
+     "Motorevo PA, Synertech TK-P; high-torque Crabnova RBV3 R120 frame (101:1 at 145/350 N·m, 161:1 at 180/450 N·m, MAX at 300/550 N·m)",
+     "Brake on a vertical axis; thermal derating of continuous torque"
+    ],
+    [
+     "Ankle pitch / roll",
+     "30–60 / 90–180",
+     "Planetary, 50:1–80:1",
+     "Motorevo PA mid frames, Ti5 Φ30–Φ100 (1.8–169 N·m)",
+     "Backdrivability for compliant ground contact"
+    ],
+    [
+     "Waist yaw",
+     "40–120 / 120–360",
+     "Harmonic, 80:1–120:1",
+     "Tongchuan TCHL Φ52–Φ131 (≤60 arcsec transmission accuracy, ≤10 arcsec repeatability), harmonic range to Φ170",
+     "Brake holding under asymmetric load; stiffness at operating torque"
+    ],
+    [
+     "Shoulder (3 axes), elbow pitch",
+     "30–50 / 90–150; 20–40 / 60–120",
+     "Harmonic, 80:1–120:1",
+     "Tongchuan TCHL, EYOU PHA/PHU/RHU, Crabnova RBV3 Φ48–Φ120 (6.5–300 N·m rated)",
+     "Output-side or dual encoder where backlash must be visible to the controller"
+    ],
+    [
+     "Wrist pitch / yaw",
+     "5–15 / 15–45",
+     "Micro harmonic, 100:1–160:1",
+     "DAMIAO DM-JH (51:1 and 101:1, 3.2–50 N·m), Ti5 compact actuators Φ30–Φ100",
+     "Mass and connector space; do not over-size for safety"
+    ],
+    [
+     "Finger joints",
+     "0.5–2 / 1.5–6",
+     "Micro harmonic / planetary, 50:1–100:1",
+     "DAMIAO DM-J planetary (6:1–48:1, 0.8–100 N·m, 24 V, dual encoder)",
+     "Backdrivability and size; arcmin figures are noise at this scale"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/humanoid-robot-joint-modules/",
+   "section": "3. Options are decided per axis, not per robot",
+   "table": "",
+   "columns": [
+    "Option",
+    "Where it earns its place",
+    "Where it is usually wasted",
+    "What to ask the factory"
+   ],
+   "rows": [
+    [
+     "Power-off holding brake",
+     "Vertical pitch axes, waist yaw, anything on a mobile base; RBV3 builds include one in the same envelope, and Tongchuan offers holding-brake variants on every frame",
+     "Horizontal yaw axes and finger joints that cannot drop a load",
+     "Brake holding torque and whether the quoted mass includes it"
+    ],
+    [
+     "Torque sensor",
+     "Four to eight of twenty to forty axes: legs on a shared floor, wrists and hands that grasp unmodelled objects",
+     "Every axis — motor current plus a dual encoder loses very little elsewhere",
+     "Sensor side (motor or output), calibration burden, and whether it changes the frame length"
+    ],
+    [
+     "Output / dual encoder",
+     "Wrists and arms where the reducer's lost motion must be visible to the controller; RBV3 standard build is dual 21-bit absolute",
+     "Finger joints; impact-heavy leg axes where stiffness dominates",
+     "Encoder location, bit count, and whether the backlash figure is gear-only or assembled-module"
+    ],
+    [
+     "Fieldbus",
+     "EtherCAT once synchronised motion spans many axes; CAN FD in MIT mode for prototypes and low axis counts; RS-485 on specific lines",
+     "Mixing two stacks without a controller plan — it works, but costs a second software stack",
+     "Exact protocol variant, object dictionary or frame layout, and firmware version"
+    ],
+    [
+     "Supply & harness",
+     "48 V nominal for Motorevo PA (12–72 V window); 24 V nominal on DAMIAO miniatures; 24–80 V depending on line",
+     "Choosing the frame before the drive power budget with the arms extended",
+     "Through-hole diameter and cable exit before the mechanical design is frozen"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/humanoid-robot-joint-modules/",
+   "section": "5. What to put in the enquiry",
+   "table": "",
+   "columns": [
+    "Field",
+    "What a useful answer looks like"
+   ],
+   "rows": [
+    [
+     "Axis and job",
+     "\"Knee pitch, single-support stance, walking at 1.5 m/s, no jumping\""
+    ],
+    [
+     "Torque",
+     "Rated and peak, with the tier named, plus holding time under load"
+    ],
+    [
+     "Envelope",
+     "Frame diameter, length, mass budget, through-hole for cabling"
+    ],
+    [
+     "Interface",
+     "Bus variant, supply voltage, connector and cable exit"
+    ],
+    [
+     "Options",
+     "Brake, encoder arrangement, torque sensor, IP rating"
+    ],
+    [
+     "Quantity",
+     "Prototype units now, production batch and when — ask for both on one enquiry so firmware and spares match"
     ]
    ]
   },
@@ -2458,6 +3947,37 @@
   },
   {
    "page": "/insights/joint-module-accuracy-specs/",
+   "section": "Robot joint encoder: motor side, output side or dual",
+   "table": "",
+   "columns": [
+    "Encoder arrangement",
+    "What it reads",
+    "What it hides",
+    "Typical fit"
+   ],
+   "rows": [
+    [
+     "Motor side",
+     "Motor shaft position",
+     "Reducer backlash and compliance between motor and load",
+     "Compact integrated joints and cost-sensitive axes"
+    ],
+    [
+     "Output side",
+     "Actual output position after the reducer",
+     "Very little at the load; motor commutation still needs its own sensing",
+     "Wrists and arms that must hold position under varying load"
+    ],
+    [
+     "Dual",
+     "Both motor and output position",
+     "Only calibration error and bearing compliance at the output",
+     "RBV3 harmonic modules; integrated planetary lines"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/joint-module-accuracy-specs/",
    "section": "Which number matters on which axis",
    "table": "",
    "columns": [
@@ -2494,6 +4014,499 @@
    ]
   },
   {
+   "page": "/insights/low-cost-harmonic-joint-modules/",
+   "section": "3. What you give up at $189",
+   "table": "2.4 Tiers replaced the single flagship",
+   "columns": [
+    "",
+    "RB Lite",
+    "RB DNN (base)",
+    "RBV3 performance"
+   ],
+   "rows": [
+    [
+     "Gear / ratio",
+     "Harmonic, 101:1",
+     "Harmonic, 101:1",
+     "Harmonic, 101:1 and 161:1"
+    ],
+    [
+     "Holding brake",
+     "No",
+     "Yes",
+     "Yes, power-off"
+    ],
+    [
+     "Torque sensor",
+     "No",
+     "No",
+     "Yes, ≤0.5% FS"
+    ],
+    [
+     "Encoder",
+     "Dual 21-bit absolute",
+     "Dual 23-bit magnetic",
+     "Dual 21-bit absolute (23-bit custom)"
+    ],
+    [
+     "Bus",
+     "CAN",
+     "CANopen / CAN FD / EtherCAT",
+     "CAN FD / EtherCAT"
+    ],
+    [
+     "Supply",
+     "48 V DC",
+     "48 V DC",
+     "48 V"
+    ],
+    [
+     "R48 rated / peak",
+     "5 / 11 N·m, 0.26 kg",
+     "6.5 / 16 N·m, 0.27 kg",
+     "6.5 / 16 N·m, 0.276 kg"
+    ],
+    [
+     "Entry price",
+     "from $189",
+     "Not published; by quotation",
+     "Not published; by quotation"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/low-cost-harmonic-joint-modules/",
+   "section": "4. The three Lite frames",
+   "table": "2.4 Tiers replaced the single flagship",
+   "columns": [
+    "Frame",
+    "From price",
+    "Rated / peak",
+    "Mass",
+    "Size",
+    "Through-bore",
+    "Published use"
+   ],
+   "rows": [
+    [
+     "R48-Lite · Φ48",
+     "$189",
+     "5 / 11 N·m",
+     "0.26 kg",
+     "Φ48 × 45.5",
+     "Φ8",
+     "Neck, wrist on small humanoids; finger-scale joints where mass is the constraint"
+    ],
+    [
+     "R58-Lite · Φ58",
+     "$249",
+     "20 / 45 N·m",
+     "0.46 kg",
+     "Φ58 × 58.0",
+     "Φ8",
+     "Wrists and elbows on 5–10 kg arms — one frame covering several axes"
+    ],
+    [
+     "R68-Lite · Φ68",
+     "$279",
+     "33 / 82 N·m",
+     "0.74 kg",
+     "Φ68 × 73.3",
+     "Φ18",
+     "Shoulder and elbow on light arms; 82 N·m peak under three-quarters of a kilo"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/low-cost-harmonic-joint-modules/",
+   "section": "5. Which axes can actually use a $189 module",
+   "table": "2.4 Tiers replaced the single flagship",
+   "columns": [
+    "Axis / requirement",
+    "Typical band",
+    "Lite tier?",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Neck, wrist on small humanoids; finger-scale joints",
+     "~5 / 11–19 N·m",
+     "Yes — R48-Lite, $189",
+     "Low mass dominates; no holding or force-control requirement"
+    ],
+    [
+     "Wrist, elbow on 5–10 kg arms",
+     "~20 / 42–45 N·m",
+     "Yes — R58-Lite, $249",
+     "One frame covers several axes; backdrivable and light"
+    ],
+    [
+     "Shoulder, elbow on light arms",
+     "~30 / 66–82 N·m",
+     "Yes — R68-Lite, $279",
+     "Highest Lite torque density; still under 0.75 kg"
+    ],
+    [
+     "Any axis that must lock on power loss",
+     "Any",
+     "No",
+     "Lite holds no load unpowered; take DNN (brake) or FBT (brake + sensor) on the same frame"
+    ],
+    [
+     "Axes needing force control or contact detection",
+     "Any",
+     "No",
+     "No torque sensor; RBV3 adds one in the same envelope, or use a wrist six-axis sensor"
+    ],
+    [
+     "Legs, hips, knees, ankles",
+     "Impact and reversing torque",
+     "No",
+     "Harmonic flexsplines tolerate shock poorly; planetary stages and brake-on-every-model lines fit better — see the axis-by-axis map"
+    ],
+    [
+     "Waist, heavy lifting axes",
+     "50–300 N·m rated",
+     "No",
+     "Beyond the Lite envelope; the FBN waist series and RBV3 frames cover it"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/robot-joint-design/",
+   "section": "1. Define what each axis has to do before anything else",
+   "table": "",
+   "columns": [
+    "Axis group",
+    "What it mostly does",
+    "Dominant design constraint",
+    "Lever that moves it"
+   ],
+   "rows": [
+    [
+     "Shoulder / elbow",
+     "Carries the whole distal arm at full reach",
+     "Torque at full lever arm, plus backlash seen at the tool",
+     "Place the actuator inboard; keep distal mass low"
+    ],
+    [
+     "Wrist",
+     "Orients the tool, often in a small envelope",
+     "Mass and connector space, then backlash",
+     "Compact integrated joint; avoid over-sizing"
+    ],
+    [
+     "Waist / torso",
+     "Holds the upper body against gravity",
+     "Holding torque and stiffness under asymmetric load",
+     "Brake on the gravity-loaded axis; bearing moment rating"
+    ],
+    [
+     "Hip / knee",
+     "Takes ground impact and reversing load",
+     "Shock tolerance, thermal duty and holding brake",
+     "Planetary or RV stage; thermal path out of the housing"
+    ],
+    [
+     "Ankle",
+     "Compliant ground contact and balance",
+     "Backdrivability and torque at low speed",
+     "Low-backlash planetary, sized to the lean torque not the peak"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/robot-joint-design/",
+   "section": "8. Review checklist before the first order",
+   "table": "",
+   "columns": [
+    "Check",
+    "What \"done\" looks like"
+   ],
+   "rows": [
+    [
+     "Axis table",
+     "Every axis has a job, rated and peak torque with the tier named, speed, duty and envelope"
+    ],
+    [
+     "Load path",
+     "Each bracket and bearing checked for moment and cantilever at the real tool centre point"
+    ],
+    [
+     "Stiffness",
+     "The softest element in each series chain identified, and the encoder side chosen to match"
+    ],
+    [
+     "Harness",
+     "Bend radius, strain relief, through-bore, connector orientation and service loop drawn on the model"
+    ],
+    [
+     "Options",
+     "Brake, encoder arrangement, torque sensor and IP rating named per axis, not assumed"
+    ],
+    [
+     "Bus and power",
+     "Protocol, supply voltage and regen path agreed with the control team"
+    ],
+    [
+     "Validation",
+     "Whole-machine check run before ordering: per-axis load across poses, centre of gravity, tipping and power budget"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/sourcing-robot-components-from-china/",
+   "section": "Step 1 — Write the specification before you email anyone",
+   "table": "",
+   "columns": [
+    "",
+    "Joint module / actuator",
+    "Dexterous hand"
+   ],
+   "rows": [
+    [
+     "Motion",
+     "Rated and peak torque per axis, output speed, ratio",
+     "Active DOF vs total joints, bend range, fingertip speed"
+    ],
+    [
+     "Envelope",
+     "Outer diameter, length, mass, through-hole for cabling",
+     "Wrist mass budget in grams, palm and finger volume"
+    ],
+    [
+     "Precision",
+     "Backlash, repeatability, torsional stiffness, encoder location",
+     "Fingertip repeatability, grip force per finger"
+    ],
+    [
+     "Interface",
+     "CAN / CAN FD / EtherCAT variant, connector, firmware expectations",
+     "Bus and SDK, ROS packages, URDF availability"
+    ],
+    [
+     "Options",
+     "Brake, torque sensor, dual encoder, IP rating",
+     "Tactile array, force feedback, glove compatibility"
+    ],
+    [
+     "Quantity",
+     "Prototype units, then the production batch, and when",
+     "Same, plus spare fingers or modules"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/sourcing-robot-components-from-china/",
+   "section": "Step 4 — Realistic lead times",
+   "table": "",
+   "columns": [
+    "Stage",
+    "Typical duration (approx.)",
+    "What actually stalls it"
+   ],
+   "rows": [
+    [
+     "Specification to shortlist",
+     "3–10 days",
+     "An incomplete torque or interface spec; waiting on your own mechanical design"
+    ],
+    [
+     "Sample build and ship",
+     "1–3 weeks",
+     "Non-stocked bus variant; a mounting change that needs a drawing revision"
+    ],
+    [
+     "Sample evaluation",
+     "1–2 weeks",
+     "Testing on your bench only when the arm is ready, not in parallel"
+    ],
+    [
+     "Production order",
+     "4–6 weeks catalogue · 8–12 weeks custom",
+     "Custom windings, connectors, brake or torque-sensor options; factory scheduling at small volume"
+    ],
+    [
+     "Transit",
+     "~1 week air · 4–5 weeks sea",
+     "Documentation errors at export; forwarder capacity in the last quarter"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/sourcing-robot-components-from-china/",
+   "section": "Step 5 — Compliance: the five documents",
+   "table": "",
+   "columns": [
+    "Document",
+    "Why it decides your landed cost"
+   ],
+   "rows": [
+    [
+     "HS code as declared",
+     "Reducers and complete actuators often classify differently; the code sets the duty rate and the import licensing route"
+    ],
+    [
+     "Material / RoHS declaration",
+     "Required for EU placement; a missing declaration can stop a shipment at the border and cannot be produced retroactively"
+    ],
+    [
+     "CE or equivalent conformity file",
+     "Only where the product claims it — make sure the claim and the file match"
+    ],
+    [
+     "Export-control classification",
+     "High-precision gearing and some sensing hardware carry dual-use screening; do this before the order, not at the forwarder"
+    ],
+    [
+     "Invoice and packing list",
+     "Must match the declared code line by line; a mismatch is the single most common reason a shipment sits"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/torque-sensors-which-axes-need-them/",
+   "section": "Three ways to get torque feedback, and what each one costs you",
+   "table": "",
+   "columns": [
+    "Method",
+    "What it actually measures",
+    "Good for",
+    "Blind to"
+   ],
+   "rows": [
+    [
+     "Motor current (FOC estimate, no extra hardware)",
+     "Motor torque, inferred from current and the torque constant",
+     "Gravity compensation, gross force limiting, torque-mode teaching, saturation protection",
+     "Gear friction and hysteresis, transmission loss, anything the reducer does to the signal"
+    ],
+    [
+     "Inline torque sensor on the output flange",
+     "Torque actually crossing the joint, after the reducer",
+     "Contact detection, force control, collision recovery, characterising a new module",
+     "Nothing structural — but it needs its own amplifier, harness, zeroing routine and overload protection"
+    ],
+    [
+     "Integrated sensor inside the module (e.g. a joint with brake and torque sensor built in)",
+     "Same as above, calibrated at the factory, sharing the module's connector",
+     "Production builds where you do not want to re-engineer a joint",
+     "Choice of range and bandwidth — you take what the module offers, and you cannot swap vendors without re-tuning the loop"
+    ]
+   ]
+  },
+  {
+   "page": "/insights/torque-sensors-which-axes-need-them/",
+   "section": "Which axes actually earn one",
+   "table": "",
+   "columns": [
+    "Axis",
+    "Verdict",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Hip pitch / roll, knee",
+     "Yes if the robot shares space with people",
+     "Highest stored energy in the machine and the highest chance of an unplanned collision. This is also where the sensor doubles as a fall detector."
+    ],
+    [
+     "Ankle pitch / roll",
+     "Conditional",
+     "Ground contact is expected, so the useful signal is force distribution, not presence. A foot force/torque sensor usually answers it better than two joint sensors."
+    ],
+    [
+     "Waist yaw / pitch",
+     "Usually no",
+     "Slow, high-inertia, rarely in unexpected contact. Current sensing plus a stiff joint is enough."
+    ],
+    [
+     "Shoulder, elbow",
+     "Conditional",
+     "Buy it if the arm carries unknown payloads or works near people; skip it for a fixed pick-and-place cell."
+    ],
+    [
+     "Wrist",
+     "Yes, as one 6-axis sensor rather than two joint sensors",
+     "One wrist force/torque sensor measures the whole hand's interaction, which is what you actually wanted to know."
+    ],
+    [
+     "Hand and fingers",
+     "Only if grasping is the product",
+     "Fingertip tactile sensing answers grasp questions that joint torque cannot; joint-level sensing inside a finger is rarely worth the harness."
+    ],
+    [
+     "Mobile base / wheels",
+     "No",
+     "Drive current already tells you about slip and load."
+    ]
+   ]
+  },
+  {
+   "page": "/insights/torque-sensors-which-axes-need-them/",
+   "section": "Five questions to ask in writing",
+   "table": "",
+   "columns": [
+    "#",
+    "Question",
+    "Why it changes the answer"
+   ],
+   "rows": [
+    [
+     "1",
+     "Is the quoted range the rated torque or the peak torque?",
+     "Sensors are specified against one of them, and the two differ by a factor of two to three on most humanoid joints."
+    ],
+    [
+     "2",
+     "What is the overload capacity, and what fails first?",
+     "Decides whether an impact costs a calibration or a joint."
+    ],
+    [
+     "3",
+     "How much does axial and moment load leak into the torque reading?",
+     "Cross-talk is the difference between a force loop that closes and one that hunts."
+    ],
+    [
+     "4",
+     "What is the zero drift over the operating temperature range, and how is it re-zeroed?",
+     "If re-zeroing needs the arm stripped down, it will not happen on schedule."
+    ],
+    [
+     "5",
+     "What is the bandwidth, and where does the delay sit?",
+     "Contact detection is a latency problem before it is an accuracy problem."
+    ]
+   ]
+  },
+  {
+   "page": "/insights/wuzhen-2026-embodied-ai-signals/",
+   "section": "Signal 4 · Safety inverted",
+   "table": "",
+   "columns": [
+    "Demo-era question",
+    "Deployment-era question"
+   ],
+   "rows": [
+    [
+     "How strong is the joint?",
+     "What limits it when it is ten times stronger than the task needs?"
+    ],
+    [
+     "How fast can you ship?",
+     "What does the brake do at power loss, mid-motion?"
+    ],
+    [
+     "Watch this video.",
+     "Show me the E-stop chain and the fault-propagation logic."
+    ],
+    [
+     "Version 2 has more DOF.",
+     "Did version 1’s harness survive a million cycles?"
+    ]
+   ]
+  },
+  {
    "page": "/joint-modules/compare/",
    "section": "Cross-brand reference by torque band",
    "table": "",
@@ -2507,47 +4520,47 @@
    ],
    "rows": [
     [
-     "~2 / 6",
+     "~2 / 3.5",
      "—",
      "—",
-     "R48-Lite (5/11, 0.26 kg)",
+     "—",
      "PHA08L-101 (1.65/3.3, 207 g)",
      "—"
     ],
     [
-     "~5 / 11",
+     "~5 / 11–19",
      "RI40-52 51:1 (3.5/8.3, 0.32 kg)",
      "—",
-     "R48-DNN (6.5/16, 0.27 kg)",
+     "R48-Lite (5/11, 0.26 kg) · R48-DNN (6.5/16, 0.27 kg)",
      "PHA11H-101 (5/11, 375 g)",
      "TCHL-11 100:1 (5.3/19, 0.37 kg)"
     ],
     [
-     "~7 / 23",
+     "~7–10 / 23–34",
      "RI50-70 51:1 (6.6/23, 0.66 kg)",
      "RI50-60 51:1 (6.6/23, 0.45 kg)",
-     "R58-DNN (20/45, 0.55 kg)",
+     "—",
      "PHU14H-70 101:1 (9.6/34, 812 g)",
      "TCHL-14 101:1 (6.5/24, 0.45 kg)"
     ],
     [
-     "~20 / 42",
+     "~20 / 42–45",
      "RI60-80 51:1 (19.8/42, 1.03 kg)",
      "RI60-70 51:1 (19.8/42, 0.73 kg)",
-     "R58-DNN (20/45, 0.55 kg) · R68-Lite (33/82, 0.74 kg)",
+     "R58-DNN (20/45, 0.55 kg)",
      "PHU17H-80 51:1 (19.8/42, 1143 g)",
      "—"
     ],
     [
-     "~30 / 67",
+     "~30 / 66–82",
      "RI60-80 101:1 (30/66, 1.03 kg)",
      "RI60-70 101:1 (30/66, 0.73 kg)",
-     "R68-DNN (33/82, 0.83 kg)",
+     "R68-Lite (33/82, 0.74 kg) · R68-DNN (33/82, 0.83 kg)",
      "PHU17H-80 101:1 (30/66, 1143 g)",
      "TCHL-17 101:1 (29/67, 0.93 kg)"
     ],
     [
-     "~50 / 102",
+     "~42–53 / 91–120",
      "RI70-90 81:1 (42/91, 1.27 kg)",
      "RI70-80 81:1 (42/91, 0.90 kg)",
      "R83-DNN (53/120, 1.26 kg) · R83-FBN (53/120, 1.40 kg)",
@@ -2558,12 +4571,20 @@
      "~84 / 194",
      "RI80-110 101:1 (84/194, 2.06 kg)",
      "RI80-97 101:1 (84/194, 1.50 kg)",
-     "R102-FBN (147/350, 2.20 kg)",
+     "—",
      "PHU25H-110 101:1 (84/194, 2354 g)",
      "TCHL-25 101:1 (83/194, 1.85 kg)"
     ],
     [
-     "~169 / 411",
+     "~147 / 350",
+     "—",
+     "—",
+     "R102-FBN (147/350, 2.20 kg)",
+     "—",
+     "—"
+    ],
+    [
+     "~169 / 411–450",
      "RI100-142 101:1 (169/411, 3.96 kg)",
      "RI100-120 101:1 (169/411, 2.52 kg)",
      "R120-FBN (180/450, 4.10 kg)",
@@ -2571,7 +4592,7 @@
      "TCHL-32 101:1 (169/411, 3.30 kg)"
     ],
     [
-     "~300 / 650+",
+     "~250–320 / 650+",
      "RI110-170 121:1 (363/762, 6.84 kg)",
      "—",
      "R120-MAX-FBN (300/600, 4.60 kg)",
@@ -2692,79 +4713,2930 @@
    ]
   },
   {
-   "page": "/joint-modules/harmonic/",
-   "section": "Selection tables",
-   "table": "Tongchuan (TC Drive / HarmoCore) — TCHL lightweight harmonic actuators",
+   "page": "/joint-modules/crabnova-rbv3-r102/",
+   "section": "Full specification",
+   "table": "",
    "columns": [
-    "Model",
-    "Size (OD × L)",
-    "Ratios",
-    "Rated @2000 rpm (N·m)",
-    "Peak start/stop (N·m)",
-    "Peak output (N·m)",
-    "Weight",
-    "Through-bore"
+    "Parameter",
+    "Value"
    ],
    "rows": [
     [
-     "TCHL-11",
-     "Φ52 × 57",
-     "50 / 80 / 100",
-     "5.3",
-     "19",
-     "25",
-     "0.37 kg",
-     "Φ8"
+     "Frame / size",
+     "Φ102 × 86.3 mm"
     ],
     [
-     "TCHL-14",
-     "Φ65 × 55",
-     "51 / 81 / 101",
+     "Ratio",
+     "101:1 · harmonic CMCS-32"
+    ],
+    [
+     "Rated torque",
+     "85 N·m"
+    ],
+    [
+     "Peak torque",
+     "195 N·m"
+    ],
+    [
+     "Rated output speed",
+     "30 rpm"
+    ],
+    [
+     "Weight",
+     "1.95 kg ±20 g"
+    ],
+    [
+     "Through-bore",
+     "Φ20 mm"
+    ],
+    [
+     "Holding brake",
+     "Static torque ≥1.9 N·m, power-off engaged"
+    ],
+    [
+     "Torque sensor",
+     "350 N·m range, ≤±0.5% F.S., 0.1% F.S. resolution"
+    ],
+    [
+     "Encoder",
+     "Dual 21-bit absolute (23-bit build to order)"
+    ],
+    [
+     "Comms",
+     "CAN FD / EtherCAT"
+    ],
+    [
+     "Supply",
+     "48 V DC · 9.3 A rated / 33.8 A peak"
+    ],
+    [
+     "Ingress protection",
+     "IP67 variant available"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/crabnova-rbv3-r120-101/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ120 frame · 113 mm P.C.D."
+    ],
+    [
+     "Ratio",
+     "101:1 · harmonic CMCS-40"
+    ],
+    [
+     "Rated torque",
+     "145 N·m"
+    ],
+    [
+     "Peak torque",
+     "350 N·m"
+    ],
+    [
+     "Rated output speed",
+     "20 rpm"
+    ],
+    [
+     "Weight",
+     "3.85 kg ±30 g"
+    ],
+    [
+     "Through-bore",
+     "Φ23 mm"
+    ],
+    [
+     "Torque sensor",
+     "400 N·m range, ≤±0.5% F.S., 0.1% F.S. resolution"
+    ],
+    [
+     "Encoder",
+     "Dual 21-bit absolute (23-bit build to order)"
+    ],
+    [
+     "Comms",
+     "CAN FD / EtherCAT"
+    ],
+    [
+     "Supply",
+     "48 V DC · 17.9 A rated / 59.5 A peak"
+    ],
+    [
+     "Holding brake",
+     "Static torque >5 N·m, power-off engaged"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/crabnova-rbv3-r120-max/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame",
+     "Φ120 × 104 mm"
+    ],
+    [
+     "Ratio",
+     "161:1 · harmonic CMCS-40"
+    ],
+    [
+     "Rated torque",
+     "300 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "550 N·m"
+    ],
+    [
+     "Rated output speed",
+     "11 rpm"
+    ],
+    [
+     "Weight",
+     "4.5 kg ±30 g"
+    ],
+    [
+     "Through-bore",
+     "Φ23 mm"
+    ],
+    [
+     "Holding brake",
+     "Static torque >5 N·m, power-off engaged"
+    ],
+    [
+     "Torque sensor",
+     "600 N·m range, ≤±0.5% F.S., RS-485 output"
+    ],
+    [
+     "Encoder",
+     "Dual 21-bit absolute (23-bit build to order)"
+    ],
+    [
+     "Comms",
+     "CAN / EtherCAT · ESI GDESC_CIA402_V4_JX, vendor ID 0x00001035"
+    ],
+    [
+     "Supply",
+     "48 V DC · 21.5 A rated / 72 A peak"
+    ],
+    [
+     "Life",
+     "10,000 h"
+    ],
+    [
+     "Operating temperature",
+     "−20 to 50 °C"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/crabnova-rbv3-r120/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ120 × 103 mm"
+    ],
+    [
+     "Ratio",
+     "161:1 · harmonic CMCS-40"
+    ],
+    [
+     "Rated torque",
+     "180 N·m"
+    ],
+    [
+     "Peak torque",
+     "450 N·m"
+    ],
+    [
+     "Rated output speed",
+     "11 rpm"
+    ],
+    [
+     "Weight",
+     "3.92 kg ±30 g"
+    ],
+    [
+     "Through-bore",
+     "Φ23 mm"
+    ],
+    [
+     "Torque sensor",
+     "500 N·m range, ≤±0.5% F.S., 0.1% F.S. resolution"
+    ],
+    [
+     "Encoder",
+     "Dual 21-bit absolute (23-bit build to order)"
+    ],
+    [
+     "Comms",
+     "CAN / EtherCAT · ESI GDESC_CIA402_V4_JX"
+    ],
+    [
+     "Supply",
+     "48 V DC · 17.9 A rated / 59.5 A peak"
+    ],
+    [
+     "Holding brake",
+     "Static torque >5 N·m, power-off engaged"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/crabnova-rbv3-r48/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ48 × 48 mm"
+    ],
+    [
+     "Ratio",
+     "101:1"
+    ],
+    [
+     "Rated torque",
+     "6.5 N·m"
+    ],
+    [
+     "Peak torque",
+     "16 N·m"
+    ],
+    [
+     "Rated output speed",
+     "30 rpm"
+    ],
+    [
+     "Weight",
+     "0.276 kg"
+    ],
+    [
+     "Through-bore",
+     "Φ8 mm"
+    ],
+    [
+     "Holding brake",
+     "Static torque ≥0.15 N·m, power-off engaged"
+    ],
+    [
+     "Torque sensor",
+     "16 N·m range, ≤±0.5% F.S., 0.1% F.S. resolution"
+    ],
+    [
+     "Encoder",
+     "Dual 21-bit absolute (23-bit build to order)"
+    ],
+    [
+     "Comms",
+     "CAN FD / EtherCAT · ESI GDESC_CIA402_V4_JX"
+    ],
+    [
+     "Supply",
+     "48 V DC · 1.3 A rated / 3.2 A peak"
+    ],
+    [
+     "Rating life",
+     "10,000 h · −20 to 50 °C · ≤60 dB(A)"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/crabnova-rbv3-r58/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ58 × 58 mm"
+    ],
+    [
+     "Ratio",
+     "101:1"
+    ],
+    [
+     "Rated torque",
+     "20 N·m"
+    ],
+    [
+     "Peak torque",
+     "45 N·m"
+    ],
+    [
+     "Rated output speed",
+     "30 rpm"
+    ],
+    [
+     "Weight",
+     "0.495 kg"
+    ],
+    [
+     "Through-bore",
+     "Φ8 mm"
+    ],
+    [
+     "Holding brake",
+     "Static torque ≥0.4 N·m, power-off engaged"
+    ],
+    [
+     "Torque sensor",
+     "45 N·m range, ≤±0.5% F.S., 0.1% F.S. resolution"
+    ],
+    [
+     "Encoder",
+     "Dual 21-bit absolute (23-bit build to order)"
+    ],
+    [
+     "Comms",
+     "CAN FD / EtherCAT · ESI GDESC_CIA402_V4_JX"
+    ],
+    [
+     "Supply",
+     "48 V DC · 3.5 A rated / 10.8 A peak"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/crabnova-rbv3-r68/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ68 × 68 mm"
+    ],
+    [
+     "Ratio",
+     "101:1"
+    ],
+    [
+     "Rated torque",
+     "33 N·m"
+    ],
+    [
+     "Peak torque",
+     "82 N·m"
+    ],
+    [
+     "Rated output speed",
+     "30 rpm"
+    ],
+    [
+     "Weight",
+     "0.775 kg"
+    ],
+    [
+     "Through-bore",
+     "Φ12 mm"
+    ],
+    [
+     "Torque sensor",
+     "82 N·m range, ≤±0.5% F.S., 0.1% F.S. resolution"
+    ],
+    [
+     "Encoder",
+     "Dual 21-bit absolute (23-bit build to order)"
+    ],
+    [
+     "Comms",
+     "CAN FD / EtherCAT · ESI GDESC_CIA402_V4_JX"
+    ],
+    [
+     "Supply",
+     "48 V DC · 5.42 A rated / 16.3 A peak"
+    ],
+    [
+     "Holding brake",
+     "Static torque ≥0.75 N·m, power-off engaged"
+    ],
+    [
+     "Rating life",
+     "10,000 h · −20 to 50 °C · ≤60 dB(A)"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/crabnova-rbv3-r83-161/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ83 × 79.3 mm"
+    ],
+    [
+     "Ratio",
+     "161:1 · harmonic CMCS-25"
+    ],
+    [
+     "Rated torque",
+     "77 N·m"
+    ],
+    [
+     "Peak torque",
+     "167 N·m"
+    ],
+    [
+     "Rated output speed",
+     "12 rpm"
+    ],
+    [
+     "Weight",
+     "1.50 kg ±50 g"
+    ],
+    [
+     "Through-bore",
+     "Φ15 mm"
+    ],
+    [
+     "Holding brake",
+     "Static torque ≥1 N·m, power-off engaged"
+    ],
+    [
+     "Torque sensor",
+     "200 N·m range, ≤±0.5% F.S., 0.1% F.S. resolution"
+    ],
+    [
+     "Encoder",
+     "Dual 21-bit absolute (23-bit build to order)"
+    ],
+    [
+     "Comms",
+     "CAN FD / EtherCAT · ESI GDESC_CIA402_V4_JX"
+    ],
+    [
+     "Supply",
+     "48 V DC · 6.5 A rated / 20.2 A peak"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/crabnova-rbv3-r83/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ83 × 79.3 mm"
+    ],
+    [
+     "Ratio",
+     "101:1 · harmonic CMCS-25"
+    ],
+    [
+     "Rated torque",
+     "48 N·m"
+    ],
+    [
+     "Peak torque",
+     "96 N·m"
+    ],
+    [
+     "Rated output speed",
+     "20 rpm"
+    ],
+    [
+     "Weight",
+     "1.32 kg ±20 g"
+    ],
+    [
+     "Through-bore",
+     "Φ15 mm"
+    ],
+    [
+     "Holding brake",
+     "Static torque ≥1 N·m, power-off engaged"
+    ],
+    [
+     "Torque sensor",
+     "200 N·m range, ≤±0.5% F.S., 0.1% F.S. resolution"
+    ],
+    [
+     "Encoder",
+     "Dual 21-bit absolute (23-bit build to order)"
+    ],
+    [
+     "Comms",
+     "CAN FD / EtherCAT · ESI GDESC_CIA402_V4_JX"
+    ],
+    [
+     "Supply",
+     "48 V DC · 6.5 A rated / 20.2 A peak"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/damiao-dm-j10010/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Variant L",
+     "Φ120 × 53 mm · 40 N·m rated / 120 N·m peak · 1,375 g"
+    ],
+    [
+     "Variant standard",
+     "Φ112 × 62 mm · 40 N·m rated / 150 N·m peak · 1,485 g"
+    ],
+    [
+     "Ratio",
+     "10:1 · planetary"
+    ],
+    [
+     "Supply",
+     "24 V nominal · 24–48 V supported"
+    ],
+    [
+     "Encoder",
+     "Dual encoder (2EC) · single-turn absolute on the output side"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ],
+    [
+     "Brake",
+     "None"
+    ],
+    [
+     "Torque sensor",
+     "None"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/damiao-dm-j10422/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame",
+     "Φ110 × 89.9 mm"
+    ],
+    [
+     "Ratio",
+     "22:1 · planetary"
+    ],
+    [
+     "Rated torque",
+     "100 N·m"
+    ],
+    [
+     "Peak torque",
+     "400 N·m"
+    ],
+    [
+     "Weight",
+     "2,700 g"
+    ],
+    [
+     "Supply",
+     "24 V nominal · 24–48 V supported"
+    ],
+    [
+     "Encoder",
+     "Dual encoder (2EC) · single-turn absolute on the output side"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ],
+    [
+     "Brake",
+     "None"
+    ],
+    [
+     "Torque sensor",
+     "None"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/damiao-dm-j3507/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame",
+     "Φ46 × 37.9 mm"
+    ],
+    [
+     "Ratio",
+     "7:1 · planetary"
+    ],
+    [
+     "Rated torque",
+     "0.8 N·m"
+    ],
+    [
+     "Peak torque",
+     "3 N·m"
+    ],
+    [
+     "Weight",
+     "150 g"
+    ],
+    [
+     "Supply",
+     "24 V nominal · 24–48 V supported"
+    ],
+    [
+     "Encoder",
+     "Dual encoder (2EC) · single-turn absolute on the output side"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ],
+    [
+     "Brake",
+     "None"
+    ],
+    [
+     "Torque sensor",
+     "None — current-loop torque control only"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/damiao-dm-j4310/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame",
+     "Φ57 mm · length 46 / 49.05 / 53.3 mm depending on variant"
+    ],
+    [
+     "Ratio",
+     "10:1 · planetary"
+    ],
+    [
+     "V1.1",
+     "3 N·m rated / 7 N·m peak · 306 g · Φ57 × 46 mm"
+    ],
+    [
+     "V1.2",
+     "3.5 N·m rated / 12.5 N·m peak · 306 g · Φ57 × 46 mm"
+    ],
+    [
+     "P",
+     "3.5 N·m rated / 12.5 N·m peak · 330 g · Φ57 × 49.05 mm"
+    ],
+    [
+     "M",
+     "5.2 N·m rated / 18 N·m peak · 370 g · Φ57 × 53.3 mm"
+    ],
+    [
+     "Supply",
+     "24 V nominal · 24–48 V supported"
+    ],
+    [
+     "Encoder",
+     "Dual encoder (2EC) · single-turn absolute on the output side"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ],
+    [
+     "Brake",
+     "None — not offered anywhere in the DM-J series"
+    ],
+    [
+     "Torque sensor",
+     "None — current-loop torque control only, no torque feedback"
+    ],
+    [
+     "Typical axes",
+     "Wrist, fingers, small rotary joints, research arms"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/damiao-dm-j4340/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame",
+     "Φ57 × 53.3 mm · P variants 56.5 mm"
+    ],
+    [
+     "Ratio",
+     "40:1 · planetary"
+    ],
+    [
+     "Version 9 N·m",
+     "9 N·m rated / 27 N·m peak · 362 g (381 g for P)"
+    ],
+    [
+     "Version 12 N·m (V1.1)",
+     "12 N·m rated / 40 N·m peak · 362 g (381 g for P)"
+    ],
+    [
+     "Supply",
+     "24 V nominal · 24–48 V supported"
+    ],
+    [
+     "Encoder",
+     "Dual encoder (2EC) · single-turn absolute on the output side"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ],
+    [
+     "Brake",
+     "None"
+    ],
+    [
+     "Torque sensor",
+     "None — current-loop torque control only"
+    ],
+    [
+     "Typical axes",
+     "Wrist pitch, small elbow, gimbal, ankle of a small quadruped"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/damiao-dm-j6006/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame",
+     "Φ76 × 36.5 mm — flat, pancake form factor"
+    ],
+    [
+     "Ratio",
+     "6:1 · planetary"
+    ],
+    [
+     "Rated torque",
+     "4 N·m"
+    ],
+    [
+     "Peak torque",
+     "11 N·m"
+    ],
+    [
+     "Weight",
+     "335 g"
+    ],
+    [
+     "Supply",
+     "24 V nominal · 24–48 V supported"
+    ],
+    [
+     "Encoder",
+     "Dual encoder (2EC) · single-turn absolute on the output side"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ],
+    [
+     "Brake",
+     "None"
+    ],
+    [
+     "Torque sensor",
+     "None"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/damiao-dm-j6216/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame",
+     "Φ67 × 62.5 mm"
+    ],
+    [
+     "Ratio",
+     "16:1 · planetary"
+    ],
+    [
+     "Rated torque",
+     "10 N·m"
+    ],
+    [
+     "Peak torque",
+     "45 N·m"
+    ],
+    [
+     "Weight",
+     "740 g"
+    ],
+    [
+     "Supply",
+     "24 V nominal · 24–48 V supported"
+    ],
+    [
+     "Encoder",
+     "Dual encoder (2EC) · single-turn absolute on the output side"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ],
+    [
+     "Brake",
+     "None"
+    ],
+    [
+     "Torque sensor",
+     "None"
+    ],
+    [
+     "Variants",
+     "L and P — same torque, different output interface"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/damiao-dm-j6248/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame",
+     "Φ76 × 62.5 mm"
+    ],
+    [
+     "Ratio",
+     "48:1 · planetary"
+    ],
+    [
+     "Rated torque",
+     "30 N·m"
+    ],
+    [
+     "Peak torque",
+     "97 N·m"
+    ],
+    [
+     "Weight",
+     "660 g"
+    ],
+    [
+     "Supply",
+     "24 V nominal · 24–48 V supported"
+    ],
+    [
+     "Encoder",
+     "Dual encoder (2EC) · single-turn absolute on the output side"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ],
+    [
+     "Brake",
+     "None"
+    ],
+    [
+     "Torque sensor",
+     "None"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/damiao-dm-j8006/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame",
+     "Φ96 × 40 mm — flat form factor"
+    ],
+    [
+     "Ratio",
+     "6:1 · planetary"
+    ],
+    [
+     "Rated torque",
+     "8 N·m"
+    ],
+    [
+     "Peak torque",
+     "20 N·m"
+    ],
+    [
+     "Weight",
+     "559 g"
+    ],
+    [
+     "Supply",
+     "24 V nominal · 24–48 V supported"
+    ],
+    [
+     "Encoder",
+     "Dual encoder (2EC) · single-turn absolute on the output side"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ],
+    [
+     "Brake",
+     "None"
+    ],
+    [
+     "Torque sensor",
+     "None"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/damiao-dm-j8009/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame",
+     "Φ98 × 61.7 mm"
+    ],
+    [
+     "Ratio",
+     "9:1 · planetary"
+    ],
+    [
+     "Rated torque",
+     "20 N·m"
+    ],
+    [
+     "Peak torque",
+     "40 N·m"
+    ],
+    [
+     "Weight",
+     "896 g · 963 g for the P variant"
+    ],
+    [
+     "Supply",
+     "24 V nominal · 24–48 V supported"
+    ],
+    [
+     "Encoder",
+     "Dual encoder (2EC) · single-turn absolute on the output side"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ],
+    [
+     "Brake",
+     "None"
+    ],
+    [
+     "Torque sensor",
+     "None"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/damiao-dm-j8520/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame",
+     "Φ90 × 70 mm"
+    ],
+    [
+     "Ratio",
+     "20:1 · planetary"
+    ],
+    [
+     "Rated torque",
+     "50 N·m"
+    ],
+    [
+     "Peak torque",
+     "176 N·m"
+    ],
+    [
+     "Weight",
+     "1,392 g"
+    ],
+    [
+     "Supply",
+     "24 V nominal · 24–48 V supported"
+    ],
+    [
+     "Encoder",
+     "Dual encoder (2EC) · single-turn absolute on the output side"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ],
+    [
+     "Brake",
+     "None"
+    ],
+    [
+     "Torque sensor",
+     "None"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/damiao-dm-jh11/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ52 × 60 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 101:1"
+    ],
+    [
+     "Rated torque",
+     "3.2 / 4.8 N·m"
+    ],
+    [
+     "Peak torque",
+     "7.8 / 10.5 N·m"
+    ],
+    [
+     "Rated output speed",
+     "40 / 20 rpm"
+    ],
+    [
+     "Weight",
+     "345 g"
+    ],
+    [
+     "Supply voltage",
+     "24 V nominal, 24–48 V supported"
+    ],
+    [
+     "Encoder",
+     "Dual encoder (2EC), single-turn absolute on the output"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/damiao-dm-jh14/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ70 × 70 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 101:1"
+    ],
+    [
+     "Rated torque",
+     "5.4 / 7.8 N·m"
+    ],
+    [
+     "Peak torque",
+     "18 / 28 N·m"
+    ],
+    [
+     "Rated output speed",
+     "40 / 20 rpm"
+    ],
+    [
+     "Weight",
+     "775 g"
+    ],
+    [
+     "Supply voltage",
+     "24 V nominal, 24–48 V supported"
+    ],
+    [
+     "Encoder",
+     "Dual encoder (2EC)"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/damiao-dm-jh17/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ80 × 70 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 101:1"
+    ],
+    [
+     "Rated torque",
+     "16 / 24 N·m"
+    ],
+    [
+     "Peak torque",
+     "24 / 54 N·m"
+    ],
+    [
+     "Rated output speed",
+     "40 / 20 rpm"
+    ],
+    [
+     "Weight",
+     "985 g"
+    ],
+    [
+     "Supply voltage",
+     "24 V nominal, 24–48 V supported"
+    ],
+    [
+     "Encoder",
+     "Dual encoder (2EC)"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/damiao-dm-jh20/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ90 × 73 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 101:1"
+    ],
+    [
+     "Rated torque",
+     "32 / 50 N·m"
+    ],
+    [
+     "Peak torque",
+     "69 / 102 N·m"
+    ],
+    [
+     "Rated output speed",
+     "40 / 20 rpm"
+    ],
+    [
+     "Weight",
+     "628 g quoted at 101:1 — the 51:1 figure is unpublished, confirm at quotation"
+    ],
+    [
+     "Supply voltage",
+     "24 V nominal, 24–48 V supported"
+    ],
+    [
+     "Encoder",
+     "Dual encoder (2EC)"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-pha08l-101-c/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ43 × 48.3 mm"
+    ],
+    [
+     "Ratio",
+     "101:1 (single ratio in the PHA series)"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "1.65 N·m"
+    ],
+    [
+     "Average output torque",
+     "2.3 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "3.3 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "6.3 N·m"
+    ],
+    [
+     "Weight",
+     "207 g"
+    ],
+    [
+     "Supply voltage",
+     "24–36 V"
+    ],
+    [
+     "Encoder",
+     "Absolute, integrated in the joint"
+    ],
+    [
+     "Comms",
+     "CAN, per configuration"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-pha11h-101-c/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ52 × 55.5 mm"
+    ],
+    [
+     "Ratio",
+     "101:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "5 N·m"
+    ],
+    [
+     "Average output torque",
+     "8.9 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "11 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "25 N·m"
+    ],
+    [
+     "Weight",
+     "375 g"
+    ],
+    [
+     "Supply voltage",
+     "24–48 V"
+    ],
+    [
+     "Encoder",
+     "Absolute, integrated"
+    ],
+    [
+     "Comms",
+     "CAN, per configuration"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-pha14h-101-c/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ70 × 61.5 mm"
+    ],
+    [
+     "Ratio",
+     "101:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "9.6 N·m"
+    ],
+    [
+     "Average output torque",
+     "13.5 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "34 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "66 N·m"
+    ],
+    [
+     "Weight",
+     "645 g"
+    ],
+    [
+     "Encoder",
+     "Absolute, integrated"
+    ],
+    [
+     "Comms",
+     "CAN, per configuration"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-pha17h-101-c/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ80 × 68 mm"
+    ],
+    [
+     "Ratio",
+     "101:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "30 N·m"
+    ],
+    [
+     "Average output torque",
+     "49 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "66 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "134 N·m"
+    ],
+    [
+     "Weight",
+     "900 g"
+    ],
+    [
+     "Torque density",
+     "≈33 N·m per kg rated"
+    ],
+    [
+     "Encoder",
+     "Absolute, integrated"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-phu08l-40/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ40 × 56 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 101:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "1.25 / 1.65 N·m"
+    ],
+    [
+     "Average output torque",
+     "1.6 / 2.3 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "2.3 / 3.3 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "4.6 / 6.3 N·m"
+    ],
+    [
+     "Weight",
+     "196 g"
+    ],
+    [
+     "Encoder",
+     "Dual absolute encoder"
+    ],
+    [
+     "Force-control version",
+     "±0.5% FS, 0.1% FS resolution, 8 kHz sampling"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-phu11h-52/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ52 × 70 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 101:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "3.5 / 5 N·m"
+    ],
+    [
+     "Average output torque",
+     "5.5 / 8.9 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "8.3 / 11 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "17 / 25 N·m"
+    ],
+    [
+     "Weight",
+     "403 g"
+    ],
+    [
+     "Encoder",
+     "Dual absolute encoder"
+    ],
+    [
+     "Brake option",
+     "Documented from Φ52 up — confirm the variant"
+    ],
+    [
+     "Force-control version",
+     "±0.5% FS, 0.1% FS resolution, 8 kHz sampling"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-phu11h-60/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ60 × 68.5 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 101:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "3.5 / 5 N·m"
+    ],
+    [
+     "Average output torque",
+     "5.5 / 8.9 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "8.3 / 11 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "17 / 25 N·m"
+    ],
+    [
+     "Weight",
+     "543 g"
+    ],
+    [
+     "Encoder",
+     "Dual absolute encoder"
+    ],
+    [
+     "Brake option",
+     "Documented from Φ52 up — confirm the variant"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-phu14h-70/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ70 × 75.4 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 101:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "6.6 / 9.6 N·m"
+    ],
+    [
+     "Average output torque",
+     "8.6 / 13.5 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "23 / 34 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "43 / 66 N·m"
+    ],
+    [
+     "Weight",
+     "812 g"
+    ],
+    [
+     "Encoder",
+     "Dual absolute encoder"
+    ],
+    [
+     "Brake option",
+     "Documented from Φ52 up — confirm the variant"
+    ],
+    [
+     "Force-control version",
+     "±0.5% FS, 0.1% FS resolution, 8 kHz sampling"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-phu17h-80/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ80 × 78 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 101:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "19.8 / 30 N·m"
+    ],
+    [
+     "Average output torque",
+     "32 / 49 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "42 / 66 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "86 / 134 N·m"
+    ],
+    [
+     "Weight",
+     "1,143 g"
+    ],
+    [
+     "Encoder",
+     "Dual absolute encoder"
+    ],
+    [
+     "Brake option",
+     "Documented from Φ52 up — confirm the variant"
+    ],
+    [
+     "Force-control version",
+     "±0.5% FS, 0.1% FS resolution, 8 kHz sampling"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-phu20h-90/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ90 × 85.8 mm"
+    ],
+    [
+     "Ratios",
+     "81:1 / 101:1 / 121:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "42 / 50 / 50 N·m"
+    ],
+    [
+     "Average output torque",
+     "58 / 61 / 61 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "91 / 102 / 108 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "158 / 182 / 182 N·m"
+    ],
+    [
+     "Weight",
+     "1,582 g"
+    ],
+    [
+     "Encoder",
+     "Dual absolute encoder"
+    ],
+    [
+     "Force-control version",
+     "±0.5% FS, 0.1% FS resolution, 8 kHz sampling"
+    ],
+    [
+     "Output flange option",
+     "-F suffix adds an output flange (mechanical, not force control)"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-phu25h-110/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ110 × 94 mm"
+    ],
+    [
+     "Ratios",
+     "81:1 / 101:1 / 121:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "78 / 84 / 84 N·m"
+    ],
+    [
+     "Average output torque",
+     "107 / 133 / 133 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "169 / 194 / 207 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "315 / 351 / 376 N·m"
+    ],
+    [
+     "Weight",
+     "2,354 g"
+    ],
+    [
+     "Encoder",
+     "Dual absolute encoder"
+    ],
+    [
+     "Force-control version",
+     "±0.5% FS, 0.1% FS resolution, 8 kHz sampling"
+    ],
+    [
+     "Output flange option",
+     "-F suffix adds an output flange (mechanical, not force control)"
+    ],
+    [
+     "Brake option",
+     "Documented from Φ52 up — confirm per frame"
+    ],
+    [
+     "Comms",
+     "EtherCAT / CAN, per configuration"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-phu32h-142/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ142 × 144 mm"
+    ],
+    [
+     "Ratios",
+     "101:1 / 121:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "169 N·m (both ratios)"
+    ],
+    [
+     "Average output torque",
+     "267 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "411 / 436 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "800 / 848 N·m"
+    ],
+    [
+     "Weight",
+     "5,650 g"
+    ],
+    [
+     "Encoder",
+     "Dual absolute encoder"
+    ],
+    [
+     "Force-control version",
+     "±0.5% FS, 0.1% FS resolution, 8 kHz sampling"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-phu40h-170/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ170 × 149 mm"
+    ],
+    [
+     "Ratios",
+     "101:1 / 121:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "320 N·m (both ratios)"
+    ],
+    [
+     "Average output torque",
+     "460 / 557 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "702 / 762 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "1,334 / 1,458 N·m"
+    ],
+    [
+     "Weight",
+     "8,520 g"
+    ],
+    [
+     "Encoder",
+     "Dual absolute encoder"
+    ],
+    [
+     "Force-control version",
+     "±0.5% FS, 0.1% FS resolution, 8 kHz sampling"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-pp05/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ32 × 34.2 mm"
+    ],
+    [
+     "Ratio",
+     "6:1"
+    ],
+    [
+     "Rated power",
+     "35 W"
+    ],
+    [
+     "Rated speed",
+     "50 rpm"
+    ],
+    [
+     "Rated torque",
+     "0.2 N·m"
+    ],
+    [
+     "Peak torque",
+     "0.48 N·m"
+    ],
+    [
+     "Weight",
+     "86 g"
+    ],
+    [
+     "Comms",
+     "CAN, per configuration"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-pp08/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ40 × 56.4 mm"
+    ],
+    [
+     "Ratio",
+     "36:1"
+    ],
+    [
+     "Rated power",
+     "36 W"
+    ],
+    [
+     "Rated speed",
+     "50 rpm"
+    ],
+    [
+     "Rated torque",
+     "1 N·m"
+    ],
+    [
+     "Peak torque",
+     "2.2 N·m"
+    ],
+    [
+     "Weight",
+     "189 g"
+    ],
+    [
+     "Comms",
+     "CAN, per configuration"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-pp08d/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ40 × 47.7 mm"
+    ],
+    [
+     "Ratio",
+     "36:1"
+    ],
+    [
+     "Rated power",
+     "36 W"
+    ],
+    [
+     "Rated speed",
+     "50 rpm"
+    ],
+    [
+     "Rated torque",
+     "1 N·m"
+    ],
+    [
+     "Peak torque",
+     "2.2 N·m"
+    ],
+    [
+     "Weight",
+     "199 g"
+    ],
+    [
+     "Comms",
+     "CAN, per configuration"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-pp11/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ52 × 67.6 mm"
+    ],
+    [
+     "Ratio",
+     "36:1"
+    ],
+    [
+     "Rated power",
+     "60 W"
+    ],
+    [
+     "Rated speed",
+     "50 rpm"
+    ],
+    [
+     "Rated torque",
+     "6.6 N·m"
+    ],
+    [
+     "Peak torque",
+     "10 N·m"
+    ],
+    [
+     "Weight",
+     "390 g"
+    ],
+    [
+     "Comms",
+     "CAN, per configuration"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-pp11d/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ52 × 61.2 mm"
+    ],
+    [
+     "Ratio",
+     "36:1"
+    ],
+    [
+     "Rated power",
+     "60 W"
+    ],
+    [
+     "Rated speed",
+     "50 rpm"
+    ],
+    [
+     "Rated torque",
+     "6.6 N·m"
+    ],
+    [
+     "Peak torque",
+     "10 N·m"
+    ],
+    [
+     "Weight",
+     "437 g"
+    ],
+    [
+     "Comms",
+     "CAN, per configuration"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-pp11l/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ52 × 84.3 mm"
+    ],
+    [
+     "Ratio",
+     "36:1"
+    ],
+    [
+     "Rated power",
+     "72 W"
+    ],
+    [
+     "Rated speed",
+     "50 rpm"
+    ],
+    [
+     "Rated torque",
+     "10 N·m"
+    ],
+    [
+     "Peak torque",
+     "18 N·m"
+    ],
+    [
+     "Weight",
+     "521 g"
+    ],
+    [
+     "Comms",
+     "CAN, per configuration"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-rhu14l-52/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ52 × 61.1 mm"
+    ],
+    [
+     "Ratios",
+     "50:1 / 100:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "3.7 / 5.4 N·m"
+    ],
+    [
+     "Average output torque",
+     "4.8 / 7.7 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "12 / 19 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "24 / 35 N·m"
+    ],
+    [
+     "Weight",
+     "382 g"
+    ],
+    [
+     "Encoder",
+     "Dual absolute encoder"
+    ],
+    [
+     "Force control",
+     "-F version: ±0.5% FS, 0.1% FS resolution, ≥5 kHz sampling"
+    ],
+    [
+     "Naming rule",
+     "RHU <reducer size><L>-<module OD> → 14-size reducer, light torque, 52 mm"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-rhu17l-60/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ60 × 66 mm"
+    ],
+    [
+     "Ratios",
+     "50:1 / 100:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "11 / 16 N·m"
+    ],
+    [
+     "Average output torque",
+     "18 / 27 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "23 / 37 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "48 / 71 N·m"
+    ],
+    [
+     "Weight",
+     "521 g"
+    ],
+    [
+     "Encoder",
+     "Dual absolute encoder"
+    ],
+    [
+     "Force control",
+     "-F version: ±0.5% FS, 0.1% FS resolution, ≥5 kHz sampling"
+    ],
+    [
+     "Naming rule",
+     "RHU <reducer size><L>-<module OD> → 17-size reducer, light torque, 60 mm"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-rhu20l-70/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ70 × 68 mm"
+    ],
+    [
+     "Ratios",
+     "50:1 / 100:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "17 / 28 N·m"
+    ],
+    [
+     "Average output torque",
+     "24 / 34 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "39 / 57 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "69 / 95 N·m"
+    ],
+    [
+     "Weight",
+     "811 g"
+    ],
+    [
+     "Encoder",
+     "Dual absolute encoder"
+    ],
+    [
+     "Force control",
+     "-F version: ±0.5% FS, 0.1% FS resolution, ≥5 kHz sampling"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-rhu25l-80/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ80 × 80.5 mm"
+    ],
+    [
+     "Ratios",
+     "50:1 / 100:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "27 / 47 N·m"
+    ],
+    [
+     "Average output torque",
+     "38 / 75 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "69 / 110 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "127 / 184 N·m"
+    ],
+    [
+     "Weight",
+     "1,266 g"
+    ],
+    [
+     "Encoder",
+     "Dual absolute encoder"
+    ],
+    [
+     "Force control",
+     "-F version available — the largest RHU frame that offers it"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-rhu32h-120/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ120 × 126 mm"
+    ],
+    [
+     "Ratios",
+     "120:1 / 160:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "124 / 169 N·m"
+    ],
+    [
+     "Average output torque",
+     "197 / 267 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "270 / 459 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "848 N·m"
+    ],
+    [
+     "Weight",
+     "4,080 g"
+    ],
+    [
+     "Encoder",
+     "Dual absolute encoder"
+    ],
+    [
+     "Built-in torque sensor",
+     "Not available — RHU -F stops at RHU25L-80"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-rhu40h-130/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ130 × 136 mm"
+    ],
+    [
+     "Ratios",
+     "120:1 / 160:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "248 / 363 N·m"
+    ],
+    [
+     "Average output torque",
+     "448 / 557 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "648 / 800 N·m"
+    ],
+    [
+     "Instantaneous max",
+     "1,458 N·m"
+    ],
+    [
+     "Weight",
+     "5,820 g"
+    ],
+    [
+     "Through-bore",
+     "Φ22 mm"
+    ],
+    [
+     "Flexspline type",
+     "Cup type — confirmed in writing by the factory, 2026-10-14"
+    ],
+    [
+     "Encoder",
+     "Dual absolute encoder"
+    ],
+    [
+     "Built-in torque sensor",
+     "Not available at this frame — RHU -F variants stop at RHU25L-80"
+    ],
+    [
+     "Naming rule",
+     "RHU <reducer size><H/L>-<module OD> → 40-size reducer, high torque, 130 mm"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-rp40c/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ45 × 52 mm"
+    ],
+    [
+     "Through-bore",
+     "Φ4 mm"
+    ],
+    [
+     "Ratio",
+     "25:1"
+    ],
+    [
+     "Rated power",
+     "25 W"
+    ],
+    [
+     "Rated speed",
+     "120 rpm"
+    ],
+    [
+     "Rated torque",
+     "2 N·m"
+    ],
+    [
+     "Peak torque",
+     "6 N·m"
+    ],
+    [
+     "Weight",
+     "215 g"
+    ],
+    [
+     "Supply / comms",
+     "48 V · CANopen"
+    ],
+    [
+     "Backlash",
+     "≤12 arcmin reverse"
+    ],
+    [
+     "Protection",
+     "IP54 · dual absolute encoder"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-rp50h/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ59 × 59.5 mm"
+    ],
+    [
+     "Through-bore",
+     "Φ5 mm"
+    ],
+    [
+     "Ratio",
+     "19.53:1"
+    ],
+    [
+     "Rated power",
+     "157 W"
+    ],
+    [
+     "Rated speed",
+     "150 rpm"
+    ],
+    [
+     "Rated torque",
+     "10 N·m"
+    ],
+    [
+     "Peak torque",
+     "30 N·m"
+    ],
+    [
+     "Weight",
+     "465 g"
+    ],
+    [
+     "Supply / comms",
+     "48 V · CANopen"
+    ],
+    [
+     "Backlash",
+     "≤12 arcmin reverse"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-rp50l/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ59 × 53.5 mm"
+    ],
+    [
+     "Through-bore",
+     "Φ5 mm"
+    ],
+    [
+     "Ratio",
+     "19.53:1"
+    ],
+    [
+     "Rated power",
+     "79 W"
+    ],
+    [
+     "Rated speed",
+     "150 rpm"
+    ],
+    [
+     "Rated torque",
+     "5 N·m"
+    ],
+    [
+     "Peak torque",
+     "15 N·m"
+    ],
+    [
+     "Weight",
+     "410 g"
+    ],
+    [
+     "Supply / comms",
+     "48 V · CANopen"
+    ],
+    [
+     "Backlash",
+     "≤12 arcmin reverse"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-rp70h/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ77 × 58.3 mm"
+    ],
+    [
+     "Through-bore",
+     "Φ6 mm"
+    ],
+    [
+     "Ratio",
+     "20:1"
+    ],
+    [
+     "Rated power",
+     "223 W"
+    ],
+    [
+     "Rated speed",
+     "125 rpm"
+    ],
+    [
+     "Rated torque",
+     "17 N·m"
+    ],
+    [
+     "Peak torque",
+     "60 N·m"
+    ],
+    [
+     "Weight",
+     "760 g"
+    ],
+    [
+     "Supply / comms",
+     "48 V · CANopen"
+    ],
+    [
+     "Backlash",
+     "≤12 arcmin reverse"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-rp70l/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ77 × 52.5 mm"
+    ],
+    [
+     "Through-bore",
+     "Φ6 mm"
+    ],
+    [
+     "Ratio",
+     "20:1"
+    ],
+    [
+     "Rated power",
+     "163 W"
+    ],
+    [
+     "Rated speed",
+     "130 rpm"
+    ],
+    [
+     "Rated torque",
+     "12 N·m"
+    ],
+    [
+     "Peak torque",
+     "36 N·m"
+    ],
+    [
+     "Weight",
+     "670 g"
+    ],
+    [
+     "Supply / comms",
+     "48 V · CANopen"
+    ],
+    [
+     "Backlash",
+     "≤12 arcmin reverse"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/eyou-rp90l/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ96.5 × 56 mm"
+    ],
+    [
+     "Through-bore",
+     "Φ8 mm"
+    ],
+    [
+     "Ratio",
+     "21.91:1"
+    ],
+    [
+     "Rated power",
+     "421 W"
+    ],
+    [
+     "Rated speed",
+     "115 rpm"
+    ],
+    [
+     "Rated torque",
+     "35 N·m"
+    ],
+    [
+     "Peak torque",
+     "120 N·m"
+    ],
+    [
+     "Weight",
+     "1,075 g"
+    ],
+    [
+     "Supply / comms",
+     "48 V · CANopen"
+    ],
+    [
+     "Backlash",
+     "≤12 arcmin reverse"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/harmonic/",
+   "section": "Selection tables",
+   "table": "Crabnova (Juxiedrive) — RBV3 performance series",
+   "columns": [
+    "Model",
+    "Ratio",
+    "Rated (N·m)",
+    "Peak (N·m)",
+    "Output rpm",
+    "Mass",
+    "Sensor (N·m)",
+    "Typical axis"
+   ],
+   "rows": [
+    [
+     "CE-RBV3-R48-101",
+     "101:1",
      "6.5",
-     "24",
-     "36",
-     "0.45 kg",
-     "Φ10"
+     "16",
+     "30",
+     "0.276 kg",
+     "16",
+     "Neck, wrist"
     ],
     [
-     "TCHL-17",
-     "Φ77 × 76",
-     "51 / 81 / 101",
-     "29",
-     "67",
-     "136",
-     "0.93 kg",
-     "Φ12"
+     "CE-RBV3-R58-101",
+     "101:1",
+     "20",
+     "45",
+     "30",
+     "0.495 kg",
+     "45",
+     "Wrist, forearm"
     ],
     [
-     "TCHL-20",
-     "Φ87 × 77.5",
-     "51 / 81 / 101",
-     "49",
-     "102",
-     "181",
-     "1.28 kg",
-     "Φ12"
+     "CE-RBV3-R68-101",
+     "101:1",
+     "33",
+     "82",
+     "30",
+     "0.775 kg",
+     "82",
+     "Shoulder, elbow"
     ],
     [
-     "TCHL-25",
-     "Φ99 × 87",
-     "81 / 101 / 121",
-     "83",
-     "194",
-     "351",
-     "1.85 kg",
-     "Φ15"
+     "CE-RBV3-R83-101",
+     "101:1",
+     "48",
+     "96",
+     "20",
+     "1.32 kg",
+     "200",
+     "Shoulder, elbow, waist"
     ],
     [
-     "TCHL-32",
-     "Φ131 × 103.5",
-     "81 / 101 / 121",
-     "169",
-     "411",
-     "799",
-     "3.30 kg",
-     "Φ22"
+     "CE-RBV3-R83-161",
+     "161:1",
+     "77",
+     "167",
+     "12",
+     "1.50 kg",
+     "200",
+     "Shoulder, waist"
+    ],
+    [
+     "CE-RBV3-R102-101",
+     "101:1",
+     "85",
+     "195",
+     "30",
+     "1.95 kg",
+     "350",
+     "Shoulder, elbow, waist"
+    ],
+    [
+     "CE-RBV3-R120-101",
+     "101:1",
+     "145",
+     "350",
+     "20",
+     "3.85 kg",
+     "400",
+     "Shoulder, elbow"
+    ],
+    [
+     "CE-RBV3-R120-161",
+     "161:1",
+     "180",
+     "450",
+     "11",
+     "3.92 kg",
+     "500",
+     "Shoulder, waist"
+    ],
+    [
+     "CE-RBV3-R120-MAX-161",
+     "161:1",
+     "300",
+     "550",
+     "11",
+     "4.5 kg",
+     "600",
+     "Shoulder, waist"
     ]
    ]
   },
@@ -2932,63 +7804,6 @@
   {
    "page": "/joint-modules/harmonic/",
    "section": "Selection tables",
-   "table": "Crabnova (Juxiedrive) — RBV3 performance series",
-   "columns": [
-    "Model",
-    "Ratio",
-    "Rated (N·m)",
-    "Peak (N·m)",
-    "Weight",
-    "Size (OD × L)",
-    "Through-bore",
-    "Typical axis"
-   ],
-   "rows": [
-    [
-     "CE-RBV3-R68-101",
-     "101:1",
-     "33",
-     "82",
-     "1.15 kg",
-     "Φ68 × 82.6",
-     "—",
-     "Shoulder, elbow"
-    ],
-    [
-     "CE-RBV3-R83-101",
-     "101:1",
-     "53",
-     "120",
-     "1.60 kg",
-     "Φ83 × 79.3",
-     "—",
-     "Shoulder, waist"
-    ],
-    [
-     "CE-RBV3-R102-161",
-     "161:1",
-     "147",
-     "350",
-     "2.60 kg",
-     "Φ102 × 89.6",
-     "—",
-     "Waist, knee"
-    ],
-    [
-     "CE-RBV3-R120-161",
-     "161:1",
-     "180",
-     "450",
-     "4.10 kg",
-     "Φ120 × 116.3",
-     "—",
-     "Waist, knee"
-    ]
-   ]
-  },
-  {
-   "page": "/joint-modules/harmonic/",
-   "section": "Selection tables",
    "table": "Crabnova (Juxiedrive) — RMV3 industrial series",
    "columns": [
     "Model",
@@ -3125,6 +7940,83 @@
      "8.00 kg",
      "Φ170 × 110",
      "Φ40"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/harmonic/",
+   "section": "Selection tables",
+   "table": "Tongchuan (TC Drive / HarmoCore) — TCHL lightweight harmonic actuators",
+   "columns": [
+    "Model",
+    "Size (OD × L)",
+    "Ratios",
+    "Rated @2000 rpm (N·m)",
+    "Peak start/stop (N·m)",
+    "Peak output (N·m)",
+    "Weight",
+    "Through-bore"
+   ],
+   "rows": [
+    [
+     "TCHL-11",
+     "Φ52 × 57",
+     "50 / 80 / 100",
+     "5.3",
+     "19",
+     "25",
+     "0.37 kg",
+     "Φ8"
+    ],
+    [
+     "TCHL-14",
+     "Φ65 × 55",
+     "51 / 81 / 101",
+     "6.5",
+     "24",
+     "36",
+     "0.45 kg",
+     "Φ10"
+    ],
+    [
+     "TCHL-17",
+     "Φ77 × 76",
+     "51 / 81 / 101",
+     "29",
+     "67",
+     "136",
+     "0.93 kg",
+     "Φ12"
+    ],
+    [
+     "TCHL-20",
+     "Φ87 × 77.5",
+     "51 / 81 / 101",
+     "49",
+     "102",
+     "181",
+     "1.28 kg",
+     "Φ12"
+    ],
+    [
+     "TCHL-25",
+     "Φ99 × 87",
+     "81 / 101 / 121",
+     "83",
+     "194",
+     "351",
+     "1.85 kg",
+     "Φ15"
+    ],
+    [
+     "TCHL-32",
+     "Φ131 × 103.5",
+     "81 / 101 / 121",
+     "169",
+     "411",
+     "799",
+     "3.30 kg",
+     "Φ22"
     ]
    ]
   },
@@ -3642,79 +8534,177 @@
    ]
   },
   {
-   "page": "/joint-modules/",
-   "section": "Harmonic joint modules",
-   "table": "Tongchuan (TC Drive / HarmoCore) — TCHL lightweight harmonic actuators",
+   "page": "/joint-modules/harmonic/",
+   "section": "Compact harmonic integrated joint: how the frames compare",
+   "table": "Exoskeletons and research rigs",
    "columns": [
-    "Model",
-    "Size (OD × L)",
-    "Ratios",
-    "Rated @2000 rpm (N·m)",
-    "Peak start/stop (N·m)",
-    "Peak output (N·m)",
-    "Weight",
-    "Through-bore"
+    "Line",
+    "Frame range",
+    "Rated torque",
+    "What it gives a compact axis"
    ],
    "rows": [
     [
-     "TCHL-11",
-     "Φ52 × 57",
-     "50 / 80 / 100",
-     "5.3",
-     "19",
-     "25",
-     "0.37 kg",
-     "Φ8"
+     "EYOU PHA / PHU / RHU",
+     "Φ43–Φ170",
+     "1.65–363 N·m",
+     "Smallest harmonic frame we quote starts at Φ43 on the PHA lightweight 101:1 line (1.65–30 N·m rated, 207–900 g)"
     ],
     [
-     "TCHL-14",
-     "Φ65 × 55",
-     "51 / 81 / 101",
+     "Crabnova RB / RBV3 / RMV3",
+     "Φ48–Φ170",
+     "3.5–382 N·m",
+     "RBV3 starts at Φ48 with a power-off brake and torque sensor in the same envelope; RMV3 covers the industrial end to Φ170"
+    ],
+    [
+     "Tongchuan TCHL",
+     "Φ52–Φ131",
+     "5.3–169 N·m",
+     "Lightest at the small end (from 0.37 kg on TCHL-11), three ratios per frame, ≤60 arcsec transmission accuracy, brake variants on every frame"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/harmonic/",
+   "section": "Harmonic integrated joint module or separate reducer and servo?",
+   "table": "Exoskeletons and research rigs",
+   "columns": [
+    "",
+    "Integrated joint module",
+    "Reducer + separate motor, encoder and driver"
+   ],
+   "rows": [
+    [
+     "Envelope",
+     "One housing, one connector, shortest axial length at a given ratio",
+     "Coupling, bearing support and cable exits add length and parts"
+    ],
+    [
+     "Encoder offset and calibration",
+     "Factory-aligned and tested before shipment",
+     "You find the offset and validate the loop yourself"
+    ],
+    [
+     "Flexibility",
+     "Fixed to the frame, ratio, winding and driver the factory offers",
+     "Any motor, driver and encoder you choose"
+    ],
+    [
+     "Support path",
+     "One part number, one warranty, one supplier",
+     "Each component has its own supplier and its own failure conversation"
+    ],
+    [
+     "Typical use",
+     "Humanoid arm, leg and wrist axes built from a published module",
+     "Research platforms and custom actuators where the stack is the design"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/",
+   "section": "Harmonic joint modules",
+   "table": "Crabnova (Juxiedrive) — RBV3 performance series",
+   "columns": [
+    "Model",
+    "Ratio",
+    "Rated (N·m)",
+    "Peak (N·m)",
+    "Output rpm",
+    "Mass",
+    "Sensor (N·m)",
+    "Typical axis"
+   ],
+   "rows": [
+    [
+     "CE-RBV3-R48-101",
+     "101:1",
      "6.5",
-     "24",
-     "36",
-     "0.45 kg",
-     "Φ10"
+     "16",
+     "30",
+     "0.276 kg",
+     "16",
+     "Neck, wrist"
     ],
     [
-     "TCHL-17",
-     "Φ77 × 76",
-     "51 / 81 / 101",
-     "29",
-     "67",
-     "136",
-     "0.93 kg",
-     "Φ12"
+     "CE-RBV3-R58-101",
+     "101:1",
+     "20",
+     "45",
+     "30",
+     "0.495 kg",
+     "45",
+     "Wrist, forearm"
     ],
     [
-     "TCHL-20",
-     "Φ87 × 77.5",
-     "51 / 81 / 101",
-     "49",
-     "102",
-     "181",
-     "1.28 kg",
-     "Φ12"
+     "CE-RBV3-R68-101",
+     "101:1",
+     "33",
+     "82",
+     "30",
+     "0.775 kg",
+     "82",
+     "Shoulder, elbow"
     ],
     [
-     "TCHL-25",
-     "Φ99 × 87",
-     "81 / 101 / 121",
-     "83",
-     "194",
-     "351",
-     "1.85 kg",
-     "Φ15"
+     "CE-RBV3-R83-101",
+     "101:1",
+     "48",
+     "96",
+     "20",
+     "1.32 kg",
+     "200",
+     "Shoulder, elbow, waist"
     ],
     [
-     "TCHL-32",
-     "Φ131 × 103.5",
-     "81 / 101 / 121",
-     "169",
-     "411",
-     "799",
-     "3.30 kg",
-     "Φ22"
+     "CE-RBV3-R83-161",
+     "161:1",
+     "77",
+     "167",
+     "12",
+     "1.50 kg",
+     "200",
+     "Shoulder, waist"
+    ],
+    [
+     "CE-RBV3-R102-101",
+     "101:1",
+     "85",
+     "195",
+     "30",
+     "1.95 kg",
+     "350",
+     "Shoulder, elbow, waist"
+    ],
+    [
+     "CE-RBV3-R120-101",
+     "101:1",
+     "145",
+     "350",
+     "20",
+     "3.85 kg",
+     "400",
+     "Shoulder, elbow"
+    ],
+    [
+     "CE-RBV3-R120-161",
+     "161:1",
+     "180",
+     "450",
+     "11",
+     "3.92 kg",
+     "500",
+     "Shoulder, waist"
+    ],
+    [
+     "CE-RBV3-R120-MAX-161",
+     "161:1",
+     "300",
+     "550",
+     "11",
+     "4.5 kg",
+     "600",
+     "Shoulder, waist"
     ]
    ]
   },
@@ -3882,63 +8872,6 @@
   {
    "page": "/joint-modules/",
    "section": "Harmonic joint modules",
-   "table": "Crabnova (Juxiedrive) — RBV3 performance series",
-   "columns": [
-    "Model",
-    "Ratio",
-    "Rated (N·m)",
-    "Peak (N·m)",
-    "Weight",
-    "Size (OD × L)",
-    "Through-bore",
-    "Typical axis"
-   ],
-   "rows": [
-    [
-     "CE-RBV3-R68-101",
-     "101:1",
-     "33",
-     "82",
-     "1.15 kg",
-     "Φ68 × 82.6",
-     "—",
-     "Shoulder, elbow"
-    ],
-    [
-     "CE-RBV3-R83-101",
-     "101:1",
-     "53",
-     "120",
-     "1.60 kg",
-     "Φ83 × 79.3",
-     "—",
-     "Shoulder, waist"
-    ],
-    [
-     "CE-RBV3-R102-161",
-     "161:1",
-     "147",
-     "350",
-     "2.60 kg",
-     "Φ102 × 89.6",
-     "—",
-     "Waist, knee"
-    ],
-    [
-     "CE-RBV3-R120-161",
-     "161:1",
-     "180",
-     "450",
-     "4.10 kg",
-     "Φ120 × 116.3",
-     "—",
-     "Waist, knee"
-    ]
-   ]
-  },
-  {
-   "page": "/joint-modules/",
-   "section": "Harmonic joint modules",
    "table": "Crabnova (Juxiedrive) — RMV3 industrial series",
    "columns": [
     "Model",
@@ -4075,6 +9008,83 @@
      "8.00 kg",
      "Φ170 × 110",
      "Φ40"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/",
+   "section": "Harmonic joint modules",
+   "table": "Tongchuan (TC Drive / HarmoCore) — TCHL lightweight harmonic actuators",
+   "columns": [
+    "Model",
+    "Size (OD × L)",
+    "Ratios",
+    "Rated @2000 rpm (N·m)",
+    "Peak start/stop (N·m)",
+    "Peak output (N·m)",
+    "Weight",
+    "Through-bore"
+   ],
+   "rows": [
+    [
+     "TCHL-11",
+     "Φ52 × 57",
+     "50 / 80 / 100",
+     "5.3",
+     "19",
+     "25",
+     "0.37 kg",
+     "Φ8"
+    ],
+    [
+     "TCHL-14",
+     "Φ65 × 55",
+     "51 / 81 / 101",
+     "6.5",
+     "24",
+     "36",
+     "0.45 kg",
+     "Φ10"
+    ],
+    [
+     "TCHL-17",
+     "Φ77 × 76",
+     "51 / 81 / 101",
+     "29",
+     "67",
+     "136",
+     "0.93 kg",
+     "Φ12"
+    ],
+    [
+     "TCHL-20",
+     "Φ87 × 77.5",
+     "51 / 81 / 101",
+     "49",
+     "102",
+     "181",
+     "1.28 kg",
+     "Φ12"
+    ],
+    [
+     "TCHL-25",
+     "Φ99 × 87",
+     "81 / 101 / 121",
+     "83",
+     "194",
+     "351",
+     "1.85 kg",
+     "Φ15"
+    ],
+    [
+     "TCHL-32",
+     "Φ131 × 103.5",
+     "81 / 101 / 121",
+     "169",
+     "411",
+     "799",
+     "3.30 kg",
+     "Φ22"
     ]
    ]
   },
@@ -4594,168 +9604,251 @@
   {
    "page": "/joint-modules/",
    "section": "Planetary joint modules",
-   "table": "EYOU — RP humanoid planetary joints",
-   "columns": [
-    "Model",
-    "Size (OD × L)",
-    "Through-bore",
-    "Weight",
-    "Ratio",
-    "Rated power (W)",
-    "Rated speed (rpm)",
-    "Rated torque (N·m)",
-    "Peak torque (N·m)"
-   ],
-   "rows": [
-    [
-     "RP40C",
-     "Φ45 × 52",
-     "Φ4",
-     "215 g",
-     "25:1",
-     "25",
-     "120",
-     "2",
-     "6"
-    ],
-    [
-     "RP50L",
-     "Φ59 × 53.5",
-     "Φ5",
-     "410 g",
-     "19.53:1",
-     "79",
-     "150",
-     "5",
-     "15"
-    ],
-    [
-     "RP50H",
-     "Φ59 × 59.5",
-     "Φ5",
-     "465 g",
-     "19.53:1",
-     "157",
-     "150",
-     "10",
-     "30"
-    ],
-    [
-     "RP70L",
-     "Φ77 × 52.5",
-     "Φ6",
-     "670 g",
-     "20:1",
-     "163",
-     "130",
-     "12",
-     "36"
-    ],
-    [
-     "RP70H",
-     "Φ77 × 58.3",
-     "Φ6",
-     "760 g",
-     "20:1",
-     "223",
-     "125",
-     "17",
-     "60"
-    ],
-    [
-     "RP90L",
-     "Φ96.5 × 56",
-     "Φ8",
-     "1075 g",
-     "21.91:1",
-     "421",
-     "115",
-     "35",
-     "120"
-    ]
-   ]
-  },
-  {
-   "page": "/joint-modules/",
-   "section": "Planetary joint modules",
-   "table": "EYOU — PP planetary joint modules",
+   "table": "Motorevo — PA planetary integrated joints",
    "columns": [
     "Model",
     "OD",
-    "Length",
-    "Weight",
     "Ratio",
-    "Rated power (W)",
+    "Rated (N·m)",
     "Rated speed (rpm)",
-    "Rated torque (N·m)",
-    "Peak torque (N·m)"
+    "Peak start/stop (N·m)",
+    "Peak speed (rpm)",
+    "Weight",
+    "Axial / radial load (kN)"
    ],
    "rows": [
     [
-     "PP05",
-     "Φ32",
-     "34.2 mm",
-     "86 g",
-     "6:1",
-     "35",
-     "50",
-     "0.2",
-     "0.48"
+     "PA35-10-8",
+     "Φ35",
+     "8:1",
+     "—",
+     "—",
+     "—",
+     "—",
+     "—",
+     "—"
     ],
     [
-     "PP08",
-     "Φ40",
-     "56.4 mm",
-     "189 g",
-     "36:1",
-     "36",
-     "50",
-     "1.0",
-     "2.2"
+     "PA43-10-25",
+     "Φ43",
+     "25:1",
+     "6",
+     "100",
+     "18",
+     "140",
+     "263 g",
+     "3.2 / 1.4"
     ],
     [
-     "PP08D",
-     "Φ40",
-     "47.7 mm",
-     "199 g",
-     "36:1",
-     "36",
-     "50",
-     "1.0",
-     "2.2"
-    ],
-    [
-     "PP11",
-     "Φ52",
-     "67.6 mm",
-     "390 g",
-     "36:1",
-     "60",
-     "50",
-     "6.6",
-     "10"
-    ],
-    [
-     "PP11D",
-     "Φ52",
-     "61.2 mm",
-     "437 g",
-     "36:1",
-     "60",
-     "50",
-     "6.6",
-     "10"
-    ],
-    [
-     "PP11L",
-     "Φ52",
-     "84.3 mm",
-     "521 g",
-     "36:1",
-     "72",
-     "50",
+     "PA43-10-40",
+     "Φ43",
+     "40:1",
      "10",
-     "18"
+     "31",
+     "30",
+     "88",
+     "356 g",
+     "4.8 / 2.1"
+    ],
+    [
+     "PA43-15-36",
+     "Φ43",
+     "36:1",
+     "20",
+     "80",
+     "70",
+     "117",
+     "530 g",
+     "4.8 / 2.1"
+    ],
+    [
+     "PA60-10-16-ZHK",
+     "Φ60",
+     "16:1",
+     "10",
+     "130",
+     "25",
+     "174",
+     "660 g",
+     "10.6 / 5.8"
+    ],
+    [
+     "PA60-10-39",
+     "Φ60",
+     "39:1",
+     "25",
+     "80",
+     "76",
+     "100",
+     "640 g",
+     "6.2 / 2.7"
+    ],
+    [
+     "PA60-13-36",
+     "Φ60",
+     "36:1",
+     "16",
+     "50",
+     "50",
+     "67",
+     "610 g",
+     "4.8 / 2.1"
+    ],
+    [
+     "PA72-10-36",
+     "Φ72",
+     "36:1",
+     "27",
+     "30",
+     "82",
+     "64",
+     "630 g",
+     "4.8 / 2.1"
+    ],
+    [
+     "PA76-15-25-ZHK",
+     "Φ76",
+     "25:1",
+     "30",
+     "50",
+     "90",
+     "88",
+     "1000 g",
+     "7.9 / 3.5"
+    ],
+    [
+     "PA81-12-18.33",
+     "Φ81",
+     "18.33:1",
+     "30",
+     "150",
+     "90",
+     "190",
+     "900 g",
+     "10.6 / 4.7"
+    ],
+    [
+     "PA85-17-18",
+     "Φ85",
+     "18:1",
+     "33",
+     "100",
+     "110",
+     "160",
+     "1100 g",
+     "7.9 / 3.5"
+    ],
+    [
+     "PA100-20-10",
+     "Φ100",
+     "10:1",
+     "40",
+     "120",
+     "170",
+     "192",
+     "1350 g",
+     "9.2 / 4.1"
+    ],
+    [
+     "PA100-20-18",
+     "Φ100",
+     "18:1",
+     "60",
+     "60",
+     "300",
+     "106",
+     "1675 g",
+     "5.9 / 2.6"
+    ],
+    [
+     "PA105-27-18",
+     "Φ105",
+     "18:1",
+     "80",
+     "50",
+     "400",
+     "80",
+     "2220 g",
+     "5.9 / 2.6"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/",
+   "section": "Planetary joint modules",
+   "table": "Synertech — TK-P planetary joint modules (brake option)",
+   "columns": [
+    "Model",
+    "OD",
+    "Ratio",
+    "Rated (N·m)",
+    "Peak (N·m)",
+    "Rated speed (rpm)",
+    "Bore",
+    "Encoder",
+    "Weight",
+    "Allow. bending (N·m)"
+   ],
+   "rows": [
+    [
+     "TK-P6573-16.5",
+     "Φ65",
+     "16.5:1",
+     "11.5",
+     "51.5",
+     "277",
+     "solid",
+     "14-bit",
+     "630 g",
+     "61.2"
+    ],
+    [
+     "TK-P6573-19",
+     "Φ65",
+     "19:1",
+     "13.5",
+     "61",
+     "240.5",
+     "solid",
+     "14-bit",
+     "630 g",
+     "61.2"
+    ],
+    [
+     "TK-P10261-4",
+     "Φ102",
+     "4:1",
+     "11",
+     "47",
+     "602.5",
+     "8 mm",
+     "19/20-bit",
+     "1.06 kg",
+     "174.8"
+    ],
+    [
+     "TK-P10285-18",
+     "Φ102",
+     "18:1",
+     "48",
+     "206",
+     "133.5",
+     "8 mm",
+     "19/20-bit",
+     "1.56 kg",
+     "174.8"
+    ],
+    [
+     "TK-P13072-20",
+     "Φ130",
+     "20:1",
+     "68.5",
+     "288",
+     "112",
+     "solid",
+     "19/20-bit",
+     "2.45 kg",
+     "230"
     ]
    ]
   },
@@ -4931,6 +10024,174 @@
      "22:1",
      "Φ110 × 89.9",
      "2700 g"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/",
+   "section": "Planetary joint modules",
+   "table": "EYOU — RP humanoid planetary joints",
+   "columns": [
+    "Model",
+    "Size (OD × L)",
+    "Through-bore",
+    "Weight",
+    "Ratio",
+    "Rated power (W)",
+    "Rated speed (rpm)",
+    "Rated torque (N·m)",
+    "Peak torque (N·m)"
+   ],
+   "rows": [
+    [
+     "RP40C",
+     "Φ45 × 52",
+     "Φ4",
+     "215 g",
+     "25:1",
+     "25",
+     "120",
+     "2",
+     "6"
+    ],
+    [
+     "RP50L",
+     "Φ59 × 53.5",
+     "Φ5",
+     "410 g",
+     "19.53:1",
+     "79",
+     "150",
+     "5",
+     "15"
+    ],
+    [
+     "RP50H",
+     "Φ59 × 59.5",
+     "Φ5",
+     "465 g",
+     "19.53:1",
+     "157",
+     "150",
+     "10",
+     "30"
+    ],
+    [
+     "RP70L",
+     "Φ77 × 52.5",
+     "Φ6",
+     "670 g",
+     "20:1",
+     "163",
+     "130",
+     "12",
+     "36"
+    ],
+    [
+     "RP70H",
+     "Φ77 × 58.3",
+     "Φ6",
+     "760 g",
+     "20:1",
+     "223",
+     "125",
+     "17",
+     "60"
+    ],
+    [
+     "RP90L",
+     "Φ96.5 × 56",
+     "Φ8",
+     "1075 g",
+     "21.91:1",
+     "421",
+     "115",
+     "35",
+     "120"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/",
+   "section": "Planetary joint modules",
+   "table": "EYOU — PP planetary joint modules",
+   "columns": [
+    "Model",
+    "OD",
+    "Length",
+    "Weight",
+    "Ratio",
+    "Rated power (W)",
+    "Rated speed (rpm)",
+    "Rated torque (N·m)",
+    "Peak torque (N·m)"
+   ],
+   "rows": [
+    [
+     "PP05",
+     "Φ32",
+     "34.2 mm",
+     "86 g",
+     "6:1",
+     "35",
+     "50",
+     "0.2",
+     "0.48"
+    ],
+    [
+     "PP08",
+     "Φ40",
+     "56.4 mm",
+     "189 g",
+     "36:1",
+     "36",
+     "50",
+     "1.0",
+     "2.2"
+    ],
+    [
+     "PP08D",
+     "Φ40",
+     "47.7 mm",
+     "199 g",
+     "36:1",
+     "36",
+     "50",
+     "1.0",
+     "2.2"
+    ],
+    [
+     "PP11",
+     "Φ52",
+     "67.6 mm",
+     "390 g",
+     "36:1",
+     "60",
+     "50",
+     "6.6",
+     "10"
+    ],
+    [
+     "PP11D",
+     "Φ52",
+     "61.2 mm",
+     "437 g",
+     "36:1",
+     "60",
+     "50",
+     "6.6",
+     "10"
+    ],
+    [
+     "PP11L",
+     "Φ52",
+     "84.3 mm",
+     "521 g",
+     "36:1",
+     "72",
+     "50",
+     "10",
+     "18"
     ]
    ]
   },
@@ -5109,170 +10370,1335 @@
    ]
   },
   {
-   "page": "/joint-modules/planetary/",
-   "section": "Selection tables",
-   "table": "EYOU — RP humanoid planetary joints",
+   "page": "/joint-modules/motorevo-pa100-20-10/",
+   "section": "Full specification",
+   "table": "",
    "columns": [
-    "Model",
-    "Size (OD × L)",
-    "Through-bore",
-    "Weight",
-    "Ratio",
-    "Rated power (W)",
-    "Rated speed (rpm)",
-    "Rated torque (N·m)",
-    "Peak torque (N·m)"
+    "Parameter",
+    "Value"
    ],
    "rows": [
     [
-     "RP40C",
-     "Φ45 × 52",
-     "Φ4",
-     "215 g",
-     "25:1",
-     "25",
-     "120",
-     "2",
-     "6"
+     "Frame / size",
+     "Φ100 mm"
     ],
     [
-     "RP50L",
-     "Φ59 × 53.5",
-     "Φ5",
-     "410 g",
-     "19.53:1",
-     "79",
-     "150",
-     "5",
-     "15"
+     "Ratio",
+     "10:1"
     ],
     [
-     "RP50H",
-     "Φ59 × 59.5",
-     "Φ5",
-     "465 g",
-     "19.53:1",
-     "157",
-     "150",
-     "10",
-     "30"
+     "Rated torque",
+     "40 N·m"
     ],
     [
-     "RP70L",
-     "Φ77 × 52.5",
-     "Φ6",
-     "670 g",
-     "20:1",
-     "163",
-     "130",
-     "12",
-     "36"
+     "Rated speed",
+     "120 rpm"
     ],
     [
-     "RP70H",
-     "Φ77 × 58.3",
-     "Φ6",
-     "760 g",
-     "20:1",
-     "223",
-     "125",
-     "17",
-     "60"
+     "Peak torque (>3 s)",
+     "170 N·m"
     ],
     [
-     "RP90L",
-     "Φ96.5 × 56",
-     "Φ8",
-     "1075 g",
-     "21.91:1",
-     "421",
-     "115",
-     "35",
-     "120"
+     "Peak speed",
+     "192 rpm"
+    ],
+    [
+     "Weight",
+     "1.35 kg"
+    ],
+    [
+     "Backlash",
+     "6 arcmin"
+    ],
+    [
+     "Output bearing",
+     "Cross-roller"
+    ],
+    [
+     "Axial / radial load",
+     "9.2 / 4.1 kN"
+    ],
+    [
+     "Back-drive torque",
+     "0.8 N·m"
+    ],
+    [
+     "Supply",
+     "48 V nominal · 12–72 V operating"
+    ],
+    [
+     "Comms",
+     "CAN standard · EtherCAT / CAN FD to order"
+    ],
+    [
+     "Encoder",
+     "Mechanical dual encoder, 14-bit"
+    ],
+    [
+     "Protection",
+     "IP40 · IP54 to order"
+    ],
+    [
+     "Control modes",
+     "Position / speed / torque / force–position hybrid"
+    ],
+    [
+     "Ambient",
+     "−20 to 50 °C · S2 duty"
+    ],
+    [
+     "Alternative winding",
+     "23 N·m at 150 rpm rated, 100 N·m peak at 280 rpm"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/motorevo-pa100-20-18/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ100 mm"
+    ],
+    [
+     "Ratio",
+     "18:1"
+    ],
+    [
+     "Rated torque",
+     "60 N·m"
+    ],
+    [
+     "Rated speed",
+     "60 rpm"
+    ],
+    [
+     "Peak torque (>3 s)",
+     "300 N·m"
+    ],
+    [
+     "Peak speed",
+     "106 rpm"
+    ],
+    [
+     "Weight",
+     "1.68 kg"
+    ],
+    [
+     "Backlash",
+     "10 arcmin"
+    ],
+    [
+     "Output bearing",
+     "Cross-roller"
+    ],
+    [
+     "Axial / radial load",
+     "5.9 / 2.6 kN"
+    ],
+    [
+     "Back-drive torque",
+     "1.2 N·m"
+    ],
+    [
+     "Supply",
+     "48 V nominal · 12–72 V operating"
+    ],
+    [
+     "Comms",
+     "CAN standard · EtherCAT / CAN FD to order"
+    ],
+    [
+     "Encoder",
+     "Mechanical dual encoder, 14-bit"
+    ],
+    [
+     "Protection",
+     "IP40 · IP54 to order"
+    ],
+    [
+     "Control modes",
+     "Position / speed / torque / force–position hybrid"
+    ],
+    [
+     "Ambient",
+     "−20 to 50 °C · S2 duty"
+    ],
+    [
+     "Alternative winding",
+     "41 N·m at 80 rpm rated, 180 N·m peak at 156 rpm"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/motorevo-pa105-27-18/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ105 mm"
+    ],
+    [
+     "Ratio",
+     "18:1"
+    ],
+    [
+     "Rated torque",
+     "80 N·m"
+    ],
+    [
+     "Rated speed",
+     "50 rpm"
+    ],
+    [
+     "Peak torque (>3 s)",
+     "400 N·m"
+    ],
+    [
+     "Peak speed",
+     "80 rpm"
+    ],
+    [
+     "Weight",
+     "2.22 kg"
+    ],
+    [
+     "Backlash",
+     "10 arcmin"
+    ],
+    [
+     "Output bearing",
+     "Cross-roller"
+    ],
+    [
+     "Axial / radial load",
+     "5.9 / 2.6 kN"
+    ],
+    [
+     "Back-drive torque",
+     "0.7 N·m"
+    ],
+    [
+     "Supply",
+     "48 V nominal · 12–72 V operating"
+    ],
+    [
+     "Comms",
+     "CAN standard · EtherCAT / CAN FD to order"
+    ],
+    [
+     "Encoder",
+     "Mechanical dual encoder, 14-bit"
+    ],
+    [
+     "Protection",
+     "IP40 · IP54 to order"
+    ],
+    [
+     "Control modes",
+     "Position / speed / torque / force–position hybrid"
+    ],
+    [
+     "Ambient",
+     "−20 to 50 °C · S2 duty"
+    ],
+    [
+     "Alternative winding",
+     "54 N·m at 90 rpm rated, 250 N·m peak at 133 rpm"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/motorevo-pa35-10-8/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ35 mm class (from the model designation, approximate)"
+    ],
+    [
+     "Ratio",
+     "8:1-class (from the designation, approximate)"
+    ],
+    [
+     "Family supply",
+     "48 V nominal · 12–72 V operating"
+    ],
+    [
+     "Comms",
+     "CAN standard · EtherCAT / CAN FD to order"
+    ],
+    [
+     "Encoder",
+     "Mechanical dual encoder, 14-bit (family standard)"
+    ],
+    [
+     "Rated / peak torque",
+     "Pending the updated datasheet — ask us"
+    ],
+    [
+     "Weight",
+     "Pending the updated datasheet — ask us"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/motorevo-pa43-10-25/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ43 mm"
+    ],
+    [
+     "Ratio",
+     "25:1"
+    ],
+    [
+     "Rated torque",
+     "6 N·m"
+    ],
+    [
+     "Rated speed",
+     "100 rpm"
+    ],
+    [
+     "Peak torque (>3 s)",
+     "18 N·m"
+    ],
+    [
+     "Peak speed",
+     "140 rpm"
+    ],
+    [
+     "Weight",
+     "263 g"
+    ],
+    [
+     "Backlash",
+     "6 arcmin"
+    ],
+    [
+     "Output bearing",
+     "Cross-roller"
+    ],
+    [
+     "Axial / radial load",
+     "3.2 / 1.4 kN"
+    ],
+    [
+     "Back-drive torque",
+     "0.4 N·m"
+    ],
+    [
+     "Supply",
+     "48 V nominal · 12–72 V operating"
+    ],
+    [
+     "Comms",
+     "CAN standard · EtherCAT / CAN FD to order"
+    ],
+    [
+     "Encoder",
+     "Mechanical dual encoder, 14-bit"
+    ],
+    [
+     "Protection",
+     "IP40 · IP54 to order"
+    ],
+    [
+     "Control modes",
+     "Position / speed / torque / force–position hybrid"
+    ],
+    [
+     "Ambient",
+     "−20 to 50 °C · S2 duty"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/motorevo-pa43-10-40/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ43 mm"
+    ],
+    [
+     "Ratio",
+     "40:1"
+    ],
+    [
+     "Rated torque",
+     "10 N·m"
+    ],
+    [
+     "Rated speed",
+     "31 rpm"
+    ],
+    [
+     "Peak torque (>3 s)",
+     "30 N·m"
+    ],
+    [
+     "Peak speed",
+     "88 rpm"
+    ],
+    [
+     "Weight",
+     "356 g"
+    ],
+    [
+     "Backlash",
+     "10 arcmin"
+    ],
+    [
+     "Output bearing",
+     "Cross-roller"
+    ],
+    [
+     "Axial / radial load",
+     "4.8 / 2.1 kN"
+    ],
+    [
+     "Back-drive torque",
+     "0.55 N·m"
+    ],
+    [
+     "Supply",
+     "48 V nominal · 12–72 V operating"
+    ],
+    [
+     "Comms",
+     "CAN standard · EtherCAT / CAN FD to order"
+    ],
+    [
+     "Encoder",
+     "Mechanical dual encoder, 14-bit"
+    ],
+    [
+     "Protection",
+     "IP40 · IP54 to order"
+    ],
+    [
+     "Control modes",
+     "Position / speed / torque / force–position hybrid"
+    ],
+    [
+     "Ambient",
+     "−20 to 50 °C · S2 duty"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/motorevo-pa43-15-36/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ43 mm"
+    ],
+    [
+     "Ratio",
+     "36:1"
+    ],
+    [
+     "Rated torque",
+     "20 N·m"
+    ],
+    [
+     "Rated speed",
+     "80 rpm"
+    ],
+    [
+     "Peak torque (>3 s)",
+     "70 N·m"
+    ],
+    [
+     "Peak speed",
+     "117 rpm"
+    ],
+    [
+     "Weight",
+     "530 g"
+    ],
+    [
+     "Backlash",
+     "10 arcmin"
+    ],
+    [
+     "Output bearing",
+     "Cross-roller"
+    ],
+    [
+     "Axial / radial load",
+     "4.8 / 2.1 kN"
+    ],
+    [
+     "Back-drive torque",
+     "0.7 N·m"
+    ],
+    [
+     "Supply",
+     "48 V nominal · 12–72 V operating"
+    ],
+    [
+     "Comms",
+     "CAN standard · EtherCAT / CAN FD to order"
+    ],
+    [
+     "Encoder",
+     "Mechanical dual encoder, 14-bit"
+    ],
+    [
+     "Protection",
+     "IP40 · IP54 to order"
+    ],
+    [
+     "Control modes",
+     "Position / speed / torque / force–position hybrid"
+    ],
+    [
+     "Ambient",
+     "−20 to 50 °C · S2 duty"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/motorevo-pa60-10-16-zhk/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ60 mm"
+    ],
+    [
+     "Ratio",
+     "16:1"
+    ],
+    [
+     "Rated torque",
+     "10 N·m"
+    ],
+    [
+     "Rated speed",
+     "130 rpm"
+    ],
+    [
+     "Peak torque (>3 s)",
+     "25 N·m"
+    ],
+    [
+     "Peak speed",
+     "174 rpm"
+    ],
+    [
+     "Weight",
+     "660 g"
+    ],
+    [
+     "Backlash",
+     "10 arcmin"
+    ],
+    [
+     "Output bearing",
+     "Cross-roller"
+    ],
+    [
+     "Axial / radial load",
+     "10.6 / 5.8 kN"
+    ],
+    [
+     "Back-drive torque",
+     "0.5 N·m"
+    ],
+    [
+     "Supply",
+     "48 V nominal · 12–72 V operating"
+    ],
+    [
+     "Comms",
+     "CAN standard · EtherCAT / CAN FD to order"
+    ],
+    [
+     "Encoder",
+     "Mechanical dual encoder, 14-bit"
+    ],
+    [
+     "Protection",
+     "IP40 · IP54 to order"
+    ],
+    [
+     "Control modes",
+     "Position / speed / torque / force–position hybrid"
+    ],
+    [
+     "Ambient",
+     "−20 to 50 °C · S2 duty"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/motorevo-pa60-10-39/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ60 mm"
+    ],
+    [
+     "Ratio",
+     "39:1"
+    ],
+    [
+     "Rated torque",
+     "25 N·m"
+    ],
+    [
+     "Rated speed",
+     "80 rpm"
+    ],
+    [
+     "Peak torque (>3 s)",
+     "76 N·m"
+    ],
+    [
+     "Peak speed",
+     "100 rpm"
+    ],
+    [
+     "Weight",
+     "640 g"
+    ],
+    [
+     "Backlash",
+     "10 arcmin"
+    ],
+    [
+     "Output bearing",
+     "Cross-roller"
+    ],
+    [
+     "Axial / radial load",
+     "6.2 / 2.7 kN"
+    ],
+    [
+     "Back-drive torque",
+     "1.2 N·m"
+    ],
+    [
+     "Supply",
+     "48 V nominal · 12–72 V operating"
+    ],
+    [
+     "Comms",
+     "CAN standard · EtherCAT / CAN FD to order"
+    ],
+    [
+     "Encoder",
+     "Mechanical dual encoder, 14-bit"
+    ],
+    [
+     "Protection",
+     "IP40 · IP54 to order"
+    ],
+    [
+     "Control modes",
+     "Position / speed / torque / force–position hybrid"
+    ],
+    [
+     "Ambient",
+     "−20 to 50 °C · S2 duty"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/motorevo-pa60-13-36/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ60 mm"
+    ],
+    [
+     "Ratio",
+     "36:1"
+    ],
+    [
+     "Rated torque",
+     "16 N·m"
+    ],
+    [
+     "Rated speed",
+     "50 rpm"
+    ],
+    [
+     "Peak torque (>3 s)",
+     "50 N·m"
+    ],
+    [
+     "Peak speed",
+     "67 rpm"
+    ],
+    [
+     "Weight",
+     "610 g"
+    ],
+    [
+     "Backlash",
+     "10 arcmin"
+    ],
+    [
+     "Output bearing",
+     "Cross-roller"
+    ],
+    [
+     "Axial / radial load",
+     "4.8 / 2.1 kN"
+    ],
+    [
+     "Back-drive torque",
+     "1.3 N·m"
+    ],
+    [
+     "Supply",
+     "48 V nominal · 12–72 V operating"
+    ],
+    [
+     "Comms",
+     "CAN standard · EtherCAT / CAN FD to order"
+    ],
+    [
+     "Encoder",
+     "Mechanical dual encoder, 14-bit"
+    ],
+    [
+     "Protection",
+     "IP40 · IP54 to order"
+    ],
+    [
+     "Control modes",
+     "Position / speed / torque / force–position hybrid"
+    ],
+    [
+     "Ambient",
+     "−20 to 50 °C · S2 duty"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/motorevo-pa72-10-36/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ72 mm"
+    ],
+    [
+     "Ratio",
+     "36:1"
+    ],
+    [
+     "Rated torque",
+     "27 N·m"
+    ],
+    [
+     "Rated speed",
+     "30 rpm"
+    ],
+    [
+     "Peak torque (>3 s)",
+     "82 N·m"
+    ],
+    [
+     "Peak speed",
+     "64 rpm"
+    ],
+    [
+     "Weight",
+     "630 g"
+    ],
+    [
+     "Backlash",
+     "10 arcmin"
+    ],
+    [
+     "Output bearing",
+     "Cross-roller"
+    ],
+    [
+     "Axial / radial load",
+     "4.8 / 2.1 kN"
+    ],
+    [
+     "Back-drive torque",
+     "1.5 N·m"
+    ],
+    [
+     "Supply",
+     "48 V nominal · 12–72 V operating"
+    ],
+    [
+     "Comms",
+     "CAN standard · EtherCAT / CAN FD to order"
+    ],
+    [
+     "Encoder",
+     "Mechanical dual encoder, 14-bit"
+    ],
+    [
+     "Protection",
+     "IP40 · IP54 to order"
+    ],
+    [
+     "Control modes",
+     "Position / speed / torque / force–position hybrid"
+    ],
+    [
+     "Ambient",
+     "−20 to 50 °C · S2 duty"
+    ],
+    [
+     "Alternative winding",
+     "18 N·m at 70 rpm rated, 60 N·m peak at 133 rpm"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/motorevo-pa76-15-25-zhk/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ76 mm"
+    ],
+    [
+     "Ratio",
+     "25:1"
+    ],
+    [
+     "Rated torque",
+     "30 N·m"
+    ],
+    [
+     "Rated speed",
+     "50 rpm"
+    ],
+    [
+     "Peak torque (>3 s)",
+     "90 N·m"
+    ],
+    [
+     "Peak speed",
+     "88 rpm"
+    ],
+    [
+     "Weight",
+     "1.00 kg"
+    ],
+    [
+     "Backlash",
+     "10 arcmin"
+    ],
+    [
+     "Output bearing",
+     "Cross-roller"
+    ],
+    [
+     "Axial / radial load",
+     "7.9 / 3.5 kN"
+    ],
+    [
+     "Back-drive torque",
+     "1 N·m"
+    ],
+    [
+     "Supply",
+     "48 V nominal · 12–72 V operating"
+    ],
+    [
+     "Comms",
+     "CAN standard · EtherCAT / CAN FD to order"
+    ],
+    [
+     "Encoder",
+     "Mechanical dual encoder, 14-bit"
+    ],
+    [
+     "Protection",
+     "IP40 · IP54 to order"
+    ],
+    [
+     "Control modes",
+     "Position / speed / torque / force–position hybrid"
+    ],
+    [
+     "Ambient",
+     "−20 to 50 °C · S2 duty"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/motorevo-pa81-12-18-33/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ81 mm"
+    ],
+    [
+     "Ratio",
+     "18.33:1"
+    ],
+    [
+     "Rated torque",
+     "30 N·m"
+    ],
+    [
+     "Rated speed",
+     "150 rpm"
+    ],
+    [
+     "Peak torque (>3 s)",
+     "90 N·m"
+    ],
+    [
+     "Peak speed",
+     "190 rpm"
+    ],
+    [
+     "Weight",
+     "900 g"
+    ],
+    [
+     "Backlash",
+     "10 arcmin"
+    ],
+    [
+     "Output bearing",
+     "Cross-roller"
+    ],
+    [
+     "Axial / radial load",
+     "10.6 / 4.7 kN"
+    ],
+    [
+     "Back-drive torque",
+     "1 N·m"
+    ],
+    [
+     "Supply",
+     "48 V nominal · 12–72 V operating"
+    ],
+    [
+     "Comms",
+     "CAN standard · EtherCAT / CAN FD to order"
+    ],
+    [
+     "Encoder",
+     "Mechanical dual encoder, 14-bit"
+    ],
+    [
+     "Protection",
+     "IP40 · IP54 to order"
+    ],
+    [
+     "Control modes",
+     "Position / speed / torque / force–position hybrid"
+    ],
+    [
+     "Ambient",
+     "−20 to 50 °C · S2 duty"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/motorevo-pa85-17-18/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ85 mm"
+    ],
+    [
+     "Ratio",
+     "18:1"
+    ],
+    [
+     "Rated torque",
+     "33 N·m"
+    ],
+    [
+     "Rated speed",
+     "100 rpm"
+    ],
+    [
+     "Peak torque (>3 s)",
+     "110 N·m"
+    ],
+    [
+     "Peak speed",
+     "160 rpm"
+    ],
+    [
+     "Weight",
+     "1.10 kg"
+    ],
+    [
+     "Backlash",
+     "10 arcmin"
+    ],
+    [
+     "Output bearing",
+     "Cross-roller"
+    ],
+    [
+     "Axial / radial load",
+     "7.9 / 3.5 kN"
+    ],
+    [
+     "Back-drive torque",
+     "1.2 N·m"
+    ],
+    [
+     "Supply",
+     "48 V nominal · 12–72 V operating"
+    ],
+    [
+     "Comms",
+     "CAN standard · EtherCAT / CAN FD to order"
+    ],
+    [
+     "Encoder",
+     "Mechanical dual encoder, 14-bit"
+    ],
+    [
+     "Protection",
+     "IP40 · IP54 to order"
+    ],
+    [
+     "Control modes",
+     "Position / speed / torque / force–position hybrid"
+    ],
+    [
+     "Ambient",
+     "−20 to 50 °C · S2 duty"
     ]
    ]
   },
   {
    "page": "/joint-modules/planetary/",
    "section": "Selection tables",
-   "table": "EYOU — PP planetary joint modules",
+   "table": "Motorevo — PA planetary integrated joints",
    "columns": [
     "Model",
     "OD",
-    "Length",
-    "Weight",
     "Ratio",
-    "Rated power (W)",
+    "Rated (N·m)",
     "Rated speed (rpm)",
-    "Rated torque (N·m)",
-    "Peak torque (N·m)"
+    "Peak start/stop (N·m)",
+    "Peak speed (rpm)",
+    "Weight",
+    "Axial / radial load (kN)"
    ],
    "rows": [
     [
-     "PP05",
-     "Φ32",
-     "34.2 mm",
-     "86 g",
-     "6:1",
-     "35",
-     "50",
-     "0.2",
-     "0.48"
+     "PA35-10-8",
+     "Φ35",
+     "8:1",
+     "—",
+     "—",
+     "—",
+     "—",
+     "—",
+     "—"
     ],
     [
-     "PP08",
-     "Φ40",
-     "56.4 mm",
-     "189 g",
-     "36:1",
-     "36",
-     "50",
-     "1.0",
-     "2.2"
+     "PA43-10-25",
+     "Φ43",
+     "25:1",
+     "6",
+     "100",
+     "18",
+     "140",
+     "263 g",
+     "3.2 / 1.4"
     ],
     [
-     "PP08D",
-     "Φ40",
-     "47.7 mm",
-     "199 g",
-     "36:1",
-     "36",
-     "50",
-     "1.0",
-     "2.2"
-    ],
-    [
-     "PP11",
-     "Φ52",
-     "67.6 mm",
-     "390 g",
-     "36:1",
-     "60",
-     "50",
-     "6.6",
-     "10"
-    ],
-    [
-     "PP11D",
-     "Φ52",
-     "61.2 mm",
-     "437 g",
-     "36:1",
-     "60",
-     "50",
-     "6.6",
-     "10"
-    ],
-    [
-     "PP11L",
-     "Φ52",
-     "84.3 mm",
-     "521 g",
-     "36:1",
-     "72",
-     "50",
+     "PA43-10-40",
+     "Φ43",
+     "40:1",
      "10",
-     "18"
+     "31",
+     "30",
+     "88",
+     "356 g",
+     "4.8 / 2.1"
+    ],
+    [
+     "PA43-15-36",
+     "Φ43",
+     "36:1",
+     "20",
+     "80",
+     "70",
+     "117",
+     "530 g",
+     "4.8 / 2.1"
+    ],
+    [
+     "PA60-10-16-ZHK",
+     "Φ60",
+     "16:1",
+     "10",
+     "130",
+     "25",
+     "174",
+     "660 g",
+     "10.6 / 5.8"
+    ],
+    [
+     "PA60-10-39",
+     "Φ60",
+     "39:1",
+     "25",
+     "80",
+     "76",
+     "100",
+     "640 g",
+     "6.2 / 2.7"
+    ],
+    [
+     "PA60-13-36",
+     "Φ60",
+     "36:1",
+     "16",
+     "50",
+     "50",
+     "67",
+     "610 g",
+     "4.8 / 2.1"
+    ],
+    [
+     "PA72-10-36",
+     "Φ72",
+     "36:1",
+     "27",
+     "30",
+     "82",
+     "64",
+     "630 g",
+     "4.8 / 2.1"
+    ],
+    [
+     "PA76-15-25-ZHK",
+     "Φ76",
+     "25:1",
+     "30",
+     "50",
+     "90",
+     "88",
+     "1000 g",
+     "7.9 / 3.5"
+    ],
+    [
+     "PA81-12-18.33",
+     "Φ81",
+     "18.33:1",
+     "30",
+     "150",
+     "90",
+     "190",
+     "900 g",
+     "10.6 / 4.7"
+    ],
+    [
+     "PA85-17-18",
+     "Φ85",
+     "18:1",
+     "33",
+     "100",
+     "110",
+     "160",
+     "1100 g",
+     "7.9 / 3.5"
+    ],
+    [
+     "PA100-20-10",
+     "Φ100",
+     "10:1",
+     "40",
+     "120",
+     "170",
+     "192",
+     "1350 g",
+     "9.2 / 4.1"
+    ],
+    [
+     "PA100-20-18",
+     "Φ100",
+     "18:1",
+     "60",
+     "60",
+     "300",
+     "106",
+     "1675 g",
+     "5.9 / 2.6"
+    ],
+    [
+     "PA105-27-18",
+     "Φ105",
+     "18:1",
+     "80",
+     "50",
+     "400",
+     "80",
+     "2220 g",
+     "5.9 / 2.6"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/planetary/",
+   "section": "Selection tables",
+   "table": "Synertech — TK-P planetary joint modules (brake option)",
+   "columns": [
+    "Model",
+    "OD",
+    "Ratio",
+    "Rated (N·m)",
+    "Peak (N·m)",
+    "Rated speed (rpm)",
+    "Bore",
+    "Encoder",
+    "Weight",
+    "Allow. bending (N·m)"
+   ],
+   "rows": [
+    [
+     "TK-P6573-16.5",
+     "Φ65",
+     "16.5:1",
+     "11.5",
+     "51.5",
+     "277",
+     "solid",
+     "14-bit",
+     "630 g",
+     "61.2"
+    ],
+    [
+     "TK-P6573-19",
+     "Φ65",
+     "19:1",
+     "13.5",
+     "61",
+     "240.5",
+     "solid",
+     "14-bit",
+     "630 g",
+     "61.2"
+    ],
+    [
+     "TK-P10261-4",
+     "Φ102",
+     "4:1",
+     "11",
+     "47",
+     "602.5",
+     "8 mm",
+     "19/20-bit",
+     "1.06 kg",
+     "174.8"
+    ],
+    [
+     "TK-P10285-18",
+     "Φ102",
+     "18:1",
+     "48",
+     "206",
+     "133.5",
+     "8 mm",
+     "19/20-bit",
+     "1.56 kg",
+     "174.8"
+    ],
+    [
+     "TK-P13072-20",
+     "Φ130",
+     "20:1",
+     "68.5",
+     "288",
+     "112",
+     "solid",
+     "19/20-bit",
+     "2.45 kg",
+     "230"
     ]
    ]
   },
@@ -5452,6 +11878,258 @@
    ]
   },
   {
+   "page": "/joint-modules/planetary/",
+   "section": "Selection tables",
+   "table": "EYOU — RP humanoid planetary joints",
+   "columns": [
+    "Model",
+    "Size (OD × L)",
+    "Through-bore",
+    "Weight",
+    "Ratio",
+    "Rated power (W)",
+    "Rated speed (rpm)",
+    "Rated torque (N·m)",
+    "Peak torque (N·m)"
+   ],
+   "rows": [
+    [
+     "RP40C",
+     "Φ45 × 52",
+     "Φ4",
+     "215 g",
+     "25:1",
+     "25",
+     "120",
+     "2",
+     "6"
+    ],
+    [
+     "RP50L",
+     "Φ59 × 53.5",
+     "Φ5",
+     "410 g",
+     "19.53:1",
+     "79",
+     "150",
+     "5",
+     "15"
+    ],
+    [
+     "RP50H",
+     "Φ59 × 59.5",
+     "Φ5",
+     "465 g",
+     "19.53:1",
+     "157",
+     "150",
+     "10",
+     "30"
+    ],
+    [
+     "RP70L",
+     "Φ77 × 52.5",
+     "Φ6",
+     "670 g",
+     "20:1",
+     "163",
+     "130",
+     "12",
+     "36"
+    ],
+    [
+     "RP70H",
+     "Φ77 × 58.3",
+     "Φ6",
+     "760 g",
+     "20:1",
+     "223",
+     "125",
+     "17",
+     "60"
+    ],
+    [
+     "RP90L",
+     "Φ96.5 × 56",
+     "Φ8",
+     "1075 g",
+     "21.91:1",
+     "421",
+     "115",
+     "35",
+     "120"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/planetary/",
+   "section": "Selection tables",
+   "table": "EYOU — PP planetary joint modules",
+   "columns": [
+    "Model",
+    "OD",
+    "Length",
+    "Weight",
+    "Ratio",
+    "Rated power (W)",
+    "Rated speed (rpm)",
+    "Rated torque (N·m)",
+    "Peak torque (N·m)"
+   ],
+   "rows": [
+    [
+     "PP05",
+     "Φ32",
+     "34.2 mm",
+     "86 g",
+     "6:1",
+     "35",
+     "50",
+     "0.2",
+     "0.48"
+    ],
+    [
+     "PP08",
+     "Φ40",
+     "56.4 mm",
+     "189 g",
+     "36:1",
+     "36",
+     "50",
+     "1.0",
+     "2.2"
+    ],
+    [
+     "PP08D",
+     "Φ40",
+     "47.7 mm",
+     "199 g",
+     "36:1",
+     "36",
+     "50",
+     "1.0",
+     "2.2"
+    ],
+    [
+     "PP11",
+     "Φ52",
+     "67.6 mm",
+     "390 g",
+     "36:1",
+     "60",
+     "50",
+     "6.6",
+     "10"
+    ],
+    [
+     "PP11D",
+     "Φ52",
+     "61.2 mm",
+     "437 g",
+     "36:1",
+     "60",
+     "50",
+     "6.6",
+     "10"
+    ],
+    [
+     "PP11L",
+     "Φ52",
+     "84.3 mm",
+     "521 g",
+     "36:1",
+     "72",
+     "50",
+     "10",
+     "18"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/planetary/",
+   "section": "Frame size against torque",
+   "table": "Legs and exoskeletons",
+   "columns": [
+    "Frame class",
+    "Models we quote",
+    "Rated torque",
+    "Usually goes on"
+   ],
+   "rows": [
+    [
+     "Φ32–Φ45",
+     "EYOU PP05 / PP08, Motorevo PA35 / PA43, DAMIAO DM-J4310",
+     "0.2–20 N·m",
+     "hands and fingers, small grippers, wrist roll on light arms"
+    ],
+    [
+     "Φ50–Φ65",
+     "EYOU PP11, Motorevo PA60, DAMIAO DM-J4340 / J6006",
+     "5–25 N·m",
+     "elbow and wrist on table-top arms, pan-tilt heads, lab automation"
+    ],
+    [
+     "Φ67–Φ85",
+     "Motorevo PA72 / PA76 / PA81 / PA85, EYOU RP50 / RP70, DAMIAO DM-J6216 / J6248",
+     "12–35 N·m",
+     "shoulder and hip assist, knee on light bipeds, AGV steering"
+    ],
+    [
+     "Φ90–Φ110",
+     "Motorevo PA100, EYOU RP90, DAMIAO DM-J8009 / J8520 / J10010 / J10422",
+     "20–100 N·m",
+     "knee and ankle under load, lifting axes, mobile base drive"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/planetary/",
+   "section": "Planetary or harmonic on this axis?",
+   "table": "Legs and exoskeletons",
+   "columns": [
+    "",
+    "Planetary",
+    "Harmonic"
+   ],
+   "rows": [
+    [
+     "Backlash",
+     "6–12 arcmin on the frames we quote",
+     "under 1 arcmin, typically 30–60 arcsec"
+    ],
+    [
+     "Ratio per stage",
+     "3–10:1, stacked for more",
+     "50–160:1 in a single stage"
+    ],
+    [
+     "Efficiency",
+     "90–96%",
+     "70–85%"
+    ],
+    [
+     "Shock and impact",
+     "load shared across several planets — tolerant",
+     "flexspline is the compliant element — ages under impact"
+    ],
+    [
+     "Length at high ratio",
+     "grows with each stage",
+     "short along the axis"
+    ],
+    [
+     "Cost at equal torque",
+     "lower",
+     "higher"
+    ],
+    [
+     "Normally used on",
+     "knee, ankle, hip, waist, base drive, grippers",
+     "shoulder, elbow, wrist, hand, waist on precision builds"
+    ]
+   ]
+  },
+  {
    "page": "/joint-modules/size-torque-guide/",
    "section": "By frame size: what each diameter can deliver",
    "table": "",
@@ -5465,106 +12143,106 @@
    ],
    "rows": [
     [
-     "Φ30",
+     "Φ30–32",
      "finger, wrist roll",
-     "2.4 N·m Ti5",
-     "4.8 N·m Ti5",
-     "0.19 kg CRA-RI30-40-PRO",
-     "1"
+     "2.4 N·m Ti5 · CRA-RI30-40-PRO",
+     "4.8 N·m Ti5 · CRA-RI30-40-PRO",
+     "0.086 kg PP05",
+     "2"
     ],
     [
      "Φ40–48",
      "wrist",
-     "6.5 N·m Crabnova",
-     "16 N·m Crabnova",
+     "20 N·m Motorevo · PA43-15-36",
+     "70 N·m Motorevo · PA43-15-36",
      "0.15 kg DM-J3507-2EC",
-     "8"
+     "13"
     ],
     [
      "Φ50–59",
      "wrist, elbow",
-     "20 N·m Crabnova",
-     "45 N·m Crabnova",
+     "20 N·m Crabnova · CE-RB-R58-101-Lite",
+     "45 N·m Crabnova · CE-RB-R58-101-Lite",
      "0.306 kg DM-J4310-2EC V1.1",
-     "24"
+     "27"
     ],
     [
      "Φ60–68",
      "elbow, shoulder",
-     "33 N·m Crabnova",
-     "82 N·m Crabnova",
+     "33 N·m Crabnova · CE-RB-R68-101-Lite",
+     "82 N·m Crabnova · CE-RB-R68-101-Lite",
      "0.45 kg TCHL-14",
-     "12"
+     "16"
     ],
     [
      "Φ70–77",
      "elbow, shoulder",
-     "30 N·m DAMIAO",
-     "97 N·m DAMIAO",
+     "30 N·m Motorevo · PA76-15-25-ZHK",
+     "97 N·m DAMIAO · DM-J6248P-2EC",
      "0.335 kg DM-J6006-2EC",
-     "14"
+     "16"
     ],
     [
      "Φ80–87",
      "shoulder",
-     "84 N·m Ti5",
-     "194 N·m Ti5",
+     "84 N·m Ti5 · RI80-97-PRO-S",
+     "194 N·m Ti5 · RI80-97-PRO-S",
      "0.9 kg PHA17H-101-C",
-     "14"
+     "15"
     ],
     [
      "Φ90–99",
      "shoulder, hip",
-     "83 N·m Tongchuan",
-     "194 N·m Tongchuan",
+     "83 N·m Tongchuan · TCHL-25",
+     "194 N·m Tongchuan · TCHL-25",
      "0.559 kg DM-J8006-2EC V1.1",
      "13"
     ],
     [
-     "Φ100–102",
+     "Φ100–105",
      "hip",
-     "169 N·m Ti5",
-     "411 N·m Ti5",
-     "2.2 kg CE-RB-R102-161-FBN",
-     "3"
+     "169 N·m Ti5 · RI100-120-PRO-S",
+     "411 N·m Ti5 · RI100-120-PRO-S",
+     "1.06 kg TK-P10261-4",
+     "7"
     ],
     [
      "Φ110–112",
      "hip, knee",
-     "100 N·m DAMIAO",
-     "400 N·m DAMIAO",
+     "100 N·m DAMIAO · DM-J10422P-2EC",
+     "400 N·m DAMIAO · DM-J10422P-2EC",
      "1.485 kg DM-J10010-2EC",
      "7"
     ],
     [
      "Φ120",
      "knee, waist",
-     "300 N·m Crabnova",
-     "600 N·m Crabnova",
+     "300 N·m Crabnova · CE-RB-R120-MAX-161-…",
+     "600 N·m Crabnova · CE-RB-R120-MAX-161-…",
      "1.375 kg DM-J10010L-2EC",
-     "6"
+     "5"
     ],
     [
      "Φ130–131",
      "waist",
-     "363 N·m EYOU",
-     "800 N·m EYOU",
-     "3.3 kg TCHL-32",
-     "3"
+     "363 N·m EYOU · RHU40H-130",
+     "800 N·m EYOU · RHU40H-130",
+     "2.45 kg TK-P13072-20",
+     "4"
     ],
     [
      "Φ142",
      "waist",
-     "178 N·m Crabnova",
-     "484 N·m Crabnova",
+     "178 N·m Crabnova · CE-RMV3-R142",
+     "484 N·m Crabnova · CE-RMV3-R142",
      "4.8 kg CE-RMV3-R142",
      "4"
     ],
     [
      "Φ170",
      "waist, base",
-     "382 N·m Crabnova",
-     "841 N·m Crabnova",
+     "382 N·m Crabnova · CE-RMV3-R170",
+     "841 N·m Crabnova · CE-RMV3-R170",
      "8 kg CE-RMV3-R170",
      "4"
     ]
@@ -5587,28 +12265,28 @@
      "Φ30",
      "CRA-RI30-40-PRO",
      "Ti5",
-     "Φ30 / Φ40 / Φ45"
+     "Φ30 / Φ40 / Φ43"
     ],
     [
      "5 N·m",
      "Φ40",
      "CRA-RI40-52-PRO",
      "Ti5",
-     "Φ40 / Φ48 / Φ50"
+     "Φ40 / Φ43 / Φ48"
     ],
     [
      "10 N·m",
-     "Φ57",
-     "DM-J4340-2EC V1.1",
-     "DAMIAO",
-     "Φ57 / Φ58 / Φ59"
+     "Φ43",
+     "PA43-15-36",
+     "Motorevo",
+     "Φ43 / Φ52 / Φ57"
     ],
     [
      "20 N·m",
-     "Φ58",
-     "CE-RB-R58-101-Lite",
-     "Crabnova",
-     "Φ58 / Φ60 / Φ68"
+     "Φ43",
+     "PA43-15-36",
+     "Motorevo",
+     "Φ43 / Φ58 / Φ60"
     ],
     [
      "35 N·m",
@@ -5753,13 +12431,1105 @@
      "5.4 N·m",
      "19 N·m",
      "0.382 kg"
+    ],
+    [
+     "PP11",
+     "EYOU",
+     "36:1",
+     "6.6 N·m",
+     "10 N·m",
+     "0.39 kg"
+    ],
+    [
+     "PP11D",
+     "EYOU",
+     "36:1",
+     "6.6 N·m",
+     "10 N·m",
+     "0.437 kg"
+    ],
+    [
+     "PP11L",
+     "EYOU",
+     "36:1",
+     "10 N·m",
+     "18 N·m",
+     "0.521 kg"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/synertech-tkp10261/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ102 × 61 mm"
+    ],
+    [
+     "Ratio",
+     "4:1"
+    ],
+    [
+     "Rated torque",
+     "11 N·m"
+    ],
+    [
+     "Peak torque",
+     "47 N·m"
+    ],
+    [
+     "Rated speed",
+     "602.5 rpm output"
+    ],
+    [
+     "Weight",
+     "1.06 kg"
+    ],
+    [
+     "Backlash",
+     "12 arcmin"
+    ],
+    [
+     "Axial / radial load",
+     "10.6 / 4.68 kN"
+    ],
+    [
+     "Allowable bending moment",
+     "174.8 N·m"
+    ],
+    [
+     "Rated power",
+     "730 W"
+    ],
+    [
+     "Bore",
+     "8 mm hollow"
+    ],
+    [
+     "Supply",
+     "48 V ±10%"
+    ],
+    [
+     "Comms",
+     "CAN-FD only"
+    ],
+    [
+     "Encoder",
+     "19 or 20-bit"
+    ],
+    [
+     "Holding brake",
+     "Selectable (B/N in the part number); brake-build dimensions confirmed at quotation"
+    ],
+    [
+     "Torque sensor",
+     "Not available on this line"
+    ],
+    [
+     "Ambient",
+     "−10 to 50 °C (no IP rating published)"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/synertech-tkp10285/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ102 × 85 mm"
+    ],
+    [
+     "Ratio",
+     "18:1"
+    ],
+    [
+     "Rated torque",
+     "48 N·m"
+    ],
+    [
+     "Peak torque",
+     "206 N·m"
+    ],
+    [
+     "Rated speed",
+     "133.5 rpm output"
+    ],
+    [
+     "Weight",
+     "1.56 kg"
+    ],
+    [
+     "Backlash",
+     "12 arcmin"
+    ],
+    [
+     "Axial / radial load",
+     "10.6 / 4.68 kN"
+    ],
+    [
+     "Allowable bending moment",
+     "174.8 N·m"
+    ],
+    [
+     "Rated power",
+     "730 W"
+    ],
+    [
+     "Bore",
+     "8 mm hollow"
+    ],
+    [
+     "Supply",
+     "48 V ±10%"
+    ],
+    [
+     "Comms",
+     "CAN-FD only"
+    ],
+    [
+     "Encoder",
+     "19 or 20-bit"
+    ],
+    [
+     "Holding brake",
+     "Selectable (B/N in the part number); brake-build dimensions confirmed at quotation"
+    ],
+    [
+     "Torque sensor",
+     "Not available on this line"
+    ],
+    [
+     "Ambient",
+     "−10 to 50 °C (no IP rating published)"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/synertech-tkp13072/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ130 × 72 mm"
+    ],
+    [
+     "Ratio",
+     "20:1"
+    ],
+    [
+     "Rated torque",
+     "68.5 N·m"
+    ],
+    [
+     "Peak torque",
+     "288 N·m"
+    ],
+    [
+     "Rated speed",
+     "112 rpm output"
+    ],
+    [
+     "Weight",
+     "2.45 kg"
+    ],
+    [
+     "Backlash",
+     "12 arcmin"
+    ],
+    [
+     "Axial / radial load",
+     "12.3 / 5.43 kN"
+    ],
+    [
+     "Allowable bending moment",
+     "230 N·m"
+    ],
+    [
+     "Rated power",
+     "890 W"
+    ],
+    [
+     "Bore",
+     "Solid"
+    ],
+    [
+     "Supply",
+     "48 V ±10%"
+    ],
+    [
+     "Comms",
+     "CAN-FD only"
+    ],
+    [
+     "Encoder",
+     "19 or 20-bit"
+    ],
+    [
+     "Holding brake",
+     "Selectable (B/N in the part number); brake-build dimensions confirmed at quotation"
+    ],
+    [
+     "Torque sensor",
+     "Not available on this line"
+    ],
+    [
+     "Ambient",
+     "−10 to 50 °C (no IP rating published)"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/synertech-tkp6573/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ65 × 73 mm"
+    ],
+    [
+     "Ratio",
+     "16.5:1 or 19:1 (two order codes)"
+    ],
+    [
+     "Rated torque",
+     "11.5 N·m (16.5:1) / 13.5 N·m (19:1)"
+    ],
+    [
+     "Peak torque",
+     "51.5 / 61 N·m"
+    ],
+    [
+     "Rated speed",
+     "277 / 240.5 rpm"
+    ],
+    [
+     "Weight",
+     "630 g"
+    ],
+    [
+     "Backlash",
+     "12 arcmin"
+    ],
+    [
+     "Axial / radial load",
+     "6.2 / 2.74 kN"
+    ],
+    [
+     "Allowable bending moment",
+     "61.2 N·m"
+    ],
+    [
+     "Rated power",
+     "330 W"
+    ],
+    [
+     "Bore",
+     "Solid"
+    ],
+    [
+     "Supply",
+     "48 V ±10%"
+    ],
+    [
+     "Comms",
+     "CAN-FD only — no EtherCAT on this line"
+    ],
+    [
+     "Encoder",
+     "14-bit"
+    ],
+    [
+     "Holding brake",
+     "Selectable (B/N in the part number); brake-build dimensions confirmed at quotation"
+    ],
+    [
+     "Torque sensor",
+     "Not available on this line"
+    ],
+    [
+     "Ambient",
+     "−10 to 50 °C (no IP rating published)"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/ti5-cra-ri30-40-pro/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ30 × 60 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 101:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "1.8 / 2.4 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "3.3 / 4.8 N·m"
+    ],
+    [
+     "Weight",
+     "0.19 kg"
+    ],
+    [
+     "Supply voltage",
+     "24–80 V"
+    ],
+    [
+     "Encoder",
+     "Absolute, integrated"
+    ],
+    [
+     "Comms",
+     "CAN, per configuration"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/ti5-cra-ri40-52-pro/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ40 × 62 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 101:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "3.5 / 5 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "8.3 / 11 N·m"
+    ],
+    [
+     "Weight",
+     "0.32 kg"
+    ],
+    [
+     "Supply voltage",
+     "24–80 V"
+    ],
+    [
+     "Encoder",
+     "Absolute, integrated"
+    ],
+    [
+     "Comms",
+     "CAN, per configuration"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/ti5-cra-ri50-70-pro/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ50 × 63 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 81:1 / 101:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "6.6 / 9.6 / 9.6 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "23 / 29 / 34 N·m"
+    ],
+    [
+     "Weight",
+     "0.66 kg"
+    ],
+    [
+     "Supply voltage",
+     "24–80 V"
+    ],
+    [
+     "Encoder",
+     "Absolute, integrated"
+    ],
+    [
+     "Comms",
+     "CAN, per configuration"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/ti5-cra-ri60-80-pro/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ60 × 72.5 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 81:1 / 101:1 / 121:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "19.8 / 27.5 / 30 / 30 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "42 / 53 / 66 / 66 N·m"
+    ],
+    [
+     "Weight",
+     "1.03 kg"
+    ],
+    [
+     "Supply voltage",
+     "24–80 V"
+    ],
+    [
+     "Encoder",
+     "Absolute, integrated"
+    ],
+    [
+     "Comms",
+     "CAN, per configuration"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/ti5-ri100-120-pro-s/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ100"
+    ],
+    [
+     "Ratio",
+     "101:1 (single ratio)"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "169 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "411 N·m"
+    ],
+    [
+     "Weight",
+     "2.52 kg"
+    ],
+    [
+     "Supply voltage",
+     "24–80 V"
+    ],
+    [
+     "Encoder",
+     "Absolute, integrated"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/ti5-ri50-60-pro-s/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ50 short body"
+    ],
+    [
+     "Ratio",
+     "51:1 (single ratio)"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "6.6 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "23 N·m"
+    ],
+    [
+     "Weight",
+     "0.45 kg"
+    ],
+    [
+     "Supply voltage",
+     "24–80 V"
+    ],
+    [
+     "Encoder",
+     "Absolute, integrated"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/ti5-ri60-70-pro-s/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ60 short body"
+    ],
+    [
+     "Ratio",
+     "51:1 (single ratio)"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "19.8 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "42 N·m"
+    ],
+    [
+     "Weight",
+     "0.73 kg"
+    ],
+    [
+     "Supply voltage",
+     "24–80 V"
+    ],
+    [
+     "Encoder",
+     "Absolute, integrated"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/ti5-ri80-97-pro-s/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ80"
+    ],
+    [
+     "Ratio",
+     "101:1 (single ratio)"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "84 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "194 N·m"
+    ],
+    [
+     "Weight",
+     "1.5 kg"
+    ],
+    [
+     "Supply voltage",
+     "24–80 V"
+    ],
+    [
+     "Encoder",
+     "Absolute, integrated"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/tongchuan-tchl-11/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ52 × 57 mm"
+    ],
+    [
+     "Ratios",
+     "50:1 / 80:1 / 100:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "5.3 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "19 N·m"
+    ],
+    [
+     "Peak output (absolute ceiling)",
+     "25 N·m"
+    ],
+    [
+     "Weight",
+     "0.37 kg"
+    ],
+    [
+     "Through-bore",
+     "Φ8 mm"
+    ],
+    [
+     "Encoder",
+     "Dual 17-bit single-turn absolute"
+    ],
+    [
+     "Supply / control",
+     "48 V DC · EtherCAT + CAN FD"
+    ],
+    [
+     "Transmission accuracy / repeatability",
+     "≤60 arcsec / ≤10 arcsec"
+    ],
+    [
+     "Ingress protection",
+     "IP54 · IP65 with sealed connectors"
+    ],
+    [
+     "Brake option",
+     "Yes — TCHL-11-100-B05-M"
+    ],
+    [
+     "Torque sensor",
+     "Not available at this frame"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/tongchuan-tchl-14/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ65 × 55 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 81:1 / 101:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "6.5 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "24 N·m"
+    ],
+    [
+     "Peak output (absolute ceiling)",
+     "36 N·m"
+    ],
+    [
+     "Weight, no brake",
+     "0.45 kg"
+    ],
+    [
+     "Weight, braked (-B)",
+     "0.55 kg"
+    ],
+    [
+     "Through-bore",
+     "Φ10 mm"
+    ],
+    [
+     "Encoder",
+     "Dual 17-bit single-turn absolute"
+    ],
+    [
+     "Supply / control",
+     "48 V DC · EtherCAT + CAN FD"
+    ],
+    [
+     "Torque sensor",
+     "Optional — -TH2 (sensor) and -B05-TH2 (brake + sensor)"
+    ],
+    [
+     "Ingress protection",
+     "IP54 · IP65 with sealed connectors"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/tongchuan-tchl-17/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ77 × 76 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 81:1 / 101:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "29 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "67 N·m"
+    ],
+    [
+     "Peak output (absolute ceiling)",
+     "136 N·m"
+    ],
+    [
+     "Weight, no brake",
+     "0.93 kg"
+    ],
+    [
+     "Weight, braked (-B)",
+     "1.05 kg"
+    ],
+    [
+     "Through-bore",
+     "Φ12 mm"
+    ],
+    [
+     "Encoder",
+     "Dual 17-bit single-turn absolute"
+    ],
+    [
+     "Supply / control",
+     "48 V DC · EtherCAT + CAN FD"
+    ],
+    [
+     "Torque sensor",
+     "Optional — -TH2 (sensor) and -B05-TH2 (brake + sensor)"
+    ],
+    [
+     "Ingress protection",
+     "IP54 · IP65 with sealed connectors"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/tongchuan-tchl-20/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ87 × 77.5 mm"
+    ],
+    [
+     "Ratios",
+     "51:1 / 81:1 / 101:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "49 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "102 N·m"
+    ],
+    [
+     "Peak output (absolute ceiling)",
+     "181 N·m"
+    ],
+    [
+     "Weight, no brake",
+     "1.28 kg"
+    ],
+    [
+     "Weight, braked (-B)",
+     "1.45 kg"
+    ],
+    [
+     "Through-bore",
+     "Φ12 mm"
+    ],
+    [
+     "Encoder",
+     "Dual 17-bit single-turn absolute"
+    ],
+    [
+     "Supply / control",
+     "48 V DC · EtherCAT + CAN FD"
+    ],
+    [
+     "Torque sensor",
+     "Optional — -TH2 (sensor) and -B05-TH2 (brake + sensor)"
+    ],
+    [
+     "Ingress protection",
+     "IP54 · IP65 with sealed connectors"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/tongchuan-tchl-25/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ99 × 87 mm"
+    ],
+    [
+     "Ratios",
+     "81:1 / 101:1 / 121:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "83 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "194 N·m"
+    ],
+    [
+     "Peak output (absolute ceiling)",
+     "351 N·m"
+    ],
+    [
+     "Weight",
+     "1.85 kg"
+    ],
+    [
+     "Through-bore",
+     "Φ15 mm"
+    ],
+    [
+     "Encoder",
+     "Dual 17-bit single-turn absolute"
+    ],
+    [
+     "Supply",
+     "48 V DC"
+    ],
+    [
+     "Control",
+     "EtherCAT / CAN-FD"
+    ],
+    [
+     "Transmission accuracy",
+     "≤60 arcsec"
+    ],
+    [
+     "Repeatability",
+     "≤10 arcsec"
+    ],
+    [
+     "Ingress protection",
+     "IP54"
+    ],
+    [
+     "Brake option",
+     "Yes — -B variant on every frame"
+    ]
+   ]
+  },
+  {
+   "page": "/joint-modules/tongchuan-tchl-32/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Frame / size",
+     "Φ131 × 103.5 mm"
+    ],
+    [
+     "Ratios",
+     "81:1 / 101:1 / 121:1"
+    ],
+    [
+     "Rated torque @2000 rpm input",
+     "169 N·m"
+    ],
+    [
+     "Average load torque",
+     "267 N·m"
+    ],
+    [
+     "Start–stop peak",
+     "411 N·m"
+    ],
+    [
+     "Peak output (absolute ceiling)",
+     "799 N·m"
+    ],
+    [
+     "Rated output speed",
+     "29.7 rpm at 101:1"
+    ],
+    [
+     "Weight, no brake",
+     "3.30 kg"
+    ],
+    [
+     "Weight, braked (-B)",
+     "3.60 kg · ~3.7 kg with brake + torque sensor"
+    ],
+    [
+     "Through-bore",
+     "Φ22 mm"
+    ],
+    [
+     "Encoder",
+     "Dual 17-bit single-turn absolute"
+    ],
+    [
+     "Supply / control",
+     "48 V DC · EtherCAT + CAN FD"
+    ],
+    [
+     "Transmission accuracy / repeatability",
+     "≤60 arcsec / ≤10 arcsec"
+    ],
+    [
+     "Ingress protection",
+     "IP54 · IP65 with sealed connectors"
+    ],
+    [
+     "Operating temperature",
+     "−20 to 50 °C"
+    ],
+    [
+     "Torque sensor",
+     "Optional — -TH2 / -B05-TH2 variants"
+    ]
+   ]
+  },
+  {
+   "page": "/motion-capture-gloves/",
+   "section": "Teleoperation gloves: what they actually do",
+   "table": "Teleoperation gloves compared: EG, FFG and MCG",
+   "columns": [
+    "Glove",
+    "How it tracks the hand",
+    "Force feedback",
+    "Link and update rate",
+    "Best for"
+   ],
+   "rows": [
+    [
+     "Linker EG",
+     "Rigid exoskeleton, 15 magnetic-encoder sensors, 0.1° capture accuracy",
+     "No — capture only",
+     "ESP-NOW wireless, 20–30 Hz, under 10 ms latency, 3.2 h battery",
+     "Rigid, drift-free capture where lowest latency matters"
+    ],
+    [
+     "Linker FFG",
+     "21 DOF, 16 potentiometers and 5 servos, 0.08° accuracy",
+     "Yes — 3.5 kg·cm force simulation on the operator side",
+     "Wired 100 Hz or wireless 30 Hz, 5 V Type-C",
+     "Fine teleoperation and fragile-object handling with feel"
+    ],
+    [
+     "Linker MCG",
+     "7 MEMS sensors per glove, ≤0.001° resolution, on-board gesture recognition",
+     "No — capture only",
+     "2.4 GHz wireless, 600 Hz processing / 100 Hz output, about 6 h battery",
+     "Lightest glove and longest untethered runtime"
+    ],
+    [
+     "Linker TA (arm)",
+     "14 DOF chest-mounted arm, 12-bit absolute encoders, 658 mm span",
+     "No",
+     "CAN 1 Mbps, 200 Hz sampling",
+     "Whole-arm pose, usually alongside a glove"
     ]
    ]
   },
   {
    "page": "/motion-capture-gloves/",
    "section": "Linkerbot (Linker Hand)",
-   "table": "",
+   "table": "Teleoperation gloves compared: EG, FFG and MCG",
    "columns": [
     "Model",
     "Type",
@@ -5796,7 +13566,7 @@
   {
    "page": "/motion-capture-gloves/",
    "section": "How to choose",
-   "table": "",
+   "table": "Teleoperation gloves compared: EG, FFG and MCG",
    "columns": [
     "If your priority is",
     "Choose",
@@ -5822,6 +13592,641 @@
      "Whole-arm pose, not just fingers",
      "Linker TA",
      "Chest-mounted 14 DOF teleoperation arm capturing wrist and elbow motion"
+    ]
+   ]
+  },
+  {
+   "page": "/motion-capture-gloves/linker-eg/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Sensors",
+     "15"
+    ],
+    [
+     "Capture accuracy",
+     "0.1°"
+    ],
+    [
+     "Encoder type",
+     "Magnetic — mechanical angle, not integrated rate"
+    ],
+    [
+     "Weight",
+     "190 g per glove"
+    ],
+    [
+     "Wireless",
+     "ESP-NOW · 20–30 Hz"
+    ],
+    [
+     "Latency",
+     "under 10 ms"
+    ],
+    [
+     "Battery",
+     "500 mAh · about 3.2 h"
+    ],
+    [
+     "Charging",
+     "USB Type-C"
+    ],
+    [
+     "Structure",
+     "Rigid exoskeleton linkage alongside each finger"
+    ],
+    [
+     "SDK",
+     "Same ecosystem, SDK and ROS packages as the Linker Hand range"
+    ]
+   ]
+  },
+  {
+   "page": "/motion-capture-gloves/linker-ffg/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "DOF",
+     "21"
+    ],
+    [
+     "Sensing",
+     "16 potentiometers"
+    ],
+    [
+     "Actuation",
+     "5 servo actuators for force simulation"
+    ],
+    [
+     "Accuracy",
+     "0.08°"
+    ],
+    [
+     "Force output",
+     "3.5 kg·cm"
+    ],
+    [
+     "Weight",
+     "390 g"
+    ],
+    [
+     "Rate",
+     "wired 100 Hz · wireless 30 Hz"
+    ],
+    [
+     "Wireless range",
+     "indoors, up to 5 m"
+    ],
+    [
+     "Power",
+     "5 V USB Type-C · can draw power from the TA teleoperation arm"
+    ],
+    [
+     "Structure",
+     "Hybrid — linkage sensing with servo-driven force feedback"
+    ]
+   ]
+  },
+  {
+   "page": "/motion-capture-gloves/linker-mcg/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Sensors per glove",
+     "7 · MEMS"
+    ],
+    [
+     "Resolution",
+     "≤0.001°"
+    ],
+    [
+     "Static accuracy",
+     "0.1° / 0.2°"
+    ],
+    [
+     "Processing / output rate",
+     "600 Hz processing · 100 Hz output"
+    ],
+    [
+     "Wireless",
+     "2.4 GHz"
+    ],
+    [
+     "Battery",
+     "700 mAh · about 6 h"
+    ],
+    [
+     "On-board gesture recognition",
+     "Yes"
+    ],
+    [
+     "SDK",
+     "Same ecosystem, SDK and ROS packages as the Linker Hand range"
+    ]
+   ]
+  },
+  {
+   "page": "/oem-odm/",
+   "section": "Baselines a custom machine can start from",
+   "table": "ODM — our platform, your product",
+   "columns": [
+    "Baseline",
+    "What it is",
+    "Published figures",
+    "What projects usually change"
+   ],
+   "rows": [
+    [
+     "HRV1 7-DOF arm",
+     "Complete arm, three builds",
+     "892–950 mm reach; 3–15 kg payload; 4.65–20 kg",
+     "Version (data-collection or force-control), wrist and hand, bus, branding"
+    ],
+    [
+     "A0 / A1 / A2 wheeled humanoid",
+     "Wheeled embodied robot, 27–30 DOF",
+     "100–120 kg; 2 grippers; lifting (A0/A1) or folding (A2) torso",
+     "Column, torso and head sensors, hands, colour and labels"
+    ],
+    [
+     "EP-150PRO chassis",
+     "Omnidirectional wheeled base",
+     "150 kg rated payload; ≤120 kg body; four-wheel four-steer; dual 3D LiDAR",
+     "Upper-body mount, arm integration, battery, paint and labels"
+    ],
+    [
+     "Linkerbot arms A7 / P7 / H75",
+     "Lightweight 7-DOF arms",
+     "600–640 mm reach; 3–5 kg payload; 5.6–8.25 kg",
+     "End effector, mount, SDK integration, colour"
+    ],
+    [
+     "Linker Hand and wheel modules",
+     "End effector and steer-drive layer",
+     "O6 to O30 hands; 50 kg and 100 kg wheel classes",
+     "Hand model, gripper mount, wheel interface"
+    ]
+   ]
+  },
+  {
+   "page": "/oem-odm/",
+   "section": "What actually gets customized",
+   "table": "ODM — our platform, your product",
+   "columns": [
+    "Layer",
+    "Standard baseline",
+    "Project-specific options",
+    "What it changes"
+   ],
+   "rows": [
+    [
+     "Joints and actuators",
+     "Crabnova RBV1 / RBV3 / RB Lite, EYOU, Tongchuan, Motorevo and Synertech modules as published",
+     "Ratio, brake, torque sensor, encoder arrangement, output shaft and flange, connector exit, firmware defaults",
+     "A non-stocked option turns a stock module into a build-to-order item"
+    ],
+    [
+     "Arm kinematics",
+     "HRV1 7-DOF (892 / 950 mm), Linker A7 / P7 / H75",
+     "Reach, link lengths, payload class, wrist layout, DOF count",
+     "New drawings and first-article validation; each axis is re-rated"
+    ],
+    [
+     "End effector",
+     "R48-Gri grippers, Linker Hand O6–O30 / L20",
+     "Hand model, custom gripper, quick-change mount, camera mount",
+     "Mounting interface and control channel"
+    ],
+    [
+     "Torso and mobility",
+     "A0 / A1 / A2 wheeled, EP-150PRO",
+     "Column height, waist DOF, torso shell, battery, top plate",
+     "Centre of gravity and tipping margin are re-checked"
+    ],
+    [
+     "Control and bus",
+     "CAN / CAN FD / EtherCAT as the module family supports",
+     "Controller choice, daisy chain, I/O, STO input where supported, firmware bring-up",
+     "Harness, connector and firmware configuration"
+    ],
+    [
+     "Software interface",
+     "Vendor SDK, ROS 2 packages, ESI and URDF files",
+     "Joint limits, URDF, kinematics, sample code, API integration",
+     "Application software, vision and autonomy stacks stay on your side unless scoped separately"
+    ],
+    [
+     "Brand and documents",
+     "Standard labels, manual and packaging",
+     "Logo, colours, label text, manual language, packing list, market documents",
+     "Branding and paperwork, not performance"
+    ]
+   ]
+  },
+  {
+   "page": "/robot-platforms/crabnova-hrv1-15kg-force/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Degrees of freedom",
+     "7"
+    ],
+    [
+     "Reach",
+     "950 mm"
+    ],
+    [
+     "Mass per arm",
+     "20 kg"
+    ],
+    [
+     "Payload",
+     "15 kg"
+    ],
+    [
+     "Modules",
+     "RBV3 R83 / R102 / R120"
+    ],
+    [
+     "Control",
+     "CANopen / CAN-FD / EtherCAT"
+    ],
+    [
+     "Torque sensor",
+     "Yes, every axis"
+    ],
+    [
+     "Brake",
+     "Yes, power-off, every axis"
+    ]
+   ]
+  },
+  {
+   "page": "/robot-platforms/crabnova-hrv1-3kg-data/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Degrees of freedom",
+     "7"
+    ],
+    [
+     "Reach",
+     "892 mm"
+    ],
+    [
+     "Mass per arm",
+     "4.65 kg"
+    ],
+    [
+     "Payload",
+     "3 kg"
+    ],
+    [
+     "Modules",
+     "RBV1 R48 / R58 / R68"
+    ],
+    [
+     "Control",
+     "CANopen / CAN-FD"
+    ],
+    [
+     "Torque sensor",
+     "No"
+    ],
+    [
+     "Brake",
+     "No"
+    ],
+    [
+     "Backdrive",
+     "Yes — movable by hand for station positioning"
+    ]
+   ]
+  },
+  {
+   "page": "/robot-platforms/crabnova-hrv1-3kg-force/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Degrees of freedom",
+     "7"
+    ],
+    [
+     "Reach",
+     "892 mm"
+    ],
+    [
+     "Mass per arm",
+     "5 kg"
+    ],
+    [
+     "Payload",
+     "3 kg"
+    ],
+    [
+     "Modules",
+     "RBV3 R48 / R58 / R68"
+    ],
+    [
+     "Control",
+     "CANopen / CAN-FD / EtherCAT"
+    ],
+    [
+     "Torque sensor",
+     "Yes, every axis"
+    ],
+    [
+     "Brake",
+     "Yes, power-off, every axis"
+    ],
+    [
+     "Backdrive",
+     "Yes, with the brakes released"
+    ]
+   ]
+  },
+  {
+   "page": "/robot-platforms/emma600k-amr/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Robot type",
+     "Standard AMR (autonomous mobile robot)"
+    ],
+    [
+     "Dimensions (L × W × H)",
+     "949 × 650 × 253 mm"
+    ],
+    [
+     "Body weight",
+     "180 kg"
+    ],
+    [
+     "Rated payload",
+     "600 kg"
+    ],
+    [
+     "Turning diameter",
+     "1015 mm"
+    ],
+    [
+     "Navigation",
+     "Laser SLAM / vision / IMU fusion"
+    ],
+    [
+     "Wi-Fi",
+     "IEEE 802.11 a/b/g/n/ac/ax, 2.4 / 5 GHz"
+    ],
+    [
+     "Positioning accuracy",
+     "±10 mm / ±1°"
+    ],
+    [
+     "Max speed",
+     "1.5 m/s unloaded · 1.2 m/s loaded"
+    ],
+    [
+     "Floor slope",
+     "<5% (3°)"
+    ],
+    [
+     "Carrier options",
+     "Backpack / lifting / rotating lift"
+    ],
+    [
+     "Lift stroke",
+     "60 mm"
+    ],
+    [
+     "Charge / runtime",
+     "≤1.5 h / ≥8 h"
+    ]
+   ]
+  },
+  {
+   "page": "/robot-platforms/emma600k-amr/",
+   "section": "The rest of the range we can supply",
+   "table": "",
+   "columns": [
+    "EMMA K series",
+    "Payload",
+    "Dimensions (L × W × H)",
+    "Body weight",
+    "Lift stroke",
+    "Carrier"
+   ],
+   "rows": [
+    [
+     "EMMA 400K",
+     "400 kg",
+     "824 × 533 × 253 mm",
+     "130 kg",
+     "60 mm",
+     "Lift / rotating lift"
+    ],
+    [
+     "EMMA 600K — this page",
+     "600 kg",
+     "949 × 650 × 253 mm",
+     "180 kg",
+     "60 mm",
+     "Backpack / lift / rotating lift"
+    ],
+    [
+     "EMMA 1000K",
+     "1,000 kg",
+     "949 × 650 × 253 mm",
+     "190 kg",
+     "60 mm",
+     "Lift / rotating lift"
+    ],
+    [
+     "EMMA 1500K",
+     "1,500 kg",
+     "1,174 × 814 × 263 mm",
+     "280 kg",
+     "60 mm",
+     "Lift / rotating lift"
+    ]
+   ]
+  },
+  {
+   "page": "/robot-platforms/emma600k-amr/",
+   "section": "The rest of the range we can supply",
+   "table": "EMMA L series — same payload ladder with a lift deck",
+   "columns": [
+    "EMMA L series",
+    "Payload",
+    "Dimensions (L × W × H)",
+    "Body weight",
+    "Lift stroke"
+   ],
+   "rows": [
+    [
+     "EMMA 400L",
+     "400 kg",
+     "841 × 540 × 276 mm",
+     "150 kg",
+     "75 mm"
+    ],
+    [
+     "EMMA 600L",
+     "600 kg",
+     "945 × 650 × 300 mm",
+     "190 kg",
+     "60 mm"
+    ],
+    [
+     "EMMA 1000L",
+     "1,000 kg",
+     "983 × 781 × 300 mm",
+     "290 kg",
+     "60 mm"
+    ],
+    [
+     "EMMA 1500L",
+     "1,500 kg",
+     "983 × 781 × 300 mm",
+     "290 kg",
+     "60 mm"
+    ]
+   ]
+  },
+  {
+   "page": "/robot-platforms/ep-150pro/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Chassis type",
+     "Wheeled, four-wheel four-steer omnidirectional"
+    ],
+    [
+     "Dimensions (L × W × H)",
+     "700 × 600 × 351 mm"
+    ],
+    [
+     "Mounting surface height",
+     "191 mm"
+    ],
+    [
+     "Turning diameter",
+     "Φ825 mm"
+    ],
+    [
+     "Body weight",
+     "≤120 kg"
+    ],
+    [
+     "Rated payload",
+     "150 kg"
+    ],
+    [
+     "Safety protection",
+     "Three-level: slowdown, slow stop, emergency stop"
+    ],
+    [
+     "Obstacle sensing",
+     "LiDAR + vision; 4 cameras"
+    ],
+    [
+     "Ultrasonic radar",
+     "Not fitted"
+    ],
+    [
+     "E-stop / alarm",
+     "E-stop and audible-visual alarm fitted"
+    ],
+    [
+     "Navigation",
+     "3D LiDAR SLAM, 2 × 3D LiDAR"
+    ],
+    [
+     "Speed",
+     "1–1.5 m/s"
+    ],
+    [
+     "Positioning accuracy",
+     "±5 mm / ±0.5°"
+    ],
+    [
+     "Battery",
+     "LiFePO₄, DC 48 V / 18 Ah × 2"
+    ],
+    [
+     "Runtime",
+     "3–5 h (room-temperature typical)"
+    ],
+    [
+     "Charging",
+     "Auto / manual / hot swap without stopping"
+    ],
+    [
+     "Charge time",
+     "≤1.5 h"
+    ],
+    [
+     "Battery cycles",
+     "1500 cycles"
+    ],
+    [
+     "Interfaces",
+     "RJ45 × 1 · DC 48 V / 30 A · I/O for E-stop and light curtain"
+    ],
+    [
+     "Environment",
+     "Indoor · 0–40 °C · 10–90% RH non-condensing"
+    ],
+    [
+     "Slope / step",
+     "≤15° · unloaded step ≤20 mm / loaded ≤10 mm"
+    ],
+    [
+     "Gap crossing",
+     "<140 mm gap (15 mm depth)"
+    ],
+    [
+     "Wireless",
+     "Wi-Fi / IEEE 802.11 a/b/g/n/ac"
     ]
    ]
   },
@@ -5913,6 +14318,37 @@
   },
   {
    "page": "/robot-platforms/",
+   "section": "AMR & omnidirectional bases",
+   "table": "",
+   "columns": [
+    "Model",
+    "Size (mm)",
+    "Body weight",
+    "Rated payload",
+    "Navigation",
+    "Runtime"
+   ],
+   "rows": [
+    [
+     "EMMA600K",
+     "949 × 650 × 253",
+     "180 kg",
+     "600 kg",
+     "Laser SLAM / vision / IMU",
+     "≥8 h"
+    ],
+    [
+     "EP-150PRO",
+     "700 × 600 × 351",
+     "≤120 kg",
+     "150 kg",
+     "3D LiDAR SLAM, 2 LiDAR",
+     "3–5 h"
+    ]
+   ]
+  },
+  {
+   "page": "/robot-platforms/",
    "section": "Linkerbot arms — the lightweight end",
    "table": "",
    "columns": [
@@ -5955,6 +14391,336 @@
      "8.25 kg",
      "±0.027 mm",
      "CAN / CAN FD, 48 V, 1712 W peak input"
+    ]
+   ]
+  },
+  {
+   "page": "/robot-platforms/linker-arm-a7/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Degrees of freedom",
+     "7"
+    ],
+    [
+     "Working radius",
+     "600 mm"
+    ],
+    [
+     "Rated payload",
+     "3 kg"
+    ],
+    [
+     "Arm mass",
+     "5.9 kg"
+    ],
+    [
+     "Supply voltage",
+     "48 V"
+    ],
+    [
+     "Peak power",
+     "500 W"
+    ],
+    [
+     "Comms",
+     "CAN / RS-485"
+    ],
+    [
+     "End-effector mount",
+     "Linker Hand bolt pattern, no adapter"
+    ]
+   ]
+  },
+  {
+   "page": "/robot-platforms/linker-arm-h75/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Degrees of freedom",
+     "7"
+    ],
+    [
+     "Working radius",
+     "640 mm"
+    ],
+    [
+     "Rated payload",
+     "5 kg"
+    ],
+    [
+     "Arm mass",
+     "8.25 kg"
+    ],
+    [
+     "Repeatability",
+     "±0.027 mm"
+    ],
+    [
+     "Joint type",
+     "Harmonic"
+    ],
+    [
+     "Supply voltage",
+     "48 V"
+    ],
+    [
+     "Comms",
+     "CAN / CAN FD"
+    ]
+   ]
+  },
+  {
+   "page": "/robot-platforms/linker-arm-p7/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Degrees of freedom",
+     "7"
+    ],
+    [
+     "Working radius",
+     "608 mm"
+    ],
+    [
+     "Rated payload",
+     "3 kg"
+    ],
+    [
+     "Arm mass",
+     "5.6 kg"
+    ],
+    [
+     "Repeatability",
+     "±0.043 mm"
+    ],
+    [
+     "Joint type",
+     "Planetary"
+    ],
+    [
+     "Supply voltage",
+     "48 V"
+    ],
+    [
+     "Peak power",
+     "258 W"
+    ],
+    [
+     "Comms",
+     "CAN"
+    ]
+   ]
+  },
+  {
+   "page": "/wheel-modules/crabnova-2dof-100kg/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Steering reducer",
+     "CMHS-17 harmonic, 51:1"
+    ],
+    [
+     "Steering rated torque",
+     "33 N·m"
+    ],
+    [
+     "Steering start-stop peak",
+     "73 N·m"
+    ],
+    [
+     "Steering allowable average (max)",
+     "44 N·m"
+    ],
+    [
+     "Steering instantaneous max",
+     "127 N·m"
+    ],
+    [
+     "Steering motor",
+     "439 W · DC 48 V · 10.7 A · 3000 rpm"
+    ],
+    [
+     "Steering motor torque",
+     "1.4 N·m rated / 4.2 N·m peak"
+    ],
+    [
+     "Steering encoder",
+     "20-bit position loop, 19-bit speed loop"
+    ],
+    [
+     "Steering brake",
+     "DC 24 V · static torque ≥1.6 N·m · release ≤50 ms · engage ≤80 ms"
+    ],
+    [
+     "Drive motor",
+     "48 V · 160 W · 3.3 A · 200 rpm rated"
+    ],
+    [
+     "Drive torque",
+     "8 N·m rated · ≥15 N·m instantaneous max"
+    ],
+    [
+     "Drive speed",
+     "430 ±15 rpm maximum"
+    ],
+    [
+     "Drive encoder",
+     "21-bit absolute"
+    ],
+    [
+     "Drive resistance / inductance",
+     "0.33 ±10% Ω / 1 ±10% mH"
+    ],
+    [
+     "Dielectric strength",
+     "800 V for 1 s, 5 mA"
+    ],
+    [
+     "Communication",
+     "CAN (steering), RS-485 pins on the drive harness"
+    ],
+    [
+     "Drawing reference",
+     "HR-BC-2DOF-100KG-CFD, rev A0, dated 2026-10-08"
+    ],
+    [
+     "Weight",
+     "Not printed on the manufacturer drawing — confirm at quotation"
+    ]
+   ]
+  },
+  {
+   "page": "/wheel-modules/crabnova-2dof-50kg/",
+   "section": "Full specification",
+   "table": "",
+   "columns": [
+    "Parameter",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Steering reducer",
+     "CMHS-17 harmonic, 51:1"
+    ],
+    [
+     "Steering rated torque",
+     "21 N·m"
+    ],
+    [
+     "Steering start-stop peak",
+     "44 N·m"
+    ],
+    [
+     "Steering allowable average (max)",
+     "34 N·m"
+    ],
+    [
+     "Steering instantaneous max",
+     "91 N·m"
+    ],
+    [
+     "Steering motor",
+     "157.1 W · DC 48 V · 4.4 A · 3000 rpm"
+    ],
+    [
+     "Steering motor torque",
+     "0.5 N·m rated / 1.5 N·m peak"
+    ],
+    [
+     "Steering encoder",
+     "20-bit position loop, 19-bit speed loop"
+    ],
+    [
+     "Steering brake",
+     "DC 24 V · static torque ≥0.9 N·m · release ≤50 ms · engage ≤80 ms"
+    ],
+    [
+     "Drive motor",
+     "48 V · 160 W · 3.3 A · 200 rpm rated"
+    ],
+    [
+     "Drive torque",
+     "8 N·m rated · ≥15 N·m instantaneous max"
+    ],
+    [
+     "Drive speed",
+     "430 ±15 rpm maximum"
+    ],
+    [
+     "Drive encoder",
+     "21-bit absolute"
+    ],
+    [
+     "Drive resistance / inductance",
+     "0.33 ±10% Ω / 1 ±10% mH"
+    ],
+    [
+     "Dielectric strength",
+     "800 V for 1 s, 5 mA"
+    ],
+    [
+     "Communication",
+     "CAN (steering), RS-485 pins on the drive harness"
+    ],
+    [
+     "Drawing reference",
+     "HR-BC-2DOF-50KG-CFD, rev A0, dated 2026-10-08"
+    ],
+    [
+     "Weight",
+     "Not printed on the manufacturer drawing — confirm at quotation"
+    ]
+   ]
+  },
+  {
+   "page": "/wheel-modules/",
+   "section": "The two published models",
+   "table": "",
+   "columns": [
+    "Model",
+    "Load class",
+    "Steering reducer",
+    "Steering rated / peak",
+    "Steering brake",
+    "Drive"
+   ],
+   "rows": [
+    [
+     "HR-BC-2DOF-50KG-CFD",
+     "50 kg",
+     "CMHS-17 · 51:1 harmonic",
+     "21 / 44 N·m",
+     "≥0.9 N·m",
+     "48 V · 160 W · 8 N·m"
+    ],
+    [
+     "HR-BC-2DOF-100KG-CFD",
+     "100 kg",
+     "CMHS-17 · 51:1 harmonic",
+     "33 / 73 N·m",
+     "≥1.6 N·m",
+     "48 V · 160 W · 8 N·m"
     ]
    ]
   }

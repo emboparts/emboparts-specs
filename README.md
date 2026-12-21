@@ -11,9 +11,10 @@ the tables are the same ones our customers get — no scraping of manufacturer P
 | `data/tables.json` | Every parameter table on emboparts.com, verbatim: page, section, columns, rows |
 | `data/joint-modules.csv` | The same torque tables, normalised into one flat file |
 
-Tables cover Tongchuan (TC Drive / HarmoCore), Crabnova (Juxiedrive), EYOU, Ti5 Robotics and
-DAMIAO: frame size Φ30–Φ170, rated torque 1.65–382 N·m, ratios 5:1 to 161:1, CAN / CAN FD /
-EtherCAT options, and the dexterous-hand range from Linkerbot.
+Current export: 234 parameter tables, 2091 rows and 143 normalised joint modules
+(generated 2026-12-21). Tables cover Tongchuan (TC Drive / HarmoCore), Crabnova (Juxiedrive), EYOU,
+Ti5 Robotics, DAMIAO, Motorevo and Synertech: frame size Φ30–Φ170, rated torque 0.2–382 N·m,
+ratios 4:1 to 161:1, CAN / CAN FD / EtherCAT options, and the dexterous-hand range from Linkerbot.
 
 **Read the torque columns carefully.** Manufacturers label torque differently — *rated* is quoted
 at a stated input speed or as an allowable average load, *peak start-stop* is what the gearbox
